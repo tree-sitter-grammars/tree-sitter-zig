@@ -181,6 +181,18 @@
   "threadlocal"
 ] @keyword.modifier
 
+; can also be an identifier
+[
+  (struct_declaration
+    "bitpack" @keyword.modifier)
+  (opaque_declaration
+    "bitpack" @keyword.modifier)
+  (enum_declaration
+    "bitpack" @keyword.modifier)
+  (union_declaration
+    "bitpack" @keyword.modifier)
+]
+
 ; Operator
 [
   "="

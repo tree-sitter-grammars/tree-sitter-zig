@@ -1108,6 +1108,10 @@
                 {
                   "type": "STRING",
                   "value": "packed"
+                },
+                {
+                  "type": "STRING",
+                  "value": "bitpack"
                 }
               ]
             },
@@ -1183,6 +1187,10 @@
                 {
                   "type": "STRING",
                   "value": "packed"
+                },
+                {
+                  "type": "STRING",
+                  "value": "bitpack"
                 }
               ]
             },
@@ -1233,6 +1241,10 @@
                 {
                   "type": "STRING",
                   "value": "packed"
+                },
+                {
+                  "type": "STRING",
+                  "value": "bitpack"
                 }
               ]
             },
@@ -1308,6 +1320,10 @@
                 {
                   "type": "STRING",
                   "value": "packed"
+                },
+                {
+                  "type": "STRING",
+                  "value": "bitpack"
                 }
               ]
             },
@@ -6439,6 +6455,10 @@
         {
           "type": "SYMBOL",
           "name": "_identifier"
+        },
+        {
+          "type": "STRING",
+          "value": "bitpack"
         },
         {
           "type": "SEQ",
