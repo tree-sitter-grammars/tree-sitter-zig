@@ -244,7 +244,7 @@ export default grammar({
     ),
 
     struct_declaration: $ => seq(
-      optional(choice('extern', 'packed')),
+      optional(choice('extern', 'packed', 'bitpack')),
       'struct',
       optional(seq('(', $.expression, ')')),
       '{',
@@ -253,7 +253,7 @@ export default grammar({
     ),
 
     opaque_declaration: $ => seq(
-      optional(choice('extern', 'packed')),
+      optional(choice('extern', 'packed', 'bitpack')),
       'opaque',
       '{',
       optional($._container_members),
@@ -261,7 +261,7 @@ export default grammar({
     ),
 
     enum_declaration: $ => seq(
-      optional(choice('extern', 'packed')),
+      optional(choice('extern', 'packed', 'bitpack')),
       'enum',
       optional(seq('(', $.expression, ')')),
       '{',
@@ -270,7 +270,7 @@ export default grammar({
     ),
 
     union_declaration: $ => seq(
-      optional(choice('extern', 'packed')),
+      optional(choice('extern', 'packed', 'bitpack')),
       'union',
       optional(seq(
         '(',
@@ -856,7 +856,11 @@ export default grammar({
 
     builtin_identifier: _ => /@[A-Za-z_][A-Za-z0-9_]*/,
 
-    identifier: $ => choice($._identifier, seq('@', $.string)),
+    identifier: $ => choice(
+      $._identifier,
+      'bitpack', // only a keyword since Zig 0.18
+      seq('@', $.string),
+    ),
     _identifier: _ => /[A-Za-z_][A-Za-z0-9_]*/,
     _reserved_identifier: _ => choice(
       'undefined',
