@@ -108,6 +108,10 @@
         "named": true
       },
       {
+        "type": "dot_expression",
+        "named": true
+      },
+      {
         "type": "enum_declaration",
         "named": true
       },
@@ -117,10 +121,6 @@
       },
       {
         "type": "error_type",
-        "named": true
-      },
-      {
-        "type": "field_expression",
         "named": true
       },
       {
@@ -1348,15 +1348,15 @@
             "named": true
           },
           {
+            "type": "field_identifier",
+            "named": true
+          },
+          {
             "type": "for_type_expression",
             "named": true
           },
           {
             "type": "function_signature",
-            "named": true
-          },
-          {
-            "type": "identifier",
             "named": true
           },
           {
@@ -1575,6 +1575,21 @@
       "types": [
         {
           "type": "doc_comment_content",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dot_expression",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "field_identifier",
           "named": true
         }
       ]
@@ -1801,17 +1816,31 @@
   {
     "type": "field_expression",
     "named": true,
-    "fields": {
-      "member": {
-        "multiple": false,
-        "required": true,
-        "types": [
-          {
-            "type": "identifier",
-            "named": true
-          }
-        ]
-      }
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "field_identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_identifier",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "_string",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -1835,15 +1864,15 @@
           "named": true
         },
         {
+          "type": "field_identifier",
+          "named": true
+        },
+        {
           "type": "for_type_expression",
           "named": true
         },
         {
           "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "identifier",
           "named": true
         },
         {

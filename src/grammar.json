@@ -219,7 +219,7 @@
                       "members": [
                         {
                           "type": "SYMBOL",
-                          "name": "identifier"
+                          "name": "_field_identifier"
                         },
                         {
                           "type": "ALIAS",
@@ -228,7 +228,7 @@
                             "name": "builtin_type"
                           },
                           "named": true,
-                          "value": "identifier"
+                          "value": "field_identifier"
                         },
                         {
                           "type": "ALIAS",
@@ -237,7 +237,7 @@
                             "name": "primitive_value"
                           },
                           "named": true,
-                          "value": "identifier"
+                          "value": "field_identifier"
                         }
                       ]
                     }
@@ -5238,7 +5238,7 @@
             "name": "_field_suffix"
           },
           "named": true,
-          "value": "field_expression"
+          "value": "dot_expression"
         },
         {
           "type": "SYMBOL",
@@ -5649,12 +5649,8 @@
           "value": "."
         },
         {
-          "type": "FIELD",
-          "name": "member",
-          "content": {
-            "type": "SYMBOL",
-            "name": "identifier"
-          }
+          "type": "SYMBOL",
+          "name": "_field_identifier"
         }
       ]
     },
@@ -5910,7 +5906,7 @@
         },
         {
           "type": "SYMBOL",
-          "name": "identifier"
+          "name": "_field_identifier"
         },
         {
           "type": "STRING",
@@ -7192,6 +7188,15 @@
     "_identifier": {
       "type": "PATTERN",
       "value": "[A-Za-z_][A-Za-z0-9_]*"
+    },
+    "_field_identifier": {
+      "type": "ALIAS",
+      "content": {
+        "type": "SYMBOL",
+        "name": "identifier"
+      },
+      "named": true,
+      "value": "field_identifier"
     },
     "primitive_value": {
       "type": "CHOICE",

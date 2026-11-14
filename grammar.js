@@ -126,11 +126,11 @@ export default grammar({
       optional('comptime'),
       choice(
         seq(
-          // HACK: this alias is necessary because tree-sitter will match $.builtin_type below before $.identifier here
+          // HACK: the aliases here are necessary because tree-sitter will match the rules below before $._field_identifier here
           field('name', choice(
-            $.identifier,
-            alias($.builtin_type, $.identifier),
-            alias($.primitive_value, $.identifier),
+            $._field_identifier,
+            alias($.builtin_type, $.field_identifier),
+            alias($.primitive_value, $.field_identifier),
           )),
           ':',
           field('type', $._type_expression),
@@ -782,7 +782,7 @@ export default grammar({
       $.parenthesized_expression,
       $.labeled_block_expression,
       $.switch_expression,
-      alias($._field_suffix, $.field_expression), // DOT IDENTIFIER
+      alias($._field_suffix, $.dot_expression), // DOT IDENTIFIER
       $.identifier,
       $.primitive_value, // Technically should be IDENTIFIER, but this way they can be highlighted separately
       $.float,
@@ -869,7 +869,7 @@ export default grammar({
 
     _field_suffix: $ => seq(
       '.',
-      field('member', $.identifier),
+      $._field_identifier,
     ),
 
     _index_suffix: $ => seq(
@@ -901,7 +901,7 @@ export default grammar({
 
     field_initializer: $ => seq(
       '.',
-      $.identifier,
+      $._field_identifier,
       '=',
       $._full_expression,
     ),
@@ -1055,6 +1055,7 @@ export default grammar({
 
     identifier: $ => choice($._identifier, seq('@', alias($.string, $._string))),
     _identifier: _ => /[A-Za-z_][A-Za-z0-9_]*/,
+    _field_identifier: $ => alias($.identifier, $.field_identifier),
     primitive_value: $ => choice(
       'undefined',
       'null',

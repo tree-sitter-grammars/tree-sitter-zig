@@ -45,10 +45,6 @@
 (payload
   (identifier) @variable.parameter)
 
-; Enum Literals
-(field_expression
-  member: (identifier) @constant)
-
 ; Labels
 (block_label
   (identifier) @label)
@@ -57,32 +53,23 @@
   (identifier) @label)
 
 ; Fields
-(field_initializer
-  .
-  (identifier) @variable.member)
-
-(suffix_expression
-  (field_expression
-    member: (identifier) @variable.member))
+(field_identifier) @variable.member
 
 (suffix_expression
   head: (_)
   (field_expression
-    member: (identifier) @type
+    (field_identifier) @type
     (#lua-match? @type "^[A-Z_][a-zA-Z0-9_]*")))
 
 (suffix_expression
   head: (_)
   (field_expression
-    member: (identifier) @constant
+    (field_identifier) @constant
     (#lua-match? @constant "^[A-Z][A-Z_0-9]+$")))
 
-(container_field
-  name: (identifier) @variable.member)
-
-(struct_declaration
-  (container_field
-    name: (identifier) @variable.member))
+; Enum Literals
+(dot_expression
+  (field_identifier) @constant)
 
 (enum_declaration
   (container_field
@@ -91,8 +78,7 @@
 ; highlight fields in a union that are just an identifier as an enum variant
 (union_declaration
   (container_field
-    name: (identifier) @constant
-    !type))
+    name: (identifier) @constant))
 
 ; Functions
 (builtin_identifier) @function.builtin
@@ -107,7 +93,7 @@
 
 (suffix_expression
   (field_expression
-    member: (identifier) @function.method)
+    (field_identifier) @function.method)
   .
   arguments: (_))
 

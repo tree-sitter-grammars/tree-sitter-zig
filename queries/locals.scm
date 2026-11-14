@@ -84,12 +84,12 @@
   (#set! reference.kind "type"))
 
 (field_expression
-  member: (identifier) @local.reference
+  (field_identifier) @local.reference
   (#set! reference.kind "field"))
 
 (suffix_expression
   (field_expression
-    member: (identifier) @local.reference
+    (field_identifier) @local.reference
     (#set! reference.kind "function"))
   .
   arguments: (_))
