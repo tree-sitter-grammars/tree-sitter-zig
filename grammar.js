@@ -208,7 +208,12 @@ module.exports = grammar({
       optional($.address_space),
       optional($.link_section),
       optional($.calling_convention),
-      field('type', choice($.type_expression, $.if_type_expression, $.comptime_type_expression)),
+      field('type', choice(
+        alias($.inferred_error_union_type, $.error_union_type),
+        $.type_expression,
+        $.if_type_expression,
+        $.comptime_type_expression,
+      )),
     ),
 
     parameters: $ => seq('(', optionalCommaSep($.parameter), ')'),
@@ -697,8 +702,10 @@ module.exports = grammar({
       $.type_expression,
     )),
 
+    inferred_error_union_type: $ => prec.right(-1, seq('!', field('ok', $.type_expression))),
+
     error_union_type: $ => prec.right(2, seq(
-      optional(field('error', $.type_expression)),
+      field('error', $.type_expression),
       '!',
       field('ok', $.type_expression),
     )),
