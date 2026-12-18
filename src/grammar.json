@@ -4972,7 +4972,7 @@
     },
     "inferred_error_union_type": {
       "type": "PREC_RIGHT",
-      "value": 2,
+      "value": -1,
       "content": {
         "type": "SEQ",
         "members": [

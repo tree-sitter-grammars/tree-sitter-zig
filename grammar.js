@@ -702,7 +702,7 @@ module.exports = grammar({
       $.type_expression,
     )),
 
-    inferred_error_union_type: $ => prec.right(2, seq('!', field('ok', $.type_expression))),
+    inferred_error_union_type: $ => prec.right(-1, seq('!', field('ok', $.type_expression))),
 
     error_union_type: $ => prec.right(2, seq(
       field('error', $.type_expression),
