@@ -28,12 +28,23 @@ jobs:
 
       - name: Run tests
         uses: tree-sitter/parser-test-action@v3
+        with:
+          test-rust: ${{runner.os == 'Linux'}}
+          test-node: ${{runner.os == 'Linux'}}
+          test-python: ${{runner.os == 'Linux'}}
+          test-go: ${{runner.os == 'Linux'}}
+          test-swift: ${{runner.os == 'Linux'}}
 
       - name: Set up examples (zig)
         uses: mlugg/setup-zig@v2
         with:
           version: 0.17.1
           use-cache: false
+
+      # parser-test-action does not pass the option that the tests need
+      - name: Test Zig bindings
+        if: runner.os == 'Linux'
+        run: zig build -Dtest test
 
       - name: Copy examples (zig)
         shell: bash
