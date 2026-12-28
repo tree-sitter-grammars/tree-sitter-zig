@@ -476,3 +476,103 @@ const h = i[0..j: { break :j k; } :null];
                 (break_label
                   (identifier))
                 (identifier)))))))))
+
+================================================================================
+Fields of expressions
+================================================================================
+
+const a = if (b) c else d;
+const e = for (f) |g| g else h;
+const i = while (j) : (k += 1) l else m;
+const n = o catch p;
+const q = switch (r) {
+    1, 2...3 => s,
+    else => t,
+};
+const u = v{ .w = x };
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    name: (identifier)
+    value: (if_expression
+      condition: (identifier)
+      body: (identifier)
+      alternative: (identifier)))
+  (variable_declaration
+    name: (identifier)
+    value: (for_expression
+      (identifier)
+      (payload
+        (identifier))
+      body: (identifier)
+      alternative: (identifier)))
+  (variable_declaration
+    name: (identifier)
+    value: (while_expression
+      condition: (identifier)
+      update: (assignment_expression
+        left: (identifier)
+        right: (integer))
+      body: (identifier)
+      alternative: (identifier)))
+  (variable_declaration
+    name: (identifier)
+    value: (catch_expression
+      left: (identifier)
+      right: (identifier)))
+  (variable_declaration
+    name: (identifier)
+    value: (switch_expression
+      value: (identifier)
+      (switch_case
+        pattern: (integer)
+        pattern: (integer)
+        pattern: (integer)
+        body: (identifier))
+      (switch_case
+        body: (identifier))))
+  (variable_declaration
+    name: (identifier)
+    value: (struct_initializer
+      type: (identifier)
+      (initializer_list
+        (field_initializer
+          name: (identifier)
+          value: (identifier))))))
+
+================================================================================
+Fields of types
+================================================================================
+
+const T = struct {
+    a: [*:0]u8 = b,
+    c: [d:e]f,
+    g: if (h) i else j,
+};
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    name: (identifier)
+    value: (struct_declaration
+      (container_field
+        name: (identifier)
+        type: (pointer_type
+          sentinel: (integer)
+          type: (builtin_type))
+        value: (identifier))
+      (container_field
+        name: (identifier)
+        type: (array_type
+          length: (identifier)
+          sentinel: (identifier)
+          type: (identifier)))
+      (container_field
+        name: (identifier)
+        type: (if_type_expression
+          condition: (identifier)
+          body: (identifier)
+          alternative: (identifier))))))
