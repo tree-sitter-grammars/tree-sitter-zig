@@ -1,0 +1,132 @@
+================================================================================
+Empty containers
+================================================================================
+
+const S = struct {};
+const E = enum {};
+const U = union(enum) {};
+const O = opaque {};
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (struct_declaration))
+  (variable_declaration
+    (identifier)
+    (enum_declaration))
+  (variable_declaration
+    (identifier)
+    (union_declaration))
+  (variable_declaration
+    (identifier)
+    (opaque_declaration)))
+
+================================================================================
+Empty container as a type
+================================================================================
+
+x: struct {} = .{},
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (container_field
+    (identifier)
+    (struct_declaration)
+    (anonymous_struct_initializer
+      (initializer_list))))
+
+================================================================================
+Container with fields
+================================================================================
+
+const S = extern struct {
+    a: u8,
+    b: u8 = 1,
+};
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (struct_declaration
+      (container_field
+        (identifier)
+        (builtin_type))
+      (container_field
+        (identifier)
+        (builtin_type)
+        (integer)))))
+
+================================================================================
+Packed containers
+================================================================================
+
+const A = packed struct(u8) { a: u8 };
+const B = bitpack struct(u8) { a: u8 };
+const C = bitpack union { a: u8 };
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (struct_declaration
+      (builtin_type)
+      (container_field
+        (identifier)
+        (builtin_type))))
+  (variable_declaration
+    (identifier)
+    (struct_declaration
+      (builtin_type)
+      (container_field
+        (identifier)
+        (builtin_type))))
+  (variable_declaration
+    (identifier)
+    (union_declaration
+      (container_field
+        (identifier)
+        (builtin_type)))))
+
+================================================================================
+`bitpack` as an identifier
+================================================================================
+
+const bitpack = 1;
+
+fn f(bitpack: T) void {
+    bitpack.a();
+    g(.bitpack);
+}
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (integer))
+  (function_declaration
+    (identifier)
+    (parameters
+      (parameter
+        (identifier)
+        (identifier)))
+    (builtin_type)
+    (block
+      (expression_statement
+        (call_expression
+          (field_expression
+            (identifier)
+            (identifier))
+          (arguments)))
+      (expression_statement
+        (call_expression
+          (identifier)
+          (arguments
+            (field_expression
+              (identifier))))))))
