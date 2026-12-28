@@ -121,12 +121,17 @@
 ] @keyword.type
 
 [
-  "async"
-  "await"
   "suspend"
   "nosuspend"
   "resume"
 ] @keyword.coroutine
+
+; can also be identifiers
+(async_expression
+  "async" @keyword.coroutine)
+
+(await_expression
+  "await" @keyword.coroutine)
 
 "fn" @keyword.function
 

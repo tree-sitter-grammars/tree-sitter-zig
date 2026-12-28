@@ -377,3 +377,47 @@ const e: if (b) T else U = f;
       (identifier)
       (identifier))
     (identifier)))
+
+================================================================================
+`async` and `await` as identifiers
+================================================================================
+
+const a = async b(c);
+const d = await e;
+const async = .async;
+const f = async.g(await);
+const h = await(i, j);
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (async_expression
+      (call_expression
+        (identifier)
+        (arguments
+          (identifier)))))
+  (variable_declaration
+    (identifier)
+    (await_expression
+      (identifier)))
+  (variable_declaration
+    (identifier)
+    (field_expression
+      (identifier)))
+  (variable_declaration
+    (identifier)
+    (call_expression
+      (field_expression
+        (identifier)
+        (identifier))
+      (arguments
+        (identifier))))
+  (variable_declaration
+    (identifier)
+    (call_expression
+      (identifier)
+      (arguments
+        (identifier)
+        (identifier)))))

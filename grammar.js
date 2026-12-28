@@ -860,6 +860,7 @@ export default grammar({
     identifier: $ => choice(
       $._identifier,
       'bitpack', // only a keyword since Zig 0.18
+      prec(PREC.UNARY + 1, choice('async', 'await')), // no longer keywords since Zig 0.15
       seq('@', $.string),
     ),
     _identifier: _ => /[A-Za-z_][A-Za-z0-9_]*/,
