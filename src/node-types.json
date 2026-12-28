@@ -383,11 +383,7 @@
       "required": false,
       "types": [
         {
-          "type": "multiline_string",
-          "named": true
-        },
-        {
-          "type": "string",
+          "type": "expression",
           "named": true
         }
       ]
