@@ -223,3 +223,48 @@ fn f() void {
           (block))
         (switch_case
           (block))))))
+
+================================================================================
+Labeled bodies
+================================================================================
+
+fn f() void {
+    if (a) b: {} else c: {}
+    defer d: {}
+    switch (e) {
+        true => true: {},
+    }
+}
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (function_declaration
+    (identifier)
+    (parameters)
+    (builtin_type)
+    (block
+      (if_statement
+        (identifier)
+        (labeled_statement
+          (block_label
+            (identifier))
+          (block))
+        (else_clause
+          (labeled_statement
+            (block_label
+              (identifier))
+            (block))))
+      (defer_statement
+        (labeled_statement
+          (block_label
+            (identifier))
+          (block)))
+      (switch_expression
+        (identifier)
+        (switch_case
+          (boolean)
+          (labeled_type_expression
+            (block_label
+              (identifier))
+            (block)))))))
