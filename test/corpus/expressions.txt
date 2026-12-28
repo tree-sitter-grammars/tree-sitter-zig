@@ -421,3 +421,58 @@ const h = await(i, j);
       (arguments
         (identifier)
         (identifier)))))
+
+================================================================================
+Labels and sentinels in brackets
+================================================================================
+
+const a: [b: { break :b 1; } + 1]u8 = c;
+const d: [e:0]u8 = f[0..g :0];
+const h = i[0..j: { break :j k; } :null];
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (array_type
+      (binary_expression
+        (labeled_type_expression
+          (block_label
+            (identifier))
+          (block
+            (expression_statement
+              (break_expression
+                (break_label
+                  (identifier))
+                (integer)))))
+        (integer))
+      (builtin_type))
+    (identifier))
+  (variable_declaration
+    (identifier)
+    (array_type
+      (identifier)
+      (integer)
+      (builtin_type))
+    (index_expression
+      (identifier)
+      (range_expression
+        (integer)
+        (identifier))
+      (integer)))
+  (variable_declaration
+    (identifier)
+    (index_expression
+      (identifier)
+      (range_expression
+        (integer)
+        (labeled_type_expression
+          (block_label
+            (identifier))
+          (block
+            (expression_statement
+              (break_expression
+                (break_label
+                  (identifier))
+                (identifier)))))))))

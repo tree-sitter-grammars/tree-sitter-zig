@@ -74,6 +74,9 @@ export default grammar({
     // `inline` can belong to a switch case or to a loop in it
     [$.for_expression],
     [$.while_expression],
+    // `[a: {}]` starts with a label, but `[a:b]` has a sentinel
+    [$.block_label, $._primary_expression],
+    [$.block_label, $.boolean],
   ],
 
   extras: $ => [
@@ -127,7 +130,7 @@ export default grammar({
       $.block,
     )),
 
-    container_field: $ => seq(
+    container_field: $ => prec(1, seq(
       optional('comptime'),
       choice(
         seq(
@@ -140,7 +143,7 @@ export default grammar({
       ),
       optional($.byte_alignment),
       optional($._initializer),
-    ),
+    )),
 
     // the name of an enum or union field, or the type of a tuple field
     _bare_field: $ => prec(1, choice(
@@ -166,9 +169,9 @@ export default grammar({
     _local_variable_declaration: $ => seq(
       choice(
         $._variable_declaration_header,
-        seq(choice($._primary_expression, $._destructuring), ',', $._variable_declaration_header),
+        seq(choice(field('left', $._primary_expression), $._destructuring), ',', $._variable_declaration_header),
       ),
-      repeat(seq(',', choice($._variable_declaration_header, $._primary_expression))),
+      repeat(seq(',', choice($._variable_declaration_header, field('left', $._primary_expression)))),
       optional($._initializer),
       ';',
     ),
@@ -219,7 +222,7 @@ export default grammar({
 
     parameters: $ => seq('(', optionalCommaSep($.parameter), ')'),
 
-    parameter: $ => choice(
+    parameter: $ => prec(1, choice(
       seq(
         optional(choice('noalias', 'comptime')),
         choice(
@@ -232,7 +235,7 @@ export default grammar({
         ),
       ),
       '...',
-    ),
+    )),
 
     using_namespace_declaration: $ => seq(
       optional('pub'),
@@ -327,7 +330,12 @@ export default grammar({
       $.expression_statement,
     ),
 
-    _labeled_block: $ => prec(1, seq(optional($.block_label), $.block)),
+    _labeled_block: $ => prec(1, choice(
+      $.block,
+      alias($._block_with_label, $.labeled_statement),
+    )),
+
+    _block_with_label: $ => prec(1, seq($.block_label, $.block)),
 
     labeled_statement: $ => prec(1, seq(
       $.block_label,
@@ -757,7 +765,7 @@ export default grammar({
 
     parenthesized_expression: $ => $._parenthesized,
 
-    block_label: $ => prec(-1, seq(
+    block_label: $ => prec.dynamic(1, seq(
       $._field_name,
       ':',
     )),
