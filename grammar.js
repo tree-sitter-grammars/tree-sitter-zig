@@ -152,7 +152,7 @@ export default grammar({
       $._special_name,
     )),
 
-    _initializer: $ => seq('=', $.expression),
+    _initializer: $ => seq('=', field('value', $.expression)),
 
     variable_declaration: $ => seq(
       optional('pub'),
@@ -400,7 +400,7 @@ export default grammar({
       field('condition', $.expression),
       ')',
       optional($.payload),
-      optional(seq(':', '(', $._statement_expression, ')')),
+      optional(seq(':', '(', field('update', $._statement_expression), ')')),
     ),
 
     _conditional_body: $ => choice(
@@ -482,11 +482,15 @@ export default grammar({
 
     if_expression: $ => prec.right(seq(
       $._if_prefix,
-      $._expression_or_assignment,
+      field('body', $._expression_or_assignment),
       optional($._else_expression),
     )),
 
-    _else_expression: $ => prec.right(seq('else', optional($.payload), $._expression_or_assignment)),
+    _else_expression: $ => prec.right(seq(
+      'else',
+      optional($.payload),
+      field('alternative', $._expression_or_assignment),
+    )),
 
     // The parts after an optional label and `inline` are separate rules, since the parser would need states for every
     // combination otherwise.
@@ -494,15 +498,15 @@ export default grammar({
 
     _for_loop: $ => prec.right(seq(
       $._for_prefix,
-      $._expression_or_assignment,
-      optional(seq('else', $._expression_or_assignment)),
+      field('body', $._expression_or_assignment),
+      optional(seq('else', field('alternative', $._expression_or_assignment))),
     )),
 
     while_expression: $ => seq(optional($.block_label), optional('inline'), $._while_loop),
 
     _while_loop: $ => prec.right(seq(
       $._while_prefix,
-      $._expression_or_assignment,
+      field('body', $._expression_or_assignment),
       optional($._else_expression),
     )),
 
@@ -568,16 +572,18 @@ export default grammar({
     try_expression: $ => prec(PREC.UNARY, seq('try', $.expression)),
 
     catch_expression: $ => prec.left(PREC.BITWISE, seq(
-      $.expression,
+      field('left', $.expression),
       'catch',
       optional($.payload),
-      $.expression,
+      field('right', $.expression),
     )),
 
     switch_expression: $ => seq(
       optional($.block_label),
       'switch',
-      '(', $.expression, ')',
+      '(',
+      field('value', $.expression),
+      ')',
       '{',
       optionalCommaSep($.switch_case),
       '}',
@@ -586,12 +592,15 @@ export default grammar({
       $._switch_case_exp,
       '=>',
       optional($.payload),
-      $._expression_or_assignment,
+      field('body', $._expression_or_assignment),
     ),
     _switch_case_exp: $ => seq(
       optional('inline'),
       choice(
-        optionalCommaSep1(seq($.expression, optional(seq('...', $.expression)))),
+        optionalCommaSep1(seq(
+          field('pattern', $.expression),
+          optional(seq('...', field('pattern', $.expression))),
+        )),
         'else',
       ),
     ),
@@ -654,7 +663,7 @@ export default grammar({
         'volatile',
         'allowzero',
       )),
-      $._type,
+      field('type', $._type),
     ),
 
     pointer_type: $ => seq(
@@ -663,7 +672,7 @@ export default grammar({
         seq(
           '[',
           '*',
-          optional(choice('c', seq(':', $.expression))),
+          optional(choice('c', seq(':', field('sentinel', $.expression)))),
           ']',
         ),
       ),
@@ -680,15 +689,15 @@ export default grammar({
         'volatile',
         'allowzero',
       )),
-      $._type,
+      field('type', $._type),
     ),
 
     array_type: $ => seq(
       '[',
-      $.expression,
-      optional(seq(':', $.expression)),
+      field('length', $.expression),
+      optional(seq(':', field('sentinel', $.expression))),
       ']',
-      $._type,
+      field('type', $._type),
     ),
 
     inferred_error_union_type: $ => seq('!', field('ok', $._type)),
@@ -735,7 +744,7 @@ export default grammar({
 
     anonymous_struct_initializer: $ => seq('.', $.initializer_list),
 
-    struct_initializer: $ => seq($.type_expression, $.initializer_list),
+    struct_initializer: $ => seq(field('type', $.type_expression), $.initializer_list),
 
     initializer_list: $ => seq(
       '{',
@@ -748,9 +757,9 @@ export default grammar({
 
     field_initializer: $ => seq(
       '.',
-      $._name,
+      field('name', $._name),
       '=',
-      $.expression,
+      field('value', $.expression),
     ),
 
     labeled_type_expression: $ => seq($.block_label, $.block),
@@ -759,8 +768,8 @@ export default grammar({
 
     if_type_expression: $ => prec.right(seq(
       $._if_prefix,
-      $._type,
-      optional(seq('else', optional($.payload), $._type)),
+      field('body', $._type),
+      optional(seq('else', optional($.payload), field('alternative', $._type))),
     )),
 
     parenthesized_expression: $ => $._parenthesized,
