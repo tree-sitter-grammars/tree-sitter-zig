@@ -1,0 +1,154 @@
+================================================================================
+Boolean negation
+================================================================================
+
+const a = !b;
+const c = !d();
+const e = !f.g and !h;
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (unary_expression
+      (identifier)))
+  (variable_declaration
+    (identifier)
+    (unary_expression
+      (call_expression
+        (identifier)
+        (arguments))))
+  (variable_declaration
+    (identifier)
+    (binary_expression
+      (unary_expression
+        (field_expression
+          (identifier)
+          (identifier)))
+      (unary_expression
+        (identifier)))))
+
+================================================================================
+Error unions
+================================================================================
+
+fn f() !T {}
+
+fn g() E!T {}
+
+const a: E!T = b;
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (function_declaration
+    (identifier)
+    (parameters)
+    (error_union_type
+      (identifier))
+    (block))
+  (function_declaration
+    (identifier)
+    (parameters)
+    (error_union_type
+      (identifier)
+      (identifier))
+    (block))
+  (variable_declaration
+    (identifier)
+    (error_union_type
+      (identifier)
+      (identifier))
+    (identifier)))
+
+================================================================================
+Assembly with string clobbers
+================================================================================
+
+const a = asm volatile ("syscall"
+    : [ret] "={rax}" (-> usize),
+    : [number] "{rax}" (n),
+    : "rcx", "r11"
+);
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (asm_expression
+      (string
+        (string_content))
+      (asm_output
+        (asm_output_item
+          (identifier)
+          (string
+            (string_content))
+          (builtin_type))
+        (asm_input
+          (asm_input_item
+            (identifier)
+            (string
+              (string_content))
+            (identifier))
+          (asm_clobbers
+            (string
+              (string_content))
+            (string
+              (string_content))))))))
+
+================================================================================
+Assembly with struct clobbers
+================================================================================
+
+const a = asm volatile ("syscall"
+    : [ret] "={rax}" (-> usize),
+    : [number] "{rax}" (n),
+    : .{ .rcx = true, .r11 = true });
+const b = asm ("" ::: .{ .memory = true });
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (asm_expression
+      (string
+        (string_content))
+      (asm_output
+        (asm_output_item
+          (identifier)
+          (string
+            (string_content))
+          (builtin_type))
+        (asm_input
+          (asm_input_item
+            (identifier)
+            (string
+              (string_content))
+            (identifier))
+          (asm_clobbers
+            (anonymous_struct_initializer
+              (initializer_list
+                (assignment_expression
+                  (field_expression
+                    (identifier))
+                  (boolean))
+                (assignment_expression
+                  (field_expression
+                    (identifier))
+                  (boolean)))))))))
+  (variable_declaration
+    (identifier)
+    (asm_expression
+      (string)
+      (asm_output
+        (asm_input
+          (asm_clobbers
+            (anonymous_struct_initializer
+              (initializer_list
+                (assignment_expression
+                  (field_expression
+                    (identifier))
+                  (boolean))))))))))
