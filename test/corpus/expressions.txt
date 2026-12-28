@@ -576,3 +576,23 @@ const T = struct {
           condition: (identifier)
           body: (identifier)
           alternative: (identifier))))))
+
+================================================================================
+Multiline strings
+================================================================================
+
+const a =
+    \\ b // c
+
+    \\
+    \\d
+;
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    name: (identifier)
+    value: (multiline_string
+      (string_content)
+      (string_content))))
