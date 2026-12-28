@@ -28,6 +28,7 @@ const builtinTypes = [
   'f16',
   'f32',
   'f64',
+  'f80',
   'f128',
   'void',
   'type',
@@ -39,6 +40,7 @@ const builtinTypes = [
   'usize',
   'comptime_int',
   'comptime_float',
+  'c_char',
   'c_short',
   'c_ushort',
   'c_int',
@@ -48,7 +50,7 @@ const builtinTypes = [
   'c_longlong',
   'c_ulonglong',
   'c_longdouble',
-  /(i|u)[1-9][0-9]*/,
+  /[iu][0-9]+/,
 ];
 
 export default grammar({

@@ -9,9 +9,9 @@
 #define LANGUAGE_VERSION 15
 #define STATE_COUNT 1846
 #define LARGE_STATE_COUNT 941
-#define SYMBOL_COUNT 274
+#define SYMBOL_COUNT 276
 #define ALIAS_COUNT 1
-#define TOKEN_COUNT 155
+#define TOKEN_COUNT 157
 #define EXTERNAL_TOKEN_COUNT 0
 #define FIELD_COUNT 17
 #define MAX_ALIAS_SEQUENCE_LENGTH 11
@@ -150,150 +150,152 @@ enum ts_symbol_identifiers {
   anon_sym_f16 = 128,
   anon_sym_f32 = 129,
   anon_sym_f64 = 130,
-  anon_sym_f128 = 131,
-  anon_sym_void = 132,
-  anon_sym_type = 133,
-  anon_sym_anyerror = 134,
-  anon_sym_anyopaque = 135,
-  anon_sym_anytype = 136,
-  anon_sym_noreturn = 137,
-  anon_sym_isize = 138,
-  anon_sym_usize = 139,
-  anon_sym_comptime_int = 140,
-  anon_sym_comptime_float = 141,
-  anon_sym_c_short = 142,
-  anon_sym_c_ushort = 143,
-  anon_sym_c_int = 144,
-  anon_sym_c_uint = 145,
-  anon_sym_c_long = 146,
-  anon_sym_c_ulong = 147,
-  anon_sym_c_longlong = 148,
-  anon_sym_c_ulonglong = 149,
-  anon_sym_c_longdouble = 150,
-  aux_sym_builtin_type_token1 = 151,
-  sym_builtin_identifier = 152,
-  anon_sym_AT = 153,
-  sym_comment = 154,
-  sym_source_file = 155,
-  sym__container_members = 156,
-  sym_test_declaration = 157,
-  sym_comptime_declaration = 158,
-  sym_container_field = 159,
-  sym_variable_declaration = 160,
-  sym__variable_declaration_expression_statement = 161,
-  sym__variable_declaration_header = 162,
-  sym_function_declaration = 163,
-  sym__function_prototype = 164,
-  sym_parameters = 165,
-  sym_parameter = 166,
-  sym_using_namespace_declaration = 167,
-  sym_block = 168,
-  sym_struct_declaration = 169,
-  sym_opaque_declaration = 170,
-  sym_enum_declaration = 171,
-  sym_union_declaration = 172,
-  sym_error_set_declaration = 173,
-  sym_statement = 174,
-  sym_comptime_statement = 175,
-  sym_nosuspend_statement = 176,
-  sym_suspend_statement = 177,
-  sym_defer_statement = 178,
-  sym_errdefer_statement = 179,
-  sym__block_expr_statement = 180,
-  sym_block_expression = 181,
-  sym_labeled_statement = 182,
-  sym_expression_statement = 183,
-  sym_if_statement = 184,
-  sym__if_prefix = 185,
-  sym_else_clause = 186,
-  sym_for_statement = 187,
-  sym__for_prefix = 188,
-  sym_while_statement = 189,
-  sym__while_prefix = 190,
-  sym__conditional_body = 191,
-  sym_payload = 192,
-  sym_byte_alignment = 193,
-  sym_address_space = 194,
-  sym_link_section = 195,
-  sym_calling_convention = 196,
-  sym_expression = 197,
-  sym_asm_expression = 198,
-  sym_asm_output = 199,
-  sym_asm_output_item = 200,
-  sym_asm_input = 201,
-  sym_asm_input_item = 202,
-  sym_asm_clobbers = 203,
-  sym_if_expression = 204,
-  sym_for_expression = 205,
-  sym_while_expression = 206,
-  sym_assignment_expression = 207,
-  sym_unary_expression = 208,
-  sym_binary_expression = 209,
-  sym_comptime_expression = 210,
-  sym_async_expression = 211,
-  sym_await_expression = 212,
-  sym_nosuspend_expression = 213,
-  sym_continue_expression = 214,
-  sym_resume_expression = 215,
-  sym_return_expression = 216,
-  sym_break_expression = 217,
-  sym_try_expression = 218,
-  sym_catch_expression = 219,
-  sym_switch_expression = 220,
-  sym_switch_case = 221,
-  sym__switch_case_exp = 222,
-  sym_type_expression = 223,
-  sym_primary_type_expression = 224,
-  sym_nullable_type = 225,
-  sym_anyframe_type = 226,
-  sym_slice_type = 227,
-  sym_pointer_type = 228,
-  sym_array_type = 229,
-  sym_inferred_error_union_type = 230,
-  sym_error_union_type = 231,
-  sym_field_expression = 232,
-  sym_index_expression = 233,
-  sym_dereference_expression = 234,
-  sym_null_coercion_expression = 235,
-  sym_range_expression = 236,
-  sym_call_expression = 237,
-  sym_anonymous_struct_initializer = 238,
-  sym_struct_initializer = 239,
-  sym_initializer_list = 240,
-  sym_field_initializer = 241,
-  sym_labeled_type_expression = 242,
-  sym_comptime_type_expression = 243,
-  sym_if_type_expression = 244,
-  sym_parenthesized_expression = 245,
-  sym_block_label = 246,
-  sym_break_label = 247,
-  sym_arguments = 248,
-  sym_builtin_function = 249,
-  sym_string = 250,
-  sym_multiline_string = 251,
-  sym_character = 252,
-  sym_boolean = 253,
-  sym_builtin_type = 254,
-  sym_error_type = 255,
-  sym_identifier = 256,
-  aux_sym__container_members_repeat1 = 257,
-  aux_sym__variable_declaration_expression_statement_repeat1 = 258,
-  aux_sym_parameters_repeat1 = 259,
-  aux_sym_block_repeat1 = 260,
-  aux_sym_error_set_declaration_repeat1 = 261,
-  aux_sym__for_prefix_repeat1 = 262,
-  aux_sym_payload_repeat1 = 263,
-  aux_sym_asm_output_repeat1 = 264,
-  aux_sym_asm_input_repeat1 = 265,
-  aux_sym_asm_clobbers_repeat1 = 266,
-  aux_sym_switch_expression_repeat1 = 267,
-  aux_sym__switch_case_exp_repeat1 = 268,
-  aux_sym_slice_type_repeat1 = 269,
-  aux_sym_pointer_type_repeat1 = 270,
-  aux_sym_initializer_list_repeat1 = 271,
-  aux_sym_string_repeat1 = 272,
-  aux_sym_multiline_string_repeat1 = 273,
-  alias_sym_function_signature = 274,
+  anon_sym_f80 = 131,
+  anon_sym_f128 = 132,
+  anon_sym_void = 133,
+  anon_sym_type = 134,
+  anon_sym_anyerror = 135,
+  anon_sym_anyopaque = 136,
+  anon_sym_anytype = 137,
+  anon_sym_noreturn = 138,
+  anon_sym_isize = 139,
+  anon_sym_usize = 140,
+  anon_sym_comptime_int = 141,
+  anon_sym_comptime_float = 142,
+  anon_sym_c_char = 143,
+  anon_sym_c_short = 144,
+  anon_sym_c_ushort = 145,
+  anon_sym_c_int = 146,
+  anon_sym_c_uint = 147,
+  anon_sym_c_long = 148,
+  anon_sym_c_ulong = 149,
+  anon_sym_c_longlong = 150,
+  anon_sym_c_ulonglong = 151,
+  anon_sym_c_longdouble = 152,
+  aux_sym_builtin_type_token1 = 153,
+  sym_builtin_identifier = 154,
+  anon_sym_AT = 155,
+  sym_comment = 156,
+  sym_source_file = 157,
+  sym__container_members = 158,
+  sym_test_declaration = 159,
+  sym_comptime_declaration = 160,
+  sym_container_field = 161,
+  sym_variable_declaration = 162,
+  sym__variable_declaration_expression_statement = 163,
+  sym__variable_declaration_header = 164,
+  sym_function_declaration = 165,
+  sym__function_prototype = 166,
+  sym_parameters = 167,
+  sym_parameter = 168,
+  sym_using_namespace_declaration = 169,
+  sym_block = 170,
+  sym_struct_declaration = 171,
+  sym_opaque_declaration = 172,
+  sym_enum_declaration = 173,
+  sym_union_declaration = 174,
+  sym_error_set_declaration = 175,
+  sym_statement = 176,
+  sym_comptime_statement = 177,
+  sym_nosuspend_statement = 178,
+  sym_suspend_statement = 179,
+  sym_defer_statement = 180,
+  sym_errdefer_statement = 181,
+  sym__block_expr_statement = 182,
+  sym_block_expression = 183,
+  sym_labeled_statement = 184,
+  sym_expression_statement = 185,
+  sym_if_statement = 186,
+  sym__if_prefix = 187,
+  sym_else_clause = 188,
+  sym_for_statement = 189,
+  sym__for_prefix = 190,
+  sym_while_statement = 191,
+  sym__while_prefix = 192,
+  sym__conditional_body = 193,
+  sym_payload = 194,
+  sym_byte_alignment = 195,
+  sym_address_space = 196,
+  sym_link_section = 197,
+  sym_calling_convention = 198,
+  sym_expression = 199,
+  sym_asm_expression = 200,
+  sym_asm_output = 201,
+  sym_asm_output_item = 202,
+  sym_asm_input = 203,
+  sym_asm_input_item = 204,
+  sym_asm_clobbers = 205,
+  sym_if_expression = 206,
+  sym_for_expression = 207,
+  sym_while_expression = 208,
+  sym_assignment_expression = 209,
+  sym_unary_expression = 210,
+  sym_binary_expression = 211,
+  sym_comptime_expression = 212,
+  sym_async_expression = 213,
+  sym_await_expression = 214,
+  sym_nosuspend_expression = 215,
+  sym_continue_expression = 216,
+  sym_resume_expression = 217,
+  sym_return_expression = 218,
+  sym_break_expression = 219,
+  sym_try_expression = 220,
+  sym_catch_expression = 221,
+  sym_switch_expression = 222,
+  sym_switch_case = 223,
+  sym__switch_case_exp = 224,
+  sym_type_expression = 225,
+  sym_primary_type_expression = 226,
+  sym_nullable_type = 227,
+  sym_anyframe_type = 228,
+  sym_slice_type = 229,
+  sym_pointer_type = 230,
+  sym_array_type = 231,
+  sym_inferred_error_union_type = 232,
+  sym_error_union_type = 233,
+  sym_field_expression = 234,
+  sym_index_expression = 235,
+  sym_dereference_expression = 236,
+  sym_null_coercion_expression = 237,
+  sym_range_expression = 238,
+  sym_call_expression = 239,
+  sym_anonymous_struct_initializer = 240,
+  sym_struct_initializer = 241,
+  sym_initializer_list = 242,
+  sym_field_initializer = 243,
+  sym_labeled_type_expression = 244,
+  sym_comptime_type_expression = 245,
+  sym_if_type_expression = 246,
+  sym_parenthesized_expression = 247,
+  sym_block_label = 248,
+  sym_break_label = 249,
+  sym_arguments = 250,
+  sym_builtin_function = 251,
+  sym_string = 252,
+  sym_multiline_string = 253,
+  sym_character = 254,
+  sym_boolean = 255,
+  sym_builtin_type = 256,
+  sym_error_type = 257,
+  sym_identifier = 258,
+  aux_sym__container_members_repeat1 = 259,
+  aux_sym__variable_declaration_expression_statement_repeat1 = 260,
+  aux_sym_parameters_repeat1 = 261,
+  aux_sym_block_repeat1 = 262,
+  aux_sym_error_set_declaration_repeat1 = 263,
+  aux_sym__for_prefix_repeat1 = 264,
+  aux_sym_payload_repeat1 = 265,
+  aux_sym_asm_output_repeat1 = 266,
+  aux_sym_asm_input_repeat1 = 267,
+  aux_sym_asm_clobbers_repeat1 = 268,
+  aux_sym_switch_expression_repeat1 = 269,
+  aux_sym__switch_case_exp_repeat1 = 270,
+  aux_sym_slice_type_repeat1 = 271,
+  aux_sym_pointer_type_repeat1 = 272,
+  aux_sym_initializer_list_repeat1 = 273,
+  aux_sym_string_repeat1 = 274,
+  aux_sym_multiline_string_repeat1 = 275,
+  alias_sym_function_signature = 276,
 };
 
 static const char * const ts_symbol_names[] = {
@@ -428,6 +430,7 @@ static const char * const ts_symbol_names[] = {
   [anon_sym_f16] = "f16",
   [anon_sym_f32] = "f32",
   [anon_sym_f64] = "f64",
+  [anon_sym_f80] = "f80",
   [anon_sym_f128] = "f128",
   [anon_sym_void] = "void",
   [anon_sym_type] = "type",
@@ -439,6 +442,7 @@ static const char * const ts_symbol_names[] = {
   [anon_sym_usize] = "usize",
   [anon_sym_comptime_int] = "comptime_int",
   [anon_sym_comptime_float] = "comptime_float",
+  [anon_sym_c_char] = "c_char",
   [anon_sym_c_short] = "c_short",
   [anon_sym_c_ushort] = "c_ushort",
   [anon_sym_c_int] = "c_int",
@@ -706,6 +710,7 @@ static const TSSymbol ts_symbol_map[] = {
   [anon_sym_f16] = anon_sym_f16,
   [anon_sym_f32] = anon_sym_f32,
   [anon_sym_f64] = anon_sym_f64,
+  [anon_sym_f80] = anon_sym_f80,
   [anon_sym_f128] = anon_sym_f128,
   [anon_sym_void] = anon_sym_void,
   [anon_sym_type] = anon_sym_type,
@@ -717,6 +722,7 @@ static const TSSymbol ts_symbol_map[] = {
   [anon_sym_usize] = anon_sym_usize,
   [anon_sym_comptime_int] = anon_sym_comptime_int,
   [anon_sym_comptime_float] = anon_sym_comptime_float,
+  [anon_sym_c_char] = anon_sym_c_char,
   [anon_sym_c_short] = anon_sym_c_short,
   [anon_sym_c_ushort] = anon_sym_c_ushort,
   [anon_sym_c_int] = anon_sym_c_int,
@@ -1377,6 +1383,10 @@ static const TSSymbolMetadata ts_symbol_metadata[] = {
     .visible = true,
     .named = false,
   },
+  [anon_sym_f80] = {
+    .visible = true,
+    .named = false,
+  },
   [anon_sym_f128] = {
     .visible = true,
     .named = false,
@@ -1418,6 +1428,10 @@ static const TSSymbolMetadata ts_symbol_metadata[] = {
     .named = false,
   },
   [anon_sym_comptime_float] = {
+    .visible = true,
+    .named = false,
+  },
+  [anon_sym_c_char] = {
     .visible = true,
     .named = false,
   },
@@ -4942,1114 +4956,1134 @@ static bool ts_lex_keywords(TSLexer *lexer, TSStateId state) {
       if (lookahead == '1') ADVANCE(34);
       if (lookahead == '3') ADVANCE(35);
       if (lookahead == '6') ADVANCE(36);
-      if (lookahead == 'a') ADVANCE(37);
-      if (lookahead == 'n') ADVANCE(38);
-      if (lookahead == 'o') ADVANCE(39);
+      if (lookahead == '8') ADVANCE(37);
+      if (lookahead == 'a') ADVANCE(38);
+      if (lookahead == 'n') ADVANCE(39);
+      if (lookahead == 'o') ADVANCE(40);
       END_STATE();
     case 7:
-      if (lookahead == 'f') ADVANCE(40);
-      if (lookahead == 'n') ADVANCE(41);
-      if (lookahead == 's') ADVANCE(42);
-      if (('1' <= lookahead && lookahead <= '9')) ADVANCE(43);
+      if (lookahead == 'f') ADVANCE(41);
+      if (lookahead == 'n') ADVANCE(42);
+      if (lookahead == 's') ADVANCE(43);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(44);
       END_STATE();
     case 8:
-      if (lookahead == 'i') ADVANCE(44);
+      if (lookahead == 'i') ADVANCE(45);
       END_STATE();
     case 9:
-      if (lookahead == 'o') ADVANCE(45);
-      if (lookahead == 'u') ADVANCE(46);
+      if (lookahead == 'o') ADVANCE(46);
+      if (lookahead == 'u') ADVANCE(47);
       END_STATE();
     case 10:
-      if (lookahead == 'p') ADVANCE(47);
-      if (lookahead == 'r') ADVANCE(48);
+      if (lookahead == 'p') ADVANCE(48);
+      if (lookahead == 'r') ADVANCE(49);
       END_STATE();
     case 11:
-      if (lookahead == 'a') ADVANCE(49);
-      if (lookahead == 'u') ADVANCE(50);
+      if (lookahead == 'a') ADVANCE(50);
+      if (lookahead == 'u') ADVANCE(51);
       END_STATE();
     case 12:
-      if (lookahead == 'e') ADVANCE(51);
+      if (lookahead == 'e') ADVANCE(52);
       END_STATE();
     case 13:
-      if (lookahead == 't') ADVANCE(52);
-      if (lookahead == 'u') ADVANCE(53);
-      if (lookahead == 'w') ADVANCE(54);
+      if (lookahead == 't') ADVANCE(53);
+      if (lookahead == 'u') ADVANCE(54);
+      if (lookahead == 'w') ADVANCE(55);
       END_STATE();
     case 14:
-      if (lookahead == 'e') ADVANCE(55);
-      if (lookahead == 'h') ADVANCE(56);
-      if (lookahead == 'r') ADVANCE(57);
-      if (lookahead == 'y') ADVANCE(58);
+      if (lookahead == 'e') ADVANCE(56);
+      if (lookahead == 'h') ADVANCE(57);
+      if (lookahead == 'r') ADVANCE(58);
+      if (lookahead == 'y') ADVANCE(59);
       END_STATE();
     case 15:
-      if (lookahead == 'n') ADVANCE(59);
-      if (lookahead == 's') ADVANCE(60);
-      if (('1' <= lookahead && lookahead <= '9')) ADVANCE(43);
+      if (lookahead == 'n') ADVANCE(60);
+      if (lookahead == 's') ADVANCE(61);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(44);
       END_STATE();
     case 16:
-      if (lookahead == 'a') ADVANCE(61);
-      if (lookahead == 'o') ADVANCE(62);
+      if (lookahead == 'a') ADVANCE(62);
+      if (lookahead == 'o') ADVANCE(63);
       END_STATE();
     case 17:
-      if (lookahead == 'h') ADVANCE(63);
+      if (lookahead == 'h') ADVANCE(64);
       END_STATE();
     case 18:
-      if (lookahead == 'd') ADVANCE(64);
+      if (lookahead == 'd') ADVANCE(65);
       END_STATE();
     case 19:
-      if (lookahead == 'i') ADVANCE(65);
-      if (lookahead == 'l') ADVANCE(66);
+      if (lookahead == 'i') ADVANCE(66);
+      if (lookahead == 'l') ADVANCE(67);
       END_STATE();
     case 20:
-      if (lookahead == 'd') ADVANCE(67);
-      if (lookahead == 'y') ADVANCE(68);
+      if (lookahead == 'd') ADVANCE(68);
+      if (lookahead == 'y') ADVANCE(69);
       END_STATE();
     case 21:
-      if (lookahead == 'm') ADVANCE(69);
-      if (lookahead == 'y') ADVANCE(70);
+      if (lookahead == 'm') ADVANCE(70);
+      if (lookahead == 'y') ADVANCE(71);
       END_STATE();
     case 22:
-      if (lookahead == 'a') ADVANCE(71);
+      if (lookahead == 'a') ADVANCE(72);
       END_STATE();
     case 23:
-      if (lookahead == 't') ADVANCE(72);
+      if (lookahead == 't') ADVANCE(73);
       END_STATE();
     case 24:
-      if (lookahead == 'o') ADVANCE(73);
+      if (lookahead == 'o') ADVANCE(74);
       END_STATE();
     case 25:
-      if (lookahead == 'e') ADVANCE(74);
+      if (lookahead == 'e') ADVANCE(75);
       END_STATE();
     case 26:
-      if (lookahead == 'i') ADVANCE(75);
-      if (lookahead == 'l') ADVANCE(76);
-      if (lookahead == 's') ADVANCE(77);
-      if (lookahead == 'u') ADVANCE(78);
+      if (lookahead == 'c') ADVANCE(76);
+      if (lookahead == 'i') ADVANCE(77);
+      if (lookahead == 'l') ADVANCE(78);
+      if (lookahead == 's') ADVANCE(79);
+      if (lookahead == 'u') ADVANCE(80);
       END_STATE();
     case 27:
-      if (lookahead == 'l') ADVANCE(79);
-      if (lookahead == 't') ADVANCE(80);
+      if (lookahead == 'l') ADVANCE(81);
+      if (lookahead == 't') ADVANCE(82);
       END_STATE();
     case 28:
-      if (lookahead == 'm') ADVANCE(81);
-      if (lookahead == 'n') ADVANCE(82);
+      if (lookahead == 'm') ADVANCE(83);
+      if (lookahead == 'n') ADVANCE(84);
       END_STATE();
     case 29:
-      if (lookahead == 'f') ADVANCE(83);
+      if (lookahead == 'f') ADVANCE(85);
       END_STATE();
     case 30:
-      if (lookahead == 's') ADVANCE(84);
+      if (lookahead == 's') ADVANCE(86);
       END_STATE();
     case 31:
-      if (lookahead == 'u') ADVANCE(85);
+      if (lookahead == 'u') ADVANCE(87);
       END_STATE();
     case 32:
-      if (lookahead == 'r') ADVANCE(86);
+      if (lookahead == 'r') ADVANCE(88);
       END_STATE();
     case 33:
-      if (lookahead == 'p') ADVANCE(87);
-      if (lookahead == 't') ADVANCE(88);
+      if (lookahead == 'p') ADVANCE(89);
+      if (lookahead == 't') ADVANCE(90);
       END_STATE();
     case 34:
-      if (lookahead == '2') ADVANCE(89);
-      if (lookahead == '6') ADVANCE(90);
+      if (lookahead == '2') ADVANCE(91);
+      if (lookahead == '6') ADVANCE(92);
       END_STATE();
     case 35:
-      if (lookahead == '2') ADVANCE(91);
+      if (lookahead == '2') ADVANCE(93);
       END_STATE();
     case 36:
-      if (lookahead == '4') ADVANCE(92);
+      if (lookahead == '4') ADVANCE(94);
       END_STATE();
     case 37:
-      if (lookahead == 'l') ADVANCE(93);
+      if (lookahead == '0') ADVANCE(95);
       END_STATE();
     case 38:
-      ACCEPT_TOKEN(anon_sym_fn);
+      if (lookahead == 'l') ADVANCE(96);
       END_STATE();
     case 39:
-      if (lookahead == 'r') ADVANCE(94);
+      ACCEPT_TOKEN(anon_sym_fn);
       END_STATE();
     case 40:
-      ACCEPT_TOKEN(anon_sym_if);
+      if (lookahead == 'r') ADVANCE(97);
       END_STATE();
     case 41:
-      if (lookahead == 'l') ADVANCE(95);
+      ACCEPT_TOKEN(anon_sym_if);
       END_STATE();
     case 42:
-      if (lookahead == 'i') ADVANCE(96);
+      if (lookahead == 'l') ADVANCE(98);
       END_STATE();
     case 43:
-      ACCEPT_TOKEN(aux_sym_builtin_type_token1);
-      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(43);
+      if (lookahead == 'i') ADVANCE(99);
       END_STATE();
     case 44:
-      if (lookahead == 'n') ADVANCE(97);
+      ACCEPT_TOKEN(aux_sym_builtin_type_token1);
+      if (('0' <= lookahead && lookahead <= '9')) ADVANCE(44);
       END_STATE();
     case 45:
-      if (lookahead == 'a') ADVANCE(98);
-      if (lookahead == 'i') ADVANCE(99);
-      if (lookahead == 'r') ADVANCE(100);
-      if (lookahead == 's') ADVANCE(101);
+      if (lookahead == 'n') ADVANCE(100);
       END_STATE();
     case 46:
-      if (lookahead == 'l') ADVANCE(102);
+      if (lookahead == 'a') ADVANCE(101);
+      if (lookahead == 'i') ADVANCE(102);
+      if (lookahead == 'r') ADVANCE(103);
+      if (lookahead == 's') ADVANCE(104);
       END_STATE();
     case 47:
-      if (lookahead == 'a') ADVANCE(103);
+      if (lookahead == 'l') ADVANCE(105);
       END_STATE();
     case 48:
-      ACCEPT_TOKEN(anon_sym_or);
-      if (lookahead == 'e') ADVANCE(104);
+      if (lookahead == 'a') ADVANCE(106);
       END_STATE();
     case 49:
-      if (lookahead == 'c') ADVANCE(105);
+      ACCEPT_TOKEN(anon_sym_or);
+      if (lookahead == 'e') ADVANCE(107);
       END_STATE();
     case 50:
-      if (lookahead == 'b') ADVANCE(106);
+      if (lookahead == 'c') ADVANCE(108);
       END_STATE();
     case 51:
-      if (lookahead == 's') ADVANCE(107);
-      if (lookahead == 't') ADVANCE(108);
+      if (lookahead == 'b') ADVANCE(109);
       END_STATE();
     case 52:
-      if (lookahead == 'r') ADVANCE(109);
+      if (lookahead == 's') ADVANCE(110);
+      if (lookahead == 't') ADVANCE(111);
       END_STATE();
     case 53:
-      if (lookahead == 's') ADVANCE(110);
+      if (lookahead == 'r') ADVANCE(112);
       END_STATE();
     case 54:
-      if (lookahead == 'i') ADVANCE(111);
+      if (lookahead == 's') ADVANCE(113);
       END_STATE();
     case 55:
-      if (lookahead == 's') ADVANCE(112);
+      if (lookahead == 'i') ADVANCE(114);
       END_STATE();
     case 56:
-      if (lookahead == 'r') ADVANCE(113);
+      if (lookahead == 's') ADVANCE(115);
       END_STATE();
     case 57:
-      if (lookahead == 'u') ADVANCE(114);
-      if (lookahead == 'y') ADVANCE(115);
+      if (lookahead == 'r') ADVANCE(116);
       END_STATE();
     case 58:
-      if (lookahead == 'p') ADVANCE(116);
+      if (lookahead == 'u') ADVANCE(117);
+      if (lookahead == 'y') ADVANCE(118);
       END_STATE();
     case 59:
-      if (lookahead == 'd') ADVANCE(117);
-      if (lookahead == 'i') ADVANCE(118);
-      if (lookahead == 'r') ADVANCE(119);
+      if (lookahead == 'p') ADVANCE(119);
       END_STATE();
     case 60:
-      if (lookahead == 'i') ADVANCE(120);
+      if (lookahead == 'd') ADVANCE(120);
+      if (lookahead == 'i') ADVANCE(121);
+      if (lookahead == 'r') ADVANCE(122);
       END_STATE();
     case 61:
-      if (lookahead == 'r') ADVANCE(121);
+      if (lookahead == 'i') ADVANCE(123);
       END_STATE();
     case 62:
-      if (lookahead == 'i') ADVANCE(122);
-      if (lookahead == 'l') ADVANCE(123);
+      if (lookahead == 'r') ADVANCE(124);
       END_STATE();
     case 63:
-      if (lookahead == 'i') ADVANCE(124);
+      if (lookahead == 'i') ADVANCE(125);
+      if (lookahead == 'l') ADVANCE(126);
       END_STATE();
     case 64:
-      if (lookahead == 'r') ADVANCE(125);
+      if (lookahead == 'i') ADVANCE(127);
       END_STATE();
     case 65:
-      if (lookahead == 'g') ADVANCE(126);
+      if (lookahead == 'r') ADVANCE(128);
       END_STATE();
     case 66:
-      if (lookahead == 'o') ADVANCE(127);
+      if (lookahead == 'g') ADVANCE(129);
       END_STATE();
     case 67:
-      ACCEPT_TOKEN(anon_sym_and);
+      if (lookahead == 'o') ADVANCE(130);
       END_STATE();
     case 68:
-      if (lookahead == 'e') ADVANCE(128);
-      if (lookahead == 'f') ADVANCE(129);
-      if (lookahead == 'o') ADVANCE(130);
-      if (lookahead == 't') ADVANCE(131);
+      ACCEPT_TOKEN(anon_sym_and);
       END_STATE();
     case 69:
-      ACCEPT_TOKEN(anon_sym_asm);
+      if (lookahead == 'e') ADVANCE(131);
+      if (lookahead == 'f') ADVANCE(132);
+      if (lookahead == 'o') ADVANCE(133);
+      if (lookahead == 't') ADVANCE(134);
       END_STATE();
     case 70:
-      if (lookahead == 'n') ADVANCE(132);
+      ACCEPT_TOKEN(anon_sym_asm);
       END_STATE();
     case 71:
-      if (lookahead == 'i') ADVANCE(133);
+      if (lookahead == 'n') ADVANCE(135);
       END_STATE();
     case 72:
-      if (lookahead == 'p') ADVANCE(134);
+      if (lookahead == 'i') ADVANCE(136);
       END_STATE();
     case 73:
-      if (lookahead == 'l') ADVANCE(135);
+      if (lookahead == 'p') ADVANCE(137);
       END_STATE();
     case 74:
-      if (lookahead == 'a') ADVANCE(136);
+      if (lookahead == 'l') ADVANCE(138);
       END_STATE();
     case 75:
-      if (lookahead == 'n') ADVANCE(137);
+      if (lookahead == 'a') ADVANCE(139);
       END_STATE();
     case 76:
-      if (lookahead == 'o') ADVANCE(138);
+      if (lookahead == 'h') ADVANCE(140);
       END_STATE();
     case 77:
-      if (lookahead == 'h') ADVANCE(139);
+      if (lookahead == 'n') ADVANCE(141);
       END_STATE();
     case 78:
-      if (lookahead == 'i') ADVANCE(140);
-      if (lookahead == 'l') ADVANCE(141);
-      if (lookahead == 's') ADVANCE(142);
+      if (lookahead == 'o') ADVANCE(142);
       END_STATE();
     case 79:
-      if (lookahead == 'l') ADVANCE(143);
+      if (lookahead == 'h') ADVANCE(143);
       END_STATE();
     case 80:
-      if (lookahead == 'c') ADVANCE(144);
+      if (lookahead == 'i') ADVANCE(144);
+      if (lookahead == 'l') ADVANCE(145);
+      if (lookahead == 's') ADVANCE(146);
       END_STATE();
     case 81:
-      if (lookahead == 'p') ADVANCE(145);
+      if (lookahead == 'l') ADVANCE(147);
       END_STATE();
     case 82:
-      if (lookahead == 's') ADVANCE(146);
-      if (lookahead == 't') ADVANCE(147);
+      if (lookahead == 'c') ADVANCE(148);
       END_STATE();
     case 83:
-      if (lookahead == 'e') ADVANCE(148);
+      if (lookahead == 'p') ADVANCE(149);
       END_STATE();
     case 84:
-      if (lookahead == 'e') ADVANCE(149);
+      if (lookahead == 's') ADVANCE(150);
+      if (lookahead == 't') ADVANCE(151);
       END_STATE();
     case 85:
-      if (lookahead == 'm') ADVANCE(150);
+      if (lookahead == 'e') ADVANCE(152);
       END_STATE();
     case 86:
-      if (lookahead == 'd') ADVANCE(151);
-      if (lookahead == 'o') ADVANCE(152);
+      if (lookahead == 'e') ADVANCE(153);
       END_STATE();
     case 87:
-      if (lookahead == 'o') ADVANCE(153);
+      if (lookahead == 'm') ADVANCE(154);
       END_STATE();
     case 88:
-      if (lookahead == 'e') ADVANCE(154);
+      if (lookahead == 'd') ADVANCE(155);
+      if (lookahead == 'o') ADVANCE(156);
       END_STATE();
     case 89:
-      if (lookahead == '8') ADVANCE(155);
+      if (lookahead == 'o') ADVANCE(157);
       END_STATE();
     case 90:
-      ACCEPT_TOKEN(anon_sym_f16);
+      if (lookahead == 'e') ADVANCE(158);
       END_STATE();
     case 91:
-      ACCEPT_TOKEN(anon_sym_f32);
+      if (lookahead == '8') ADVANCE(159);
       END_STATE();
     case 92:
-      ACCEPT_TOKEN(anon_sym_f64);
+      ACCEPT_TOKEN(anon_sym_f16);
       END_STATE();
     case 93:
-      if (lookahead == 's') ADVANCE(156);
+      ACCEPT_TOKEN(anon_sym_f32);
       END_STATE();
     case 94:
-      ACCEPT_TOKEN(anon_sym_for);
+      ACCEPT_TOKEN(anon_sym_f64);
       END_STATE();
     case 95:
-      if (lookahead == 'i') ADVANCE(157);
+      ACCEPT_TOKEN(anon_sym_f80);
       END_STATE();
     case 96:
-      if (lookahead == 'z') ADVANCE(158);
+      if (lookahead == 's') ADVANCE(160);
       END_STATE();
     case 97:
-      if (lookahead == 'k') ADVANCE(159);
+      ACCEPT_TOKEN(anon_sym_for);
       END_STATE();
     case 98:
-      if (lookahead == 'l') ADVANCE(160);
+      if (lookahead == 'i') ADVANCE(161);
       END_STATE();
     case 99:
-      if (lookahead == 'n') ADVANCE(161);
+      if (lookahead == 'z') ADVANCE(162);
       END_STATE();
     case 100:
-      if (lookahead == 'e') ADVANCE(162);
+      if (lookahead == 'k') ADVANCE(163);
       END_STATE();
     case 101:
-      if (lookahead == 'u') ADVANCE(163);
-      END_STATE();
-    case 102:
       if (lookahead == 'l') ADVANCE(164);
       END_STATE();
+    case 102:
+      if (lookahead == 'n') ADVANCE(165);
+      END_STATE();
     case 103:
-      if (lookahead == 'q') ADVANCE(165);
+      if (lookahead == 'e') ADVANCE(166);
       END_STATE();
     case 104:
-      if (lookahead == 'l') ADVANCE(166);
+      if (lookahead == 'u') ADVANCE(167);
       END_STATE();
     case 105:
-      if (lookahead == 'k') ADVANCE(167);
+      if (lookahead == 'l') ADVANCE(168);
       END_STATE();
     case 106:
-      ACCEPT_TOKEN(anon_sym_pub);
+      if (lookahead == 'q') ADVANCE(169);
       END_STATE();
     case 107:
-      if (lookahead == 'u') ADVANCE(168);
+      if (lookahead == 'l') ADVANCE(170);
       END_STATE();
     case 108:
-      if (lookahead == 'u') ADVANCE(169);
+      if (lookahead == 'k') ADVANCE(171);
       END_STATE();
     case 109:
-      if (lookahead == 'u') ADVANCE(170);
+      ACCEPT_TOKEN(anon_sym_pub);
       END_STATE();
     case 110:
-      if (lookahead == 'p') ADVANCE(171);
+      if (lookahead == 'u') ADVANCE(172);
       END_STATE();
     case 111:
-      if (lookahead == 't') ADVANCE(172);
+      if (lookahead == 'u') ADVANCE(173);
       END_STATE();
     case 112:
-      if (lookahead == 't') ADVANCE(173);
+      if (lookahead == 'u') ADVANCE(174);
       END_STATE();
     case 113:
-      if (lookahead == 'e') ADVANCE(174);
+      if (lookahead == 'p') ADVANCE(175);
       END_STATE();
     case 114:
-      if (lookahead == 'e') ADVANCE(175);
+      if (lookahead == 't') ADVANCE(176);
       END_STATE();
     case 115:
-      ACCEPT_TOKEN(anon_sym_try);
+      if (lookahead == 't') ADVANCE(177);
       END_STATE();
     case 116:
-      if (lookahead == 'e') ADVANCE(176);
+      if (lookahead == 'e') ADVANCE(178);
       END_STATE();
     case 117:
-      if (lookahead == 'e') ADVANCE(177);
-      END_STATE();
-    case 118:
-      if (lookahead == 'o') ADVANCE(178);
-      END_STATE();
-    case 119:
       if (lookahead == 'e') ADVANCE(179);
       END_STATE();
+    case 118:
+      ACCEPT_TOKEN(anon_sym_try);
+      END_STATE();
+    case 119:
+      if (lookahead == 'e') ADVANCE(180);
+      END_STATE();
     case 120:
-      if (lookahead == 'n') ADVANCE(180);
-      if (lookahead == 'z') ADVANCE(181);
+      if (lookahead == 'e') ADVANCE(181);
       END_STATE();
     case 121:
-      ACCEPT_TOKEN(anon_sym_var);
+      if (lookahead == 'o') ADVANCE(182);
       END_STATE();
     case 122:
-      if (lookahead == 'd') ADVANCE(182);
+      if (lookahead == 'e') ADVANCE(183);
       END_STATE();
     case 123:
-      if (lookahead == 'a') ADVANCE(183);
+      if (lookahead == 'n') ADVANCE(184);
+      if (lookahead == 'z') ADVANCE(185);
       END_STATE();
     case 124:
-      if (lookahead == 'l') ADVANCE(184);
+      ACCEPT_TOKEN(anon_sym_var);
       END_STATE();
     case 125:
-      if (lookahead == 's') ADVANCE(185);
+      if (lookahead == 'd') ADVANCE(186);
       END_STATE();
     case 126:
-      if (lookahead == 'n') ADVANCE(186);
+      if (lookahead == 'a') ADVANCE(187);
       END_STATE();
     case 127:
-      if (lookahead == 'w') ADVANCE(187);
+      if (lookahead == 'l') ADVANCE(188);
       END_STATE();
     case 128:
-      if (lookahead == 'r') ADVANCE(188);
+      if (lookahead == 's') ADVANCE(189);
       END_STATE();
     case 129:
-      if (lookahead == 'r') ADVANCE(189);
+      if (lookahead == 'n') ADVANCE(190);
       END_STATE();
     case 130:
-      if (lookahead == 'p') ADVANCE(190);
+      if (lookahead == 'w') ADVANCE(191);
       END_STATE();
     case 131:
-      if (lookahead == 'y') ADVANCE(191);
+      if (lookahead == 'r') ADVANCE(192);
       END_STATE();
     case 132:
-      if (lookahead == 'c') ADVANCE(192);
+      if (lookahead == 'r') ADVANCE(193);
       END_STATE();
     case 133:
-      if (lookahead == 't') ADVANCE(193);
+      if (lookahead == 'p') ADVANCE(194);
       END_STATE();
     case 134:
-      if (lookahead == 'a') ADVANCE(194);
+      if (lookahead == 'y') ADVANCE(195);
       END_STATE();
     case 135:
-      ACCEPT_TOKEN(anon_sym_bool);
+      if (lookahead == 'c') ADVANCE(196);
       END_STATE();
     case 136:
-      if (lookahead == 'k') ADVANCE(195);
+      if (lookahead == 't') ADVANCE(197);
       END_STATE();
     case 137:
-      if (lookahead == 't') ADVANCE(196);
+      if (lookahead == 'a') ADVANCE(198);
       END_STATE();
     case 138:
-      if (lookahead == 'n') ADVANCE(197);
+      ACCEPT_TOKEN(anon_sym_bool);
       END_STATE();
     case 139:
-      if (lookahead == 'o') ADVANCE(198);
+      if (lookahead == 'k') ADVANCE(199);
       END_STATE();
     case 140:
-      if (lookahead == 'n') ADVANCE(199);
+      if (lookahead == 'a') ADVANCE(200);
       END_STATE();
     case 141:
-      if (lookahead == 'o') ADVANCE(200);
+      if (lookahead == 't') ADVANCE(201);
       END_STATE();
     case 142:
-      if (lookahead == 'h') ADVANCE(201);
+      if (lookahead == 'n') ADVANCE(202);
       END_STATE();
     case 143:
-      if (lookahead == 'c') ADVANCE(202);
+      if (lookahead == 'o') ADVANCE(203);
       END_STATE();
     case 144:
-      if (lookahead == 'h') ADVANCE(203);
+      if (lookahead == 'n') ADVANCE(204);
       END_STATE();
     case 145:
-      if (lookahead == 't') ADVANCE(204);
+      if (lookahead == 'o') ADVANCE(205);
       END_STATE();
     case 146:
-      if (lookahead == 't') ADVANCE(205);
+      if (lookahead == 'h') ADVANCE(206);
       END_STATE();
     case 147:
-      if (lookahead == 'i') ADVANCE(206);
+      if (lookahead == 'c') ADVANCE(207);
       END_STATE();
     case 148:
-      if (lookahead == 'r') ADVANCE(207);
+      if (lookahead == 'h') ADVANCE(208);
       END_STATE();
     case 149:
-      ACCEPT_TOKEN(anon_sym_else);
+      if (lookahead == 't') ADVANCE(209);
       END_STATE();
     case 150:
-      ACCEPT_TOKEN(anon_sym_enum);
+      if (lookahead == 't') ADVANCE(210);
       END_STATE();
     case 151:
-      if (lookahead == 'e') ADVANCE(208);
+      if (lookahead == 'i') ADVANCE(211);
       END_STATE();
     case 152:
-      if (lookahead == 'r') ADVANCE(209);
+      if (lookahead == 'r') ADVANCE(212);
       END_STATE();
     case 153:
-      if (lookahead == 'r') ADVANCE(210);
+      ACCEPT_TOKEN(anon_sym_else);
       END_STATE();
     case 154:
-      if (lookahead == 'r') ADVANCE(211);
+      ACCEPT_TOKEN(anon_sym_enum);
       END_STATE();
     case 155:
-      ACCEPT_TOKEN(anon_sym_f128);
+      if (lookahead == 'e') ADVANCE(213);
       END_STATE();
     case 156:
-      if (lookahead == 'e') ADVANCE(212);
+      if (lookahead == 'r') ADVANCE(214);
       END_STATE();
     case 157:
-      if (lookahead == 'n') ADVANCE(213);
+      if (lookahead == 'r') ADVANCE(215);
       END_STATE();
     case 158:
-      if (lookahead == 'e') ADVANCE(214);
+      if (lookahead == 'r') ADVANCE(216);
       END_STATE();
     case 159:
-      if (lookahead == 's') ADVANCE(215);
+      ACCEPT_TOKEN(anon_sym_f128);
       END_STATE();
     case 160:
-      if (lookahead == 'i') ADVANCE(216);
+      if (lookahead == 'e') ADVANCE(217);
       END_STATE();
     case 161:
-      if (lookahead == 'l') ADVANCE(217);
+      if (lookahead == 'n') ADVANCE(218);
       END_STATE();
     case 162:
-      if (lookahead == 't') ADVANCE(218);
+      if (lookahead == 'e') ADVANCE(219);
       END_STATE();
     case 163:
-      if (lookahead == 's') ADVANCE(219);
+      if (lookahead == 's') ADVANCE(220);
       END_STATE();
     case 164:
-      ACCEPT_TOKEN(anon_sym_null);
+      if (lookahead == 'i') ADVANCE(221);
       END_STATE();
     case 165:
-      if (lookahead == 'u') ADVANCE(220);
+      if (lookahead == 'l') ADVANCE(222);
       END_STATE();
     case 166:
-      if (lookahead == 's') ADVANCE(221);
+      if (lookahead == 't') ADVANCE(223);
       END_STATE();
     case 167:
-      if (lookahead == 'e') ADVANCE(222);
+      if (lookahead == 's') ADVANCE(224);
       END_STATE();
     case 168:
-      if (lookahead == 'm') ADVANCE(223);
+      ACCEPT_TOKEN(anon_sym_null);
       END_STATE();
     case 169:
-      if (lookahead == 'r') ADVANCE(224);
+      if (lookahead == 'u') ADVANCE(225);
       END_STATE();
     case 170:
-      if (lookahead == 'c') ADVANCE(225);
+      if (lookahead == 's') ADVANCE(226);
       END_STATE();
     case 171:
-      if (lookahead == 'e') ADVANCE(226);
+      if (lookahead == 'e') ADVANCE(227);
       END_STATE();
     case 172:
-      if (lookahead == 'c') ADVANCE(227);
+      if (lookahead == 'm') ADVANCE(228);
       END_STATE();
     case 173:
-      ACCEPT_TOKEN(anon_sym_test);
+      if (lookahead == 'r') ADVANCE(229);
       END_STATE();
     case 174:
-      if (lookahead == 'a') ADVANCE(228);
+      if (lookahead == 'c') ADVANCE(230);
       END_STATE();
     case 175:
-      ACCEPT_TOKEN(anon_sym_true);
+      if (lookahead == 'e') ADVANCE(231);
       END_STATE();
     case 176:
-      ACCEPT_TOKEN(anon_sym_type);
+      if (lookahead == 'c') ADVANCE(232);
       END_STATE();
     case 177:
-      if (lookahead == 'f') ADVANCE(229);
+      ACCEPT_TOKEN(anon_sym_test);
       END_STATE();
     case 178:
-      if (lookahead == 'n') ADVANCE(230);
+      if (lookahead == 'a') ADVANCE(233);
       END_STATE();
     case 179:
-      if (lookahead == 'a') ADVANCE(231);
+      ACCEPT_TOKEN(anon_sym_true);
       END_STATE();
     case 180:
-      if (lookahead == 'g') ADVANCE(232);
+      ACCEPT_TOKEN(anon_sym_type);
       END_STATE();
     case 181:
-      if (lookahead == 'e') ADVANCE(233);
+      if (lookahead == 'f') ADVANCE(234);
       END_STATE();
     case 182:
-      ACCEPT_TOKEN(anon_sym_void);
+      if (lookahead == 'n') ADVANCE(235);
       END_STATE();
     case 183:
-      if (lookahead == 't') ADVANCE(234);
+      if (lookahead == 'a') ADVANCE(236);
       END_STATE();
     case 184:
-      if (lookahead == 'e') ADVANCE(235);
+      if (lookahead == 'g') ADVANCE(237);
       END_STATE();
     case 185:
-      if (lookahead == 'p') ADVANCE(236);
+      if (lookahead == 'e') ADVANCE(238);
       END_STATE();
     case 186:
-      ACCEPT_TOKEN(anon_sym_align);
+      ACCEPT_TOKEN(anon_sym_void);
       END_STATE();
     case 187:
-      if (lookahead == 'z') ADVANCE(237);
+      if (lookahead == 't') ADVANCE(239);
       END_STATE();
     case 188:
-      if (lookahead == 'r') ADVANCE(238);
+      if (lookahead == 'e') ADVANCE(240);
       END_STATE();
     case 189:
-      if (lookahead == 'a') ADVANCE(239);
-      END_STATE();
-    case 190:
-      if (lookahead == 'a') ADVANCE(240);
-      END_STATE();
-    case 191:
       if (lookahead == 'p') ADVANCE(241);
       END_STATE();
+    case 190:
+      ACCEPT_TOKEN(anon_sym_align);
+      END_STATE();
+    case 191:
+      if (lookahead == 'z') ADVANCE(242);
+      END_STATE();
     case 192:
-      ACCEPT_TOKEN(anon_sym_async);
+      if (lookahead == 'r') ADVANCE(243);
       END_STATE();
     case 193:
-      ACCEPT_TOKEN(anon_sym_await);
+      if (lookahead == 'a') ADVANCE(244);
       END_STATE();
     case 194:
-      if (lookahead == 'c') ADVANCE(242);
+      if (lookahead == 'a') ADVANCE(245);
       END_STATE();
     case 195:
-      ACCEPT_TOKEN(anon_sym_break);
+      if (lookahead == 'p') ADVANCE(246);
       END_STATE();
     case 196:
-      ACCEPT_TOKEN(anon_sym_c_int);
+      ACCEPT_TOKEN(anon_sym_async);
       END_STATE();
     case 197:
-      if (lookahead == 'g') ADVANCE(243);
+      ACCEPT_TOKEN(anon_sym_await);
       END_STATE();
     case 198:
-      if (lookahead == 'r') ADVANCE(244);
+      if (lookahead == 'c') ADVANCE(247);
       END_STATE();
     case 199:
-      if (lookahead == 't') ADVANCE(245);
+      ACCEPT_TOKEN(anon_sym_break);
       END_STATE();
     case 200:
-      if (lookahead == 'n') ADVANCE(246);
+      if (lookahead == 'r') ADVANCE(248);
       END_STATE();
     case 201:
-      if (lookahead == 'o') ADVANCE(247);
+      ACCEPT_TOKEN(anon_sym_c_int);
       END_STATE();
     case 202:
-      if (lookahead == 'o') ADVANCE(248);
+      if (lookahead == 'g') ADVANCE(249);
       END_STATE();
     case 203:
-      ACCEPT_TOKEN(anon_sym_catch);
+      if (lookahead == 'r') ADVANCE(250);
       END_STATE();
     case 204:
-      if (lookahead == 'i') ADVANCE(249);
+      if (lookahead == 't') ADVANCE(251);
       END_STATE();
     case 205:
-      ACCEPT_TOKEN(anon_sym_const);
+      if (lookahead == 'n') ADVANCE(252);
       END_STATE();
     case 206:
-      if (lookahead == 'n') ADVANCE(250);
+      if (lookahead == 'o') ADVANCE(253);
       END_STATE();
     case 207:
-      ACCEPT_TOKEN(anon_sym_defer);
+      if (lookahead == 'o') ADVANCE(254);
       END_STATE();
     case 208:
-      if (lookahead == 'f') ADVANCE(251);
+      ACCEPT_TOKEN(anon_sym_catch);
       END_STATE();
     case 209:
-      ACCEPT_TOKEN(anon_sym_error);
+      if (lookahead == 'i') ADVANCE(255);
       END_STATE();
     case 210:
-      if (lookahead == 't') ADVANCE(252);
+      ACCEPT_TOKEN(anon_sym_const);
       END_STATE();
     case 211:
-      if (lookahead == 'n') ADVANCE(253);
+      if (lookahead == 'n') ADVANCE(256);
       END_STATE();
     case 212:
-      ACCEPT_TOKEN(anon_sym_false);
+      ACCEPT_TOKEN(anon_sym_defer);
       END_STATE();
     case 213:
-      if (lookahead == 'e') ADVANCE(254);
+      if (lookahead == 'f') ADVANCE(257);
       END_STATE();
     case 214:
-      ACCEPT_TOKEN(anon_sym_isize);
+      ACCEPT_TOKEN(anon_sym_error);
       END_STATE();
     case 215:
-      if (lookahead == 'e') ADVANCE(255);
+      if (lookahead == 't') ADVANCE(258);
       END_STATE();
     case 216:
-      if (lookahead == 'a') ADVANCE(256);
+      if (lookahead == 'n') ADVANCE(259);
       END_STATE();
     case 217:
-      if (lookahead == 'i') ADVANCE(257);
+      ACCEPT_TOKEN(anon_sym_false);
       END_STATE();
     case 218:
-      if (lookahead == 'u') ADVANCE(258);
-      END_STATE();
-    case 219:
-      if (lookahead == 'p') ADVANCE(259);
-      END_STATE();
-    case 220:
       if (lookahead == 'e') ADVANCE(260);
       END_STATE();
-    case 221:
+    case 219:
+      ACCEPT_TOKEN(anon_sym_isize);
+      END_STATE();
+    case 220:
       if (lookahead == 'e') ADVANCE(261);
       END_STATE();
+    case 221:
+      if (lookahead == 'a') ADVANCE(262);
+      END_STATE();
     case 222:
-      if (lookahead == 'd') ADVANCE(262);
+      if (lookahead == 'i') ADVANCE(263);
       END_STATE();
     case 223:
-      if (lookahead == 'e') ADVANCE(263);
+      if (lookahead == 'u') ADVANCE(264);
       END_STATE();
     case 224:
-      if (lookahead == 'n') ADVANCE(264);
+      if (lookahead == 'p') ADVANCE(265);
       END_STATE();
     case 225:
-      if (lookahead == 't') ADVANCE(265);
+      if (lookahead == 'e') ADVANCE(266);
       END_STATE();
     case 226:
-      if (lookahead == 'n') ADVANCE(266);
+      if (lookahead == 'e') ADVANCE(267);
       END_STATE();
     case 227:
-      if (lookahead == 'h') ADVANCE(267);
-      END_STATE();
-    case 228:
       if (lookahead == 'd') ADVANCE(268);
       END_STATE();
+    case 228:
+      if (lookahead == 'e') ADVANCE(269);
+      END_STATE();
     case 229:
-      if (lookahead == 'i') ADVANCE(269);
+      if (lookahead == 'n') ADVANCE(270);
       END_STATE();
     case 230:
-      ACCEPT_TOKEN(anon_sym_union);
+      if (lookahead == 't') ADVANCE(271);
       END_STATE();
     case 231:
-      if (lookahead == 'c') ADVANCE(270);
+      if (lookahead == 'n') ADVANCE(272);
       END_STATE();
     case 232:
-      if (lookahead == 'n') ADVANCE(271);
+      if (lookahead == 'h') ADVANCE(273);
       END_STATE();
     case 233:
-      ACCEPT_TOKEN(anon_sym_usize);
+      if (lookahead == 'd') ADVANCE(274);
       END_STATE();
     case 234:
-      if (lookahead == 'i') ADVANCE(272);
+      if (lookahead == 'i') ADVANCE(275);
       END_STATE();
     case 235:
-      ACCEPT_TOKEN(anon_sym_while);
+      ACCEPT_TOKEN(anon_sym_union);
       END_STATE();
     case 236:
-      if (lookahead == 'a') ADVANCE(273);
+      if (lookahead == 'c') ADVANCE(276);
       END_STATE();
     case 237:
-      if (lookahead == 'e') ADVANCE(274);
+      if (lookahead == 'n') ADVANCE(277);
       END_STATE();
     case 238:
-      if (lookahead == 'o') ADVANCE(275);
+      ACCEPT_TOKEN(anon_sym_usize);
       END_STATE();
     case 239:
-      if (lookahead == 'm') ADVANCE(276);
+      if (lookahead == 'i') ADVANCE(278);
       END_STATE();
     case 240:
-      if (lookahead == 'q') ADVANCE(277);
+      ACCEPT_TOKEN(anon_sym_while);
       END_STATE();
     case 241:
-      if (lookahead == 'e') ADVANCE(278);
+      if (lookahead == 'a') ADVANCE(279);
       END_STATE();
     case 242:
-      if (lookahead == 'k') ADVANCE(279);
+      if (lookahead == 'e') ADVANCE(280);
       END_STATE();
     case 243:
-      ACCEPT_TOKEN(anon_sym_c_long);
-      if (lookahead == 'd') ADVANCE(280);
-      if (lookahead == 'l') ADVANCE(281);
+      if (lookahead == 'o') ADVANCE(281);
       END_STATE();
     case 244:
-      if (lookahead == 't') ADVANCE(282);
+      if (lookahead == 'm') ADVANCE(282);
       END_STATE();
     case 245:
-      ACCEPT_TOKEN(anon_sym_c_uint);
+      if (lookahead == 'q') ADVANCE(283);
       END_STATE();
     case 246:
-      if (lookahead == 'g') ADVANCE(283);
+      if (lookahead == 'e') ADVANCE(284);
       END_STATE();
     case 247:
-      if (lookahead == 'r') ADVANCE(284);
+      if (lookahead == 'k') ADVANCE(285);
       END_STATE();
     case 248:
-      if (lookahead == 'n') ADVANCE(285);
+      ACCEPT_TOKEN(anon_sym_c_char);
       END_STATE();
     case 249:
-      if (lookahead == 'm') ADVANCE(286);
+      ACCEPT_TOKEN(anon_sym_c_long);
+      if (lookahead == 'd') ADVANCE(286);
+      if (lookahead == 'l') ADVANCE(287);
       END_STATE();
     case 250:
-      if (lookahead == 'u') ADVANCE(287);
+      if (lookahead == 't') ADVANCE(288);
       END_STATE();
     case 251:
-      if (lookahead == 'e') ADVANCE(288);
+      ACCEPT_TOKEN(anon_sym_c_uint);
       END_STATE();
     case 252:
-      ACCEPT_TOKEN(anon_sym_export);
+      if (lookahead == 'g') ADVANCE(289);
       END_STATE();
     case 253:
-      ACCEPT_TOKEN(anon_sym_extern);
+      if (lookahead == 'r') ADVANCE(290);
       END_STATE();
     case 254:
-      ACCEPT_TOKEN(anon_sym_inline);
-      END_STATE();
-    case 255:
-      if (lookahead == 'c') ADVANCE(289);
-      END_STATE();
-    case 256:
-      if (lookahead == 's') ADVANCE(290);
-      END_STATE();
-    case 257:
       if (lookahead == 'n') ADVANCE(291);
       END_STATE();
+    case 255:
+      if (lookahead == 'm') ADVANCE(292);
+      END_STATE();
+    case 256:
+      if (lookahead == 'u') ADVANCE(293);
+      END_STATE();
+    case 257:
+      if (lookahead == 'e') ADVANCE(294);
+      END_STATE();
     case 258:
-      if (lookahead == 'r') ADVANCE(292);
+      ACCEPT_TOKEN(anon_sym_export);
       END_STATE();
     case 259:
-      if (lookahead == 'e') ADVANCE(293);
+      ACCEPT_TOKEN(anon_sym_extern);
       END_STATE();
     case 260:
-      ACCEPT_TOKEN(anon_sym_opaque);
+      ACCEPT_TOKEN(anon_sym_inline);
       END_STATE();
     case 261:
-      ACCEPT_TOKEN(anon_sym_orelse);
+      if (lookahead == 'c') ADVANCE(295);
       END_STATE();
     case 262:
-      ACCEPT_TOKEN(anon_sym_packed);
+      if (lookahead == 's') ADVANCE(296);
       END_STATE();
     case 263:
-      ACCEPT_TOKEN(anon_sym_resume);
+      if (lookahead == 'n') ADVANCE(297);
       END_STATE();
     case 264:
-      ACCEPT_TOKEN(anon_sym_return);
+      if (lookahead == 'r') ADVANCE(298);
       END_STATE();
     case 265:
-      ACCEPT_TOKEN(anon_sym_struct);
+      if (lookahead == 'e') ADVANCE(299);
       END_STATE();
     case 266:
-      if (lookahead == 'd') ADVANCE(294);
+      ACCEPT_TOKEN(anon_sym_opaque);
       END_STATE();
     case 267:
-      ACCEPT_TOKEN(anon_sym_switch);
+      ACCEPT_TOKEN(anon_sym_orelse);
       END_STATE();
     case 268:
-      if (lookahead == 'l') ADVANCE(295);
+      ACCEPT_TOKEN(anon_sym_packed);
       END_STATE();
     case 269:
-      if (lookahead == 'n') ADVANCE(296);
+      ACCEPT_TOKEN(anon_sym_resume);
       END_STATE();
     case 270:
-      if (lookahead == 'h') ADVANCE(297);
+      ACCEPT_TOKEN(anon_sym_return);
       END_STATE();
     case 271:
-      if (lookahead == 'a') ADVANCE(298);
+      ACCEPT_TOKEN(anon_sym_struct);
       END_STATE();
     case 272:
-      if (lookahead == 'l') ADVANCE(299);
+      if (lookahead == 'd') ADVANCE(300);
       END_STATE();
     case 273:
-      if (lookahead == 'c') ADVANCE(300);
+      ACCEPT_TOKEN(anon_sym_switch);
       END_STATE();
     case 274:
-      if (lookahead == 'r') ADVANCE(301);
+      if (lookahead == 'l') ADVANCE(301);
       END_STATE();
     case 275:
-      if (lookahead == 'r') ADVANCE(302);
+      if (lookahead == 'n') ADVANCE(302);
       END_STATE();
     case 276:
-      if (lookahead == 'e') ADVANCE(303);
+      if (lookahead == 'h') ADVANCE(303);
       END_STATE();
     case 277:
-      if (lookahead == 'u') ADVANCE(304);
+      if (lookahead == 'a') ADVANCE(304);
       END_STATE();
     case 278:
-      ACCEPT_TOKEN(anon_sym_anytype);
+      if (lookahead == 'l') ADVANCE(305);
       END_STATE();
     case 279:
-      ACCEPT_TOKEN(anon_sym_bitpack);
+      if (lookahead == 'c') ADVANCE(306);
       END_STATE();
     case 280:
-      if (lookahead == 'o') ADVANCE(305);
+      if (lookahead == 'r') ADVANCE(307);
       END_STATE();
     case 281:
-      if (lookahead == 'o') ADVANCE(306);
+      if (lookahead == 'r') ADVANCE(308);
       END_STATE();
     case 282:
-      ACCEPT_TOKEN(anon_sym_c_short);
+      if (lookahead == 'e') ADVANCE(309);
       END_STATE();
     case 283:
-      ACCEPT_TOKEN(anon_sym_c_ulong);
-      if (lookahead == 'l') ADVANCE(307);
+      if (lookahead == 'u') ADVANCE(310);
       END_STATE();
     case 284:
-      if (lookahead == 't') ADVANCE(308);
+      ACCEPT_TOKEN(anon_sym_anytype);
       END_STATE();
     case 285:
-      if (lookahead == 'v') ADVANCE(309);
+      ACCEPT_TOKEN(anon_sym_bitpack);
       END_STATE();
     case 286:
-      if (lookahead == 'e') ADVANCE(310);
+      if (lookahead == 'o') ADVANCE(311);
       END_STATE();
     case 287:
-      if (lookahead == 'e') ADVANCE(311);
+      if (lookahead == 'o') ADVANCE(312);
       END_STATE();
     case 288:
-      if (lookahead == 'r') ADVANCE(312);
+      ACCEPT_TOKEN(anon_sym_c_short);
       END_STATE();
     case 289:
-      if (lookahead == 't') ADVANCE(313);
+      ACCEPT_TOKEN(anon_sym_c_ulong);
+      if (lookahead == 'l') ADVANCE(313);
       END_STATE();
     case 290:
-      ACCEPT_TOKEN(anon_sym_noalias);
+      if (lookahead == 't') ADVANCE(314);
       END_STATE();
     case 291:
-      if (lookahead == 'e') ADVANCE(314);
+      if (lookahead == 'v') ADVANCE(315);
       END_STATE();
     case 292:
-      if (lookahead == 'n') ADVANCE(315);
+      if (lookahead == 'e') ADVANCE(316);
       END_STATE();
     case 293:
-      if (lookahead == 'n') ADVANCE(316);
+      if (lookahead == 'e') ADVANCE(317);
       END_STATE();
     case 294:
-      ACCEPT_TOKEN(anon_sym_suspend);
+      if (lookahead == 'r') ADVANCE(318);
       END_STATE();
     case 295:
-      if (lookahead == 'o') ADVANCE(317);
+      if (lookahead == 't') ADVANCE(319);
       END_STATE();
     case 296:
-      if (lookahead == 'e') ADVANCE(318);
+      ACCEPT_TOKEN(anon_sym_noalias);
       END_STATE();
     case 297:
-      if (lookahead == 'a') ADVANCE(319);
+      if (lookahead == 'e') ADVANCE(320);
       END_STATE();
     case 298:
-      if (lookahead == 'm') ADVANCE(320);
+      if (lookahead == 'n') ADVANCE(321);
       END_STATE();
     case 299:
-      if (lookahead == 'e') ADVANCE(321);
+      if (lookahead == 'n') ADVANCE(322);
       END_STATE();
     case 300:
-      if (lookahead == 'e') ADVANCE(322);
+      ACCEPT_TOKEN(anon_sym_suspend);
       END_STATE();
     case 301:
       if (lookahead == 'o') ADVANCE(323);
       END_STATE();
     case 302:
-      ACCEPT_TOKEN(anon_sym_anyerror);
-      END_STATE();
-    case 303:
-      ACCEPT_TOKEN(anon_sym_anyframe);
-      END_STATE();
-    case 304:
       if (lookahead == 'e') ADVANCE(324);
       END_STATE();
+    case 303:
+      if (lookahead == 'a') ADVANCE(325);
+      END_STATE();
+    case 304:
+      if (lookahead == 'm') ADVANCE(326);
+      END_STATE();
     case 305:
-      if (lookahead == 'u') ADVANCE(325);
+      if (lookahead == 'e') ADVANCE(327);
       END_STATE();
     case 306:
-      if (lookahead == 'n') ADVANCE(326);
+      if (lookahead == 'e') ADVANCE(328);
       END_STATE();
     case 307:
-      if (lookahead == 'o') ADVANCE(327);
+      if (lookahead == 'o') ADVANCE(329);
       END_STATE();
     case 308:
-      ACCEPT_TOKEN(anon_sym_c_ushort);
+      ACCEPT_TOKEN(anon_sym_anyerror);
       END_STATE();
     case 309:
-      ACCEPT_TOKEN(anon_sym_callconv);
+      ACCEPT_TOKEN(anon_sym_anyframe);
       END_STATE();
     case 310:
-      ACCEPT_TOKEN(anon_sym_comptime);
-      if (lookahead == '_') ADVANCE(328);
+      if (lookahead == 'e') ADVANCE(330);
       END_STATE();
     case 311:
-      ACCEPT_TOKEN(anon_sym_continue);
+      if (lookahead == 'u') ADVANCE(331);
       END_STATE();
     case 312:
-      ACCEPT_TOKEN(anon_sym_errdefer);
+      if (lookahead == 'n') ADVANCE(332);
       END_STATE();
     case 313:
-      if (lookahead == 'i') ADVANCE(329);
+      if (lookahead == 'o') ADVANCE(333);
       END_STATE();
     case 314:
-      ACCEPT_TOKEN(anon_sym_noinline);
+      ACCEPT_TOKEN(anon_sym_c_ushort);
       END_STATE();
     case 315:
-      ACCEPT_TOKEN(anon_sym_noreturn);
+      ACCEPT_TOKEN(anon_sym_callconv);
       END_STATE();
     case 316:
-      if (lookahead == 'd') ADVANCE(330);
+      ACCEPT_TOKEN(anon_sym_comptime);
+      if (lookahead == '_') ADVANCE(334);
       END_STATE();
     case 317:
-      if (lookahead == 'c') ADVANCE(331);
+      ACCEPT_TOKEN(anon_sym_continue);
       END_STATE();
     case 318:
-      if (lookahead == 'd') ADVANCE(332);
+      ACCEPT_TOKEN(anon_sym_errdefer);
       END_STATE();
     case 319:
-      if (lookahead == 'b') ADVANCE(333);
+      if (lookahead == 'i') ADVANCE(335);
       END_STATE();
     case 320:
-      if (lookahead == 'e') ADVANCE(334);
+      ACCEPT_TOKEN(anon_sym_noinline);
       END_STATE();
     case 321:
-      ACCEPT_TOKEN(anon_sym_volatile);
+      ACCEPT_TOKEN(anon_sym_noreturn);
       END_STATE();
     case 322:
-      ACCEPT_TOKEN(anon_sym_addrspace);
+      if (lookahead == 'd') ADVANCE(336);
       END_STATE();
     case 323:
-      ACCEPT_TOKEN(anon_sym_allowzero);
+      if (lookahead == 'c') ADVANCE(337);
       END_STATE();
     case 324:
-      ACCEPT_TOKEN(anon_sym_anyopaque);
+      if (lookahead == 'd') ADVANCE(338);
       END_STATE();
     case 325:
-      if (lookahead == 'b') ADVANCE(335);
+      if (lookahead == 'b') ADVANCE(339);
       END_STATE();
     case 326:
-      if (lookahead == 'g') ADVANCE(336);
+      if (lookahead == 'e') ADVANCE(340);
       END_STATE();
     case 327:
-      if (lookahead == 'n') ADVANCE(337);
+      ACCEPT_TOKEN(anon_sym_volatile);
       END_STATE();
     case 328:
-      if (lookahead == 'f') ADVANCE(338);
-      if (lookahead == 'i') ADVANCE(339);
+      ACCEPT_TOKEN(anon_sym_addrspace);
       END_STATE();
     case 329:
-      if (lookahead == 'o') ADVANCE(340);
+      ACCEPT_TOKEN(anon_sym_allowzero);
       END_STATE();
     case 330:
-      ACCEPT_TOKEN(anon_sym_nosuspend);
+      ACCEPT_TOKEN(anon_sym_anyopaque);
       END_STATE();
     case 331:
-      if (lookahead == 'a') ADVANCE(341);
+      if (lookahead == 'b') ADVANCE(341);
       END_STATE();
     case 332:
-      ACCEPT_TOKEN(anon_sym_undefined);
+      if (lookahead == 'g') ADVANCE(342);
       END_STATE();
     case 333:
-      if (lookahead == 'l') ADVANCE(342);
+      if (lookahead == 'n') ADVANCE(343);
       END_STATE();
     case 334:
-      if (lookahead == 's') ADVANCE(343);
+      if (lookahead == 'f') ADVANCE(344);
+      if (lookahead == 'i') ADVANCE(345);
       END_STATE();
     case 335:
-      if (lookahead == 'l') ADVANCE(344);
+      if (lookahead == 'o') ADVANCE(346);
       END_STATE();
     case 336:
-      ACCEPT_TOKEN(anon_sym_c_longlong);
+      ACCEPT_TOKEN(anon_sym_nosuspend);
       END_STATE();
     case 337:
-      if (lookahead == 'g') ADVANCE(345);
+      if (lookahead == 'a') ADVANCE(347);
       END_STATE();
     case 338:
-      if (lookahead == 'l') ADVANCE(346);
+      ACCEPT_TOKEN(anon_sym_undefined);
       END_STATE();
     case 339:
-      if (lookahead == 'n') ADVANCE(347);
+      if (lookahead == 'l') ADVANCE(348);
       END_STATE();
     case 340:
-      if (lookahead == 'n') ADVANCE(348);
+      if (lookahead == 's') ADVANCE(349);
       END_STATE();
     case 341:
-      if (lookahead == 'l') ADVANCE(349);
+      if (lookahead == 'l') ADVANCE(350);
       END_STATE();
     case 342:
-      if (lookahead == 'e') ADVANCE(350);
+      ACCEPT_TOKEN(anon_sym_c_longlong);
       END_STATE();
     case 343:
-      if (lookahead == 'p') ADVANCE(351);
+      if (lookahead == 'g') ADVANCE(351);
       END_STATE();
     case 344:
-      if (lookahead == 'e') ADVANCE(352);
+      if (lookahead == 'l') ADVANCE(352);
       END_STATE();
     case 345:
-      ACCEPT_TOKEN(anon_sym_c_ulonglong);
+      if (lookahead == 'n') ADVANCE(353);
       END_STATE();
     case 346:
-      if (lookahead == 'o') ADVANCE(353);
+      if (lookahead == 'n') ADVANCE(354);
       END_STATE();
     case 347:
-      if (lookahead == 't') ADVANCE(354);
+      if (lookahead == 'l') ADVANCE(355);
       END_STATE();
     case 348:
-      ACCEPT_TOKEN(anon_sym_linksection);
+      if (lookahead == 'e') ADVANCE(356);
       END_STATE();
     case 349:
-      ACCEPT_TOKEN(anon_sym_threadlocal);
+      if (lookahead == 'p') ADVANCE(357);
       END_STATE();
     case 350:
-      ACCEPT_TOKEN(anon_sym_unreachable);
+      if (lookahead == 'e') ADVANCE(358);
       END_STATE();
     case 351:
-      if (lookahead == 'a') ADVANCE(355);
+      ACCEPT_TOKEN(anon_sym_c_ulonglong);
       END_STATE();
     case 352:
-      ACCEPT_TOKEN(anon_sym_c_longdouble);
+      if (lookahead == 'o') ADVANCE(359);
       END_STATE();
     case 353:
-      if (lookahead == 'a') ADVANCE(356);
+      if (lookahead == 't') ADVANCE(360);
       END_STATE();
     case 354:
-      ACCEPT_TOKEN(anon_sym_comptime_int);
+      ACCEPT_TOKEN(anon_sym_linksection);
       END_STATE();
     case 355:
-      if (lookahead == 'c') ADVANCE(357);
+      ACCEPT_TOKEN(anon_sym_threadlocal);
       END_STATE();
     case 356:
-      if (lookahead == 't') ADVANCE(358);
+      ACCEPT_TOKEN(anon_sym_unreachable);
       END_STATE();
     case 357:
-      if (lookahead == 'e') ADVANCE(359);
+      if (lookahead == 'a') ADVANCE(361);
       END_STATE();
     case 358:
-      ACCEPT_TOKEN(anon_sym_comptime_float);
+      ACCEPT_TOKEN(anon_sym_c_longdouble);
       END_STATE();
     case 359:
+      if (lookahead == 'a') ADVANCE(362);
+      END_STATE();
+    case 360:
+      ACCEPT_TOKEN(anon_sym_comptime_int);
+      END_STATE();
+    case 361:
+      if (lookahead == 'c') ADVANCE(363);
+      END_STATE();
+    case 362:
+      if (lookahead == 't') ADVANCE(364);
+      END_STATE();
+    case 363:
+      if (lookahead == 'e') ADVANCE(365);
+      END_STATE();
+    case 364:
+      ACCEPT_TOKEN(anon_sym_comptime_float);
+      END_STATE();
+    case 365:
       ACCEPT_TOKEN(anon_sym_usingnamespace);
       END_STATE();
     default:
@@ -8037,6 +8071,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1),
     [anon_sym_f32] = ACTIONS(1),
     [anon_sym_f64] = ACTIONS(1),
+    [anon_sym_f80] = ACTIONS(1),
     [anon_sym_f128] = ACTIONS(1),
     [anon_sym_void] = ACTIONS(1),
     [anon_sym_type] = ACTIONS(1),
@@ -8048,6 +8083,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1),
     [anon_sym_comptime_int] = ACTIONS(1),
     [anon_sym_comptime_float] = ACTIONS(1),
+    [anon_sym_c_char] = ACTIONS(1),
     [anon_sym_c_short] = ACTIONS(1),
     [anon_sym_c_ushort] = ACTIONS(1),
     [anon_sym_c_int] = ACTIONS(1),
@@ -8192,6 +8228,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -8203,6 +8240,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -8386,6 +8424,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -8397,6 +8436,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -8580,6 +8620,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -8591,6 +8632,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -8772,6 +8814,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -8783,6 +8826,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -8964,6 +9008,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -8975,6 +9020,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -9156,6 +9202,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -9167,6 +9214,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -9348,6 +9396,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -9359,6 +9408,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -9539,6 +9589,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -9550,6 +9601,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -9730,6 +9782,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -9741,6 +9794,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -9919,6 +9973,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -9930,6 +9985,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -10108,6 +10164,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -10119,6 +10176,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -10297,6 +10355,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -10308,6 +10367,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -10484,6 +10544,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -10495,6 +10556,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -10671,6 +10733,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -10682,6 +10745,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -10858,6 +10922,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -10869,6 +10934,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -11045,6 +11111,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -11056,6 +11123,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -11231,6 +11299,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -11242,6 +11311,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -11417,6 +11487,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -11428,6 +11499,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -11603,6 +11675,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -11614,6 +11687,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -11789,6 +11863,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -11800,6 +11875,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -11974,6 +12050,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -11985,6 +12062,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -12159,6 +12237,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -12170,6 +12249,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -12344,6 +12424,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -12355,6 +12436,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -12529,6 +12611,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -12540,6 +12623,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -12714,6 +12798,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -12725,6 +12810,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -12899,6 +12985,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -12910,6 +12997,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -13084,6 +13172,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -13095,6 +13184,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -13269,6 +13359,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -13280,6 +13371,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -13454,6 +13546,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -13465,6 +13558,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -13639,6 +13733,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -13650,6 +13745,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -13824,6 +13920,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -13835,6 +13932,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -14009,6 +14107,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -14020,6 +14119,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -14194,6 +14294,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -14205,6 +14306,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -14379,6 +14481,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -14390,6 +14493,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -14562,6 +14666,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -14573,6 +14678,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -14745,6 +14851,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -14756,6 +14863,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -14899,6 +15007,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -14910,6 +15019,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -15053,6 +15163,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -15064,6 +15175,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -15207,6 +15319,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -15218,6 +15331,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -15361,6 +15475,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -15372,6 +15487,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -15515,6 +15631,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -15526,6 +15643,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -15669,6 +15787,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -15680,6 +15799,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -15823,6 +15943,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -15834,6 +15955,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -15977,6 +16099,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -15988,6 +16111,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -16131,6 +16255,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -16142,6 +16267,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -16285,6 +16411,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -16296,6 +16423,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -16439,6 +16567,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -16450,6 +16579,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -16593,6 +16723,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -16604,6 +16735,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -16747,6 +16879,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -16758,6 +16891,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -16901,6 +17035,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -16912,6 +17047,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -17055,6 +17191,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -17066,6 +17203,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -17209,6 +17347,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -17220,6 +17359,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -17363,6 +17503,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -17374,6 +17515,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -17517,6 +17659,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -17528,6 +17671,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -17671,6 +17815,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -17682,6 +17827,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -17825,6 +17971,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -17836,6 +17983,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -17979,6 +18127,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -17990,6 +18139,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -18133,6 +18283,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(504),
     [anon_sym_f32] = ACTIONS(504),
     [anon_sym_f64] = ACTIONS(504),
+    [anon_sym_f80] = ACTIONS(504),
     [anon_sym_f128] = ACTIONS(504),
     [anon_sym_void] = ACTIONS(504),
     [anon_sym_type] = ACTIONS(504),
@@ -18144,6 +18295,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(504),
     [anon_sym_comptime_int] = ACTIONS(504),
     [anon_sym_comptime_float] = ACTIONS(504),
+    [anon_sym_c_char] = ACTIONS(504),
     [anon_sym_c_short] = ACTIONS(504),
     [anon_sym_c_ushort] = ACTIONS(504),
     [anon_sym_c_int] = ACTIONS(504),
@@ -18287,6 +18439,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -18298,6 +18451,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -18441,6 +18595,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -18452,6 +18607,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -18595,6 +18751,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -18606,6 +18763,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -18749,6 +18907,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -18760,6 +18919,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -18903,6 +19063,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -18914,6 +19075,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -19057,6 +19219,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -19068,6 +19231,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -19211,6 +19375,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -19222,6 +19387,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -19365,6 +19531,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -19376,6 +19543,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -19519,6 +19687,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -19530,6 +19699,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -19673,6 +19843,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -19684,6 +19855,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -19827,6 +19999,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -19838,6 +20011,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -19981,6 +20155,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -19992,6 +20167,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -20135,6 +20311,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -20146,6 +20323,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -20289,6 +20467,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -20300,6 +20479,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -20443,6 +20623,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -20454,6 +20635,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -20597,6 +20779,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -20608,6 +20791,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -20751,6 +20935,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -20762,6 +20947,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -20905,6 +21091,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(689),
     [anon_sym_f32] = ACTIONS(689),
     [anon_sym_f64] = ACTIONS(689),
+    [anon_sym_f80] = ACTIONS(689),
     [anon_sym_f128] = ACTIONS(689),
     [anon_sym_void] = ACTIONS(689),
     [anon_sym_type] = ACTIONS(689),
@@ -20916,6 +21103,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(689),
     [anon_sym_comptime_int] = ACTIONS(689),
     [anon_sym_comptime_float] = ACTIONS(689),
+    [anon_sym_c_char] = ACTIONS(689),
     [anon_sym_c_short] = ACTIONS(689),
     [anon_sym_c_ushort] = ACTIONS(689),
     [anon_sym_c_int] = ACTIONS(689),
@@ -21059,6 +21247,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -21070,6 +21259,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -21213,6 +21403,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -21224,6 +21415,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -21367,6 +21559,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -21378,6 +21571,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -21521,6 +21715,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -21532,6 +21727,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -21675,6 +21871,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -21686,6 +21883,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -21829,6 +22027,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -21840,6 +22039,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -21983,6 +22183,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -21994,6 +22195,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -22137,6 +22339,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -22148,6 +22351,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -22291,6 +22495,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -22302,6 +22507,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -22445,6 +22651,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -22456,6 +22663,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -22597,6 +22805,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -22608,6 +22817,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -22749,6 +22959,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -22760,6 +22971,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -22901,6 +23113,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -22912,6 +23125,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -23053,6 +23267,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -23064,6 +23279,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -23205,6 +23421,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -23216,6 +23433,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -23357,6 +23575,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -23368,6 +23587,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -23504,6 +23724,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(720),
     [anon_sym_f32] = ACTIONS(720),
     [anon_sym_f64] = ACTIONS(720),
+    [anon_sym_f80] = ACTIONS(720),
     [anon_sym_f128] = ACTIONS(720),
     [anon_sym_void] = ACTIONS(720),
     [anon_sym_type] = ACTIONS(720),
@@ -23515,6 +23736,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(720),
     [anon_sym_comptime_int] = ACTIONS(720),
     [anon_sym_comptime_float] = ACTIONS(720),
+    [anon_sym_c_char] = ACTIONS(720),
     [anon_sym_c_short] = ACTIONS(720),
     [anon_sym_c_ushort] = ACTIONS(720),
     [anon_sym_c_int] = ACTIONS(720),
@@ -23651,6 +23873,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(724),
     [anon_sym_f32] = ACTIONS(724),
     [anon_sym_f64] = ACTIONS(724),
+    [anon_sym_f80] = ACTIONS(724),
     [anon_sym_f128] = ACTIONS(724),
     [anon_sym_void] = ACTIONS(724),
     [anon_sym_type] = ACTIONS(724),
@@ -23662,6 +23885,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(724),
     [anon_sym_comptime_int] = ACTIONS(724),
     [anon_sym_comptime_float] = ACTIONS(724),
+    [anon_sym_c_char] = ACTIONS(724),
     [anon_sym_c_short] = ACTIONS(724),
     [anon_sym_c_ushort] = ACTIONS(724),
     [anon_sym_c_int] = ACTIONS(724),
@@ -23796,6 +24020,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -23807,6 +24032,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -23941,6 +24167,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -23952,6 +24179,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -24086,6 +24314,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -24097,6 +24326,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -24231,6 +24461,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -24242,6 +24473,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -24376,6 +24608,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -24387,6 +24620,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -24521,6 +24755,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -24532,6 +24767,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -24666,6 +24902,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -24677,6 +24914,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -24811,6 +25049,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -24822,6 +25061,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -24955,6 +25195,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -24966,6 +25207,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -25099,6 +25341,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -25110,6 +25353,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -25243,6 +25487,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -25254,6 +25499,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -25386,6 +25632,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -25397,6 +25644,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -25529,6 +25777,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -25540,6 +25789,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -25672,6 +25922,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -25683,6 +25934,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -25815,6 +26067,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -25826,6 +26079,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -25958,6 +26212,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -25969,6 +26224,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -26101,6 +26357,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -26112,6 +26369,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -26244,6 +26502,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -26255,6 +26514,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -26387,6 +26647,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -26398,6 +26659,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -26529,6 +26791,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -26540,6 +26803,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -26671,6 +26935,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -26682,6 +26947,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -26813,6 +27079,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -26824,6 +27091,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -26955,6 +27223,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -26966,6 +27235,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -27097,6 +27367,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -27108,6 +27379,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -27239,6 +27511,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -27250,6 +27523,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -27381,6 +27655,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -27392,6 +27667,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -27523,6 +27799,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -27534,6 +27811,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -27665,6 +27943,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -27676,6 +27955,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -27807,6 +28087,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -27818,6 +28099,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -27949,6 +28231,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -27960,6 +28243,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -28091,6 +28375,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -28102,6 +28387,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -28232,6 +28518,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -28243,6 +28530,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -28373,6 +28661,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -28384,6 +28673,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -28514,6 +28804,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -28525,6 +28816,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -28655,6 +28947,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -28666,6 +28959,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -28796,6 +29090,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -28807,6 +29102,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -28937,6 +29233,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -28948,6 +29245,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -29078,6 +29376,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -29089,6 +29388,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -29219,6 +29519,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -29230,6 +29531,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -29360,6 +29662,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -29371,6 +29674,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -29501,6 +29805,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(796),
     [anon_sym_f32] = ACTIONS(796),
     [anon_sym_f64] = ACTIONS(796),
+    [anon_sym_f80] = ACTIONS(796),
     [anon_sym_f128] = ACTIONS(796),
     [anon_sym_void] = ACTIONS(796),
     [anon_sym_type] = ACTIONS(796),
@@ -29512,6 +29817,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(796),
     [anon_sym_comptime_int] = ACTIONS(796),
     [anon_sym_comptime_float] = ACTIONS(796),
+    [anon_sym_c_char] = ACTIONS(796),
     [anon_sym_c_short] = ACTIONS(796),
     [anon_sym_c_ushort] = ACTIONS(796),
     [anon_sym_c_int] = ACTIONS(796),
@@ -29642,6 +29948,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -29653,6 +29960,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -29783,6 +30091,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -29794,6 +30103,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -29924,6 +30234,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -29935,6 +30246,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -30065,6 +30377,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -30076,6 +30389,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -30206,6 +30520,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(804),
     [anon_sym_f32] = ACTIONS(804),
     [anon_sym_f64] = ACTIONS(804),
+    [anon_sym_f80] = ACTIONS(804),
     [anon_sym_f128] = ACTIONS(804),
     [anon_sym_void] = ACTIONS(804),
     [anon_sym_type] = ACTIONS(804),
@@ -30217,6 +30532,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(804),
     [anon_sym_comptime_int] = ACTIONS(804),
     [anon_sym_comptime_float] = ACTIONS(804),
+    [anon_sym_c_char] = ACTIONS(804),
     [anon_sym_c_short] = ACTIONS(804),
     [anon_sym_c_ushort] = ACTIONS(804),
     [anon_sym_c_int] = ACTIONS(804),
@@ -30347,6 +30663,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -30358,6 +30675,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -30488,6 +30806,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -30499,6 +30818,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -30629,6 +30949,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(808),
     [anon_sym_f32] = ACTIONS(808),
     [anon_sym_f64] = ACTIONS(808),
+    [anon_sym_f80] = ACTIONS(808),
     [anon_sym_f128] = ACTIONS(808),
     [anon_sym_void] = ACTIONS(808),
     [anon_sym_type] = ACTIONS(808),
@@ -30640,6 +30961,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(808),
     [anon_sym_comptime_int] = ACTIONS(808),
     [anon_sym_comptime_float] = ACTIONS(808),
+    [anon_sym_c_char] = ACTIONS(808),
     [anon_sym_c_short] = ACTIONS(808),
     [anon_sym_c_ushort] = ACTIONS(808),
     [anon_sym_c_int] = ACTIONS(808),
@@ -30770,6 +31092,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(812),
     [anon_sym_f32] = ACTIONS(812),
     [anon_sym_f64] = ACTIONS(812),
+    [anon_sym_f80] = ACTIONS(812),
     [anon_sym_f128] = ACTIONS(812),
     [anon_sym_void] = ACTIONS(812),
     [anon_sym_type] = ACTIONS(812),
@@ -30781,6 +31104,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(812),
     [anon_sym_comptime_int] = ACTIONS(812),
     [anon_sym_comptime_float] = ACTIONS(812),
+    [anon_sym_c_char] = ACTIONS(812),
     [anon_sym_c_short] = ACTIONS(812),
     [anon_sym_c_ushort] = ACTIONS(812),
     [anon_sym_c_int] = ACTIONS(812),
@@ -30911,6 +31235,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -30922,6 +31247,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -31052,6 +31378,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -31063,6 +31390,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -31193,6 +31521,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -31204,6 +31533,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -31334,6 +31664,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -31345,6 +31676,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -31475,6 +31807,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -31486,6 +31819,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -31616,6 +31950,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -31627,6 +31962,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -31757,6 +32093,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -31768,6 +32105,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -31898,6 +32236,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -31909,6 +32248,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -32039,6 +32379,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -32050,6 +32391,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -32180,6 +32522,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -32191,6 +32534,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -32321,6 +32665,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -32332,6 +32677,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -32462,6 +32808,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -32473,6 +32820,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -32603,6 +32951,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -32614,6 +32963,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -32744,6 +33094,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -32755,6 +33106,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -32885,6 +33237,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -32896,6 +33249,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -33026,6 +33380,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -33037,6 +33392,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -33167,6 +33523,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -33178,6 +33535,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -33308,6 +33666,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -33319,6 +33678,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -33449,6 +33809,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -33460,6 +33821,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -33590,6 +33952,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -33601,6 +33964,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -33731,6 +34095,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -33742,6 +34107,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -33872,6 +34238,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -33883,6 +34250,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -34013,6 +34381,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -34024,6 +34393,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -34154,6 +34524,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -34165,6 +34536,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -34295,6 +34667,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(830),
     [anon_sym_f32] = ACTIONS(830),
     [anon_sym_f64] = ACTIONS(830),
+    [anon_sym_f80] = ACTIONS(830),
     [anon_sym_f128] = ACTIONS(830),
     [anon_sym_void] = ACTIONS(830),
     [anon_sym_type] = ACTIONS(830),
@@ -34306,6 +34679,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(830),
     [anon_sym_comptime_int] = ACTIONS(830),
     [anon_sym_comptime_float] = ACTIONS(830),
+    [anon_sym_c_char] = ACTIONS(830),
     [anon_sym_c_short] = ACTIONS(830),
     [anon_sym_c_ushort] = ACTIONS(830),
     [anon_sym_c_int] = ACTIONS(830),
@@ -34436,6 +34810,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -34447,6 +34822,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -34576,6 +34952,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -34587,6 +34964,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -34716,6 +35094,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -34727,6 +35106,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -34856,6 +35236,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -34867,6 +35248,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -34996,6 +35378,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -35007,6 +35390,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -35135,6 +35519,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -35146,6 +35531,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -35274,6 +35660,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -35285,6 +35672,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -35413,6 +35801,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -35424,6 +35813,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -35552,6 +35942,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -35563,6 +35954,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -35691,6 +36083,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -35702,6 +36095,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -35830,6 +36224,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -35841,6 +36236,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -35969,6 +36365,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -35980,6 +36377,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -36108,6 +36506,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -36119,6 +36518,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -36247,6 +36647,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(848),
     [anon_sym_f32] = ACTIONS(848),
     [anon_sym_f64] = ACTIONS(848),
+    [anon_sym_f80] = ACTIONS(848),
     [anon_sym_f128] = ACTIONS(848),
     [anon_sym_void] = ACTIONS(848),
     [anon_sym_type] = ACTIONS(848),
@@ -36258,6 +36659,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(848),
     [anon_sym_comptime_int] = ACTIONS(848),
     [anon_sym_comptime_float] = ACTIONS(848),
+    [anon_sym_c_char] = ACTIONS(848),
     [anon_sym_c_short] = ACTIONS(848),
     [anon_sym_c_ushort] = ACTIONS(848),
     [anon_sym_c_int] = ACTIONS(848),
@@ -36386,6 +36788,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(852),
     [anon_sym_f32] = ACTIONS(852),
     [anon_sym_f64] = ACTIONS(852),
+    [anon_sym_f80] = ACTIONS(852),
     [anon_sym_f128] = ACTIONS(852),
     [anon_sym_void] = ACTIONS(852),
     [anon_sym_type] = ACTIONS(852),
@@ -36397,6 +36800,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(852),
     [anon_sym_comptime_int] = ACTIONS(852),
     [anon_sym_comptime_float] = ACTIONS(852),
+    [anon_sym_c_char] = ACTIONS(852),
     [anon_sym_c_short] = ACTIONS(852),
     [anon_sym_c_ushort] = ACTIONS(852),
     [anon_sym_c_int] = ACTIONS(852),
@@ -36525,6 +36929,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -36536,6 +36941,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -36664,6 +37070,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -36675,6 +37082,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -36803,6 +37211,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -36814,6 +37223,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -36942,6 +37352,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -36953,6 +37364,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -37081,6 +37493,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -37092,6 +37505,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -37220,6 +37634,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -37231,6 +37646,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -37359,6 +37775,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -37370,6 +37787,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -37498,6 +37916,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -37509,6 +37928,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -37637,6 +38057,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -37648,6 +38069,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -37776,6 +38198,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -37787,6 +38210,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -37915,6 +38339,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -37926,6 +38351,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -38054,6 +38480,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -38065,6 +38492,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -38193,6 +38621,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -38204,6 +38633,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -38332,6 +38762,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -38343,6 +38774,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -38471,6 +38903,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -38482,6 +38915,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -38610,6 +39044,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -38621,6 +39056,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -38749,6 +39185,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -38760,6 +39197,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -38887,6 +39325,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -38898,6 +39337,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -39025,6 +39465,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -39036,6 +39477,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -39163,6 +39605,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -39174,6 +39617,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -39301,6 +39745,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -39312,6 +39757,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -39439,6 +39885,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -39450,6 +39897,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -39577,6 +40025,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -39588,6 +40037,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -39715,6 +40165,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -39726,6 +40177,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -39853,6 +40305,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -39864,6 +40317,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -39991,6 +40445,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -40002,6 +40457,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -40129,6 +40585,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -40140,6 +40597,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -40267,6 +40725,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -40278,6 +40737,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -40404,6 +40864,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -40415,6 +40876,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -40541,6 +41003,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -40552,6 +41015,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -40678,6 +41142,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -40689,6 +41154,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -40815,6 +41281,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -40826,6 +41293,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -40952,6 +41420,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -40963,6 +41432,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -41089,6 +41559,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -41100,6 +41571,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -41226,6 +41698,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -41237,6 +41710,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -41363,6 +41837,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -41374,6 +41849,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -41500,6 +41976,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -41511,6 +41988,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -41637,6 +42115,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -41648,6 +42127,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -41774,6 +42254,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -41785,6 +42266,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -41911,6 +42393,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -41922,6 +42405,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -42048,6 +42532,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -42059,6 +42544,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -42185,6 +42671,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -42196,6 +42683,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -42322,6 +42810,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -42333,6 +42822,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -42459,6 +42949,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -42470,6 +42961,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -42596,6 +43088,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -42607,6 +43100,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -42733,6 +43227,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -42744,6 +43239,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -42870,6 +43366,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -42881,6 +43378,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -43007,6 +43505,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -43018,6 +43517,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -43144,6 +43644,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -43155,6 +43656,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -43281,6 +43783,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -43292,6 +43795,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -43418,6 +43922,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -43429,6 +43934,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -43555,6 +44061,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -43566,6 +44073,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -43692,6 +44200,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -43703,6 +44212,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -43829,6 +44339,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -43840,6 +44351,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -43966,6 +44478,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -43977,6 +44490,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -44103,6 +44617,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -44114,6 +44629,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -44240,6 +44756,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -44251,6 +44768,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -44377,6 +44895,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -44388,6 +44907,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -44514,6 +45034,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -44525,6 +45046,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -44651,6 +45173,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -44662,6 +45185,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -44788,6 +45312,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -44799,6 +45324,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -44925,6 +45451,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -44936,6 +45463,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -45061,6 +45589,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -45072,6 +45601,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -45197,6 +45727,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -45208,6 +45739,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -45333,6 +45865,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -45344,6 +45877,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -45469,6 +46003,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -45480,6 +46015,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -45605,6 +46141,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -45616,6 +46153,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -45741,6 +46279,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -45752,6 +46291,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -45877,6 +46417,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -45888,6 +46429,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -46013,6 +46555,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -46024,6 +46567,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -46149,6 +46693,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -46160,6 +46705,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -46285,6 +46831,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -46296,6 +46843,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -46421,6 +46969,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -46432,6 +46981,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -46557,6 +47107,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -46568,6 +47119,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -46693,6 +47245,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -46704,6 +47257,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -46829,6 +47383,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -46840,6 +47395,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -46965,6 +47521,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -46976,6 +47533,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -47101,6 +47659,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -47112,6 +47671,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -47237,6 +47797,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -47248,6 +47809,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -47373,6 +47935,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -47384,6 +47947,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -47509,6 +48073,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -47520,6 +48085,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -47645,6 +48211,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -47656,6 +48223,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -47781,6 +48349,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(884),
     [anon_sym_f32] = ACTIONS(884),
     [anon_sym_f64] = ACTIONS(884),
+    [anon_sym_f80] = ACTIONS(884),
     [anon_sym_f128] = ACTIONS(884),
     [anon_sym_void] = ACTIONS(884),
     [anon_sym_type] = ACTIONS(884),
@@ -47792,6 +48361,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(884),
     [anon_sym_comptime_int] = ACTIONS(884),
     [anon_sym_comptime_float] = ACTIONS(884),
+    [anon_sym_c_char] = ACTIONS(884),
     [anon_sym_c_short] = ACTIONS(884),
     [anon_sym_c_ushort] = ACTIONS(884),
     [anon_sym_c_int] = ACTIONS(884),
@@ -47917,6 +48487,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -47928,6 +48499,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -48053,6 +48625,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -48064,6 +48637,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -48189,6 +48763,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -48200,6 +48775,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -48325,6 +48901,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -48336,6 +48913,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -48461,6 +49039,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -48472,6 +49051,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -48597,6 +49177,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -48608,6 +49189,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -48733,6 +49315,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -48744,6 +49327,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -48869,6 +49453,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -48880,6 +49465,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -49005,6 +49591,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -49016,6 +49603,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -49141,6 +49729,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -49152,6 +49741,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -49277,6 +49867,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -49288,6 +49879,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -49413,6 +50005,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -49424,6 +50017,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -49549,6 +50143,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -49560,6 +50155,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -49685,6 +50281,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -49696,6 +50293,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -49821,6 +50419,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -49832,6 +50431,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -49957,6 +50557,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -49968,6 +50569,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -50093,6 +50695,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -50104,6 +50707,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -50229,6 +50833,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -50240,6 +50845,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -50365,6 +50971,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -50376,6 +50983,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -50501,6 +51109,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -50512,6 +51121,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -50637,6 +51247,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -50648,6 +51259,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -50773,6 +51385,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -50784,6 +51397,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -50909,6 +51523,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -50920,6 +51535,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -51045,6 +51661,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -51056,6 +51673,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -51181,6 +51799,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -51192,6 +51811,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -51317,6 +51937,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -51328,6 +51949,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -51453,6 +52075,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -51464,6 +52087,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -51589,6 +52213,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -51600,6 +52225,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -51725,6 +52351,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -51736,6 +52363,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -51861,6 +52489,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -51872,6 +52501,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -51997,6 +52627,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -52008,6 +52639,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -52133,6 +52765,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -52144,6 +52777,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -52269,6 +52903,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -52280,6 +52915,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -52405,6 +53041,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -52416,6 +53053,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -52541,6 +53179,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -52552,6 +53191,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -52677,6 +53317,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -52688,6 +53329,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -52813,6 +53455,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -52824,6 +53467,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -52949,6 +53593,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -52960,6 +53605,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -53085,6 +53731,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -53096,6 +53743,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -53221,6 +53869,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -53232,6 +53881,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -53357,6 +54007,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -53368,6 +54019,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -53493,6 +54145,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -53504,6 +54157,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -53629,6 +54283,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(906),
     [anon_sym_f32] = ACTIONS(906),
     [anon_sym_f64] = ACTIONS(906),
+    [anon_sym_f80] = ACTIONS(906),
     [anon_sym_f128] = ACTIONS(906),
     [anon_sym_void] = ACTIONS(906),
     [anon_sym_type] = ACTIONS(906),
@@ -53640,6 +54295,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(906),
     [anon_sym_comptime_int] = ACTIONS(906),
     [anon_sym_comptime_float] = ACTIONS(906),
+    [anon_sym_c_char] = ACTIONS(906),
     [anon_sym_c_short] = ACTIONS(906),
     [anon_sym_c_ushort] = ACTIONS(906),
     [anon_sym_c_int] = ACTIONS(906),
@@ -53765,6 +54421,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -53776,6 +54433,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -53901,6 +54559,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -53912,6 +54571,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -54037,6 +54697,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(910),
     [anon_sym_f32] = ACTIONS(910),
     [anon_sym_f64] = ACTIONS(910),
+    [anon_sym_f80] = ACTIONS(910),
     [anon_sym_f128] = ACTIONS(910),
     [anon_sym_void] = ACTIONS(910),
     [anon_sym_type] = ACTIONS(910),
@@ -54048,6 +54709,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(910),
     [anon_sym_comptime_int] = ACTIONS(910),
     [anon_sym_comptime_float] = ACTIONS(910),
+    [anon_sym_c_char] = ACTIONS(910),
     [anon_sym_c_short] = ACTIONS(910),
     [anon_sym_c_ushort] = ACTIONS(910),
     [anon_sym_c_int] = ACTIONS(910),
@@ -54173,6 +54835,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -54184,6 +54847,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -54309,6 +54973,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -54320,6 +54985,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -54445,6 +55111,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -54456,6 +55123,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -54581,6 +55249,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -54592,6 +55261,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -54717,6 +55387,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -54728,6 +55399,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -54853,6 +55525,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -54864,6 +55537,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -54989,6 +55663,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -55000,6 +55675,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -55125,6 +55801,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -55136,6 +55813,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -55261,6 +55939,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -55272,6 +55951,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -55397,6 +56077,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -55408,6 +56089,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -55533,6 +56215,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -55544,6 +56227,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -55669,6 +56353,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -55680,6 +56365,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -55805,6 +56491,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -55816,6 +56503,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -55941,6 +56629,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -55952,6 +56641,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -56077,6 +56767,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -56088,6 +56779,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -56212,6 +56904,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -56223,6 +56916,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -56347,6 +57041,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -56358,6 +57053,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -56482,6 +57178,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -56493,6 +57190,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -56617,6 +57315,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -56628,6 +57327,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -56752,6 +57452,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -56763,6 +57464,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -56887,6 +57589,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -56898,6 +57601,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -57022,6 +57726,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -57033,6 +57738,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -57157,6 +57863,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -57168,6 +57875,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -57292,6 +58000,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -57303,6 +58012,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -57427,6 +58137,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -57438,6 +58149,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -57562,6 +58274,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -57573,6 +58286,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -57697,6 +58411,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -57708,6 +58423,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -57832,6 +58548,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -57843,6 +58560,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -57967,6 +58685,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -57978,6 +58697,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -58102,6 +58822,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -58113,6 +58834,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -58237,6 +58959,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -58248,6 +58971,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -58372,6 +59096,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -58383,6 +59108,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -58507,6 +59233,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -58518,6 +59245,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -58642,6 +59370,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -58653,6 +59382,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -58777,6 +59507,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -58788,6 +59519,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -58912,6 +59644,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -58923,6 +59656,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -59047,6 +59781,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -59058,6 +59793,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -59182,6 +59918,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -59193,6 +59930,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -59316,6 +60054,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -59327,6 +60066,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -59450,6 +60190,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -59461,6 +60202,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -59584,6 +60326,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -59595,6 +60338,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -59718,6 +60462,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -59729,6 +60474,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -59852,6 +60598,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -59863,6 +60610,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -59986,6 +60734,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -59997,6 +60746,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -60120,6 +60870,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -60131,6 +60882,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -60254,6 +61006,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -60265,6 +61018,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -60388,6 +61142,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -60399,6 +61154,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -60522,6 +61278,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -60533,6 +61290,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -60656,6 +61414,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -60667,6 +61426,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -60790,6 +61550,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -60801,6 +61562,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -60924,6 +61686,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -60935,6 +61698,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -61058,6 +61822,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -61069,6 +61834,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -61192,6 +61958,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -61203,6 +61970,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -61326,6 +62094,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -61337,6 +62106,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -61460,6 +62230,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -61471,6 +62242,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -61594,6 +62366,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -61605,6 +62378,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -61728,6 +62502,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -61739,6 +62514,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -61862,6 +62638,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -61873,6 +62650,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -61996,6 +62774,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -62007,6 +62786,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -62130,6 +62910,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -62141,6 +62922,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -62264,6 +63046,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -62275,6 +63058,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -62398,6 +63182,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -62409,6 +63194,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -62532,6 +63318,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -62543,6 +63330,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -62666,6 +63454,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -62677,6 +63466,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -62800,6 +63590,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -62811,6 +63602,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -62934,6 +63726,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -62945,6 +63738,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -63068,6 +63862,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -63079,6 +63874,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -63202,6 +63998,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -63213,6 +64010,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -63336,6 +64134,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -63347,6 +64146,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -63470,6 +64270,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -63481,6 +64282,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -63604,6 +64406,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -63615,6 +64418,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -63738,6 +64542,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -63749,6 +64554,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -63872,6 +64678,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -63883,6 +64690,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -64006,6 +64814,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -64017,6 +64826,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -64140,6 +64950,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -64151,6 +64962,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -64274,6 +65086,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -64285,6 +65098,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -64408,6 +65222,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -64419,6 +65234,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -64542,6 +65358,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -64553,6 +65370,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -64676,6 +65494,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(970),
     [anon_sym_f32] = ACTIONS(970),
     [anon_sym_f64] = ACTIONS(970),
+    [anon_sym_f80] = ACTIONS(970),
     [anon_sym_f128] = ACTIONS(970),
     [anon_sym_void] = ACTIONS(970),
     [anon_sym_type] = ACTIONS(970),
@@ -64687,6 +65506,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(970),
     [anon_sym_comptime_int] = ACTIONS(970),
     [anon_sym_comptime_float] = ACTIONS(970),
+    [anon_sym_c_char] = ACTIONS(970),
     [anon_sym_c_short] = ACTIONS(970),
     [anon_sym_c_ushort] = ACTIONS(970),
     [anon_sym_c_int] = ACTIONS(970),
@@ -64810,6 +65630,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -64821,6 +65642,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -64944,6 +65766,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -64955,6 +65778,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -65078,6 +65902,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -65089,6 +65914,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -65212,6 +66038,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -65223,6 +66050,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -65346,6 +66174,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -65357,6 +66186,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -65480,6 +66310,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -65491,6 +66322,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -65614,6 +66446,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -65625,6 +66458,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -65748,6 +66582,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -65759,6 +66594,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -65882,6 +66718,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -65893,6 +66730,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -66016,6 +66854,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -66027,6 +66866,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -66150,6 +66990,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -66161,6 +67002,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -66284,6 +67126,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -66295,6 +67138,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -66418,6 +67262,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -66429,6 +67274,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -66552,6 +67398,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -66563,6 +67410,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -66686,6 +67534,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -66697,6 +67546,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -66820,6 +67670,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -66831,6 +67682,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -66954,6 +67806,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -66965,6 +67818,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -67088,6 +67942,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -67099,6 +67954,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -67222,6 +68078,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -67233,6 +68090,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -67356,6 +68214,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -67367,6 +68226,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -67490,6 +68350,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -67501,6 +68362,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -67624,6 +68486,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -67635,6 +68498,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -67758,6 +68622,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -67769,6 +68634,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -67892,6 +68758,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -67903,6 +68770,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -68026,6 +68894,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -68037,6 +68906,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -68160,6 +69030,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -68171,6 +69042,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -68294,6 +69166,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -68305,6 +69178,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -68428,6 +69302,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -68439,6 +69314,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -68562,6 +69438,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -68573,6 +69450,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -68696,6 +69574,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -68707,6 +69586,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -68830,6 +69710,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -68841,6 +69722,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -68964,6 +69846,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -68975,6 +69858,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -69098,6 +69982,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -69109,6 +69994,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -69232,6 +70118,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -69243,6 +70130,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -69366,6 +70254,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -69377,6 +70266,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -69500,6 +70390,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -69511,6 +70402,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -69634,6 +70526,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -69645,6 +70538,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -69768,6 +70662,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -69779,6 +70674,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -69902,6 +70798,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -69913,6 +70810,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -70036,6 +70934,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -70047,6 +70946,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -70170,6 +71070,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -70181,6 +71082,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -70304,6 +71206,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -70315,6 +71218,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -70438,6 +71342,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -70449,6 +71354,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -70572,6 +71478,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -70583,6 +71490,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -70706,6 +71614,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -70717,6 +71626,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -70840,6 +71750,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -70851,6 +71762,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -70974,6 +71886,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -70985,6 +71898,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -71108,6 +72022,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -71119,6 +72034,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -71242,6 +72158,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -71253,6 +72170,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -71376,6 +72294,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -71387,6 +72306,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -71510,6 +72430,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -71521,6 +72442,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -71644,6 +72566,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -71655,6 +72578,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -71778,6 +72702,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -71789,6 +72714,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -71912,6 +72838,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -71923,6 +72850,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -72046,6 +72974,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -72057,6 +72986,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -72180,6 +73110,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -72191,6 +73122,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -72314,6 +73246,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -72325,6 +73258,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -72448,6 +73382,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -72459,6 +73394,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -72582,6 +73518,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -72593,6 +73530,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -72716,6 +73654,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -72727,6 +73666,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -72850,6 +73790,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -72861,6 +73802,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -72984,6 +73926,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -72995,6 +73938,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -73118,6 +74062,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -73129,6 +74074,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -73252,6 +74198,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -73263,6 +74210,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -73386,6 +74334,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -73397,6 +74346,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -73520,6 +74470,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -73531,6 +74482,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -73654,6 +74606,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -73665,6 +74618,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -73788,6 +74742,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -73799,6 +74754,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -73922,6 +74878,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -73933,6 +74890,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -74056,6 +75014,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -74067,6 +75026,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -74190,6 +75150,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -74201,6 +75162,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -74324,6 +75286,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -74335,6 +75298,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -74458,6 +75422,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -74469,6 +75434,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -74592,6 +75558,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -74603,6 +75570,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -74726,6 +75694,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -74737,6 +75706,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -74860,6 +75830,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -74871,6 +75842,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -74994,6 +75966,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -75005,6 +75978,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -75128,6 +76102,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -75139,6 +76114,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -75262,6 +76238,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -75273,6 +76250,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -75396,6 +76374,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -75407,6 +76386,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -75530,6 +76510,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -75541,6 +76522,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -75664,6 +76646,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -75675,6 +76658,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -75798,6 +76782,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -75809,6 +76794,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -75932,6 +76918,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -75943,6 +76930,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -76066,6 +77054,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -76077,6 +77066,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -76200,6 +77190,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -76211,6 +77202,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -76334,6 +77326,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -76345,6 +77338,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -76468,6 +77462,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -76479,6 +77474,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -76602,6 +77598,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -76613,6 +77610,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -76736,6 +77734,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -76747,6 +77746,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -76870,6 +77870,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -76881,6 +77882,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -77004,6 +78006,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -77015,6 +78018,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -77138,6 +78142,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -77149,6 +78154,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -77272,6 +78278,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -77283,6 +78290,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -77406,6 +78414,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -77417,6 +78426,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -77540,6 +78550,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -77551,6 +78562,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -77674,6 +78686,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -77685,6 +78698,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -77808,6 +78822,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -77819,6 +78834,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -77942,6 +78958,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -77953,6 +78970,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -78076,6 +79094,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -78087,6 +79106,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -78210,6 +79230,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -78221,6 +79242,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -78344,6 +79366,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -78355,6 +79378,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -78478,6 +79502,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -78489,6 +79514,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -78612,6 +79638,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -78623,6 +79650,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -78746,6 +79774,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -78757,6 +79786,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -78880,6 +79910,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -78891,6 +79922,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -79014,6 +80046,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -79025,6 +80058,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -79148,6 +80182,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -79159,6 +80194,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -79282,6 +80318,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -79293,6 +80330,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -79416,6 +80454,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -79427,6 +80466,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -79550,6 +80590,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -79561,6 +80602,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -79684,6 +80726,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -79695,6 +80738,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -79818,6 +80862,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -79829,6 +80874,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -79952,6 +80998,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -79963,6 +81010,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -80086,6 +81134,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -80097,6 +81146,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -80220,6 +81270,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -80231,6 +81282,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -80354,6 +81406,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -80365,6 +81418,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -80488,6 +81542,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -80499,6 +81554,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -80622,6 +81678,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -80633,6 +81690,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -80756,6 +81814,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -80767,6 +81826,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -80890,6 +81950,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -80901,6 +81962,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -81024,6 +82086,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -81035,6 +82098,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -81158,6 +82222,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -81169,6 +82234,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -81292,6 +82358,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -81303,6 +82370,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -81426,6 +82494,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -81437,6 +82506,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -81560,6 +82630,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -81571,6 +82642,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -81694,6 +82766,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -81705,6 +82778,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -81828,6 +82902,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -81839,6 +82914,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -81962,6 +83038,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -81973,6 +83050,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -82096,6 +83174,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -82107,6 +83186,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -82230,6 +83310,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -82241,6 +83322,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -82364,6 +83446,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -82375,6 +83458,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -82498,6 +83582,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -82509,6 +83594,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -82632,6 +83718,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -82643,6 +83730,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -82766,6 +83854,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -82777,6 +83866,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -82900,6 +83990,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -82911,6 +84002,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -83034,6 +84126,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -83045,6 +84138,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -83168,6 +84262,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -83179,6 +84274,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -83302,6 +84398,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -83313,6 +84410,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -83436,6 +84534,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -83447,6 +84546,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -83570,6 +84670,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -83581,6 +84682,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -83704,6 +84806,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -83715,6 +84818,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -83838,6 +84942,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -83849,6 +84954,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -83972,6 +85078,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -83983,6 +85090,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -84106,6 +85214,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -84117,6 +85226,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -84240,6 +85350,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -84251,6 +85362,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -84374,6 +85486,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -84385,6 +85498,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -84508,6 +85622,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -84519,6 +85634,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -84642,6 +85758,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -84653,6 +85770,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -84776,6 +85894,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -84787,6 +85906,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -84910,6 +86030,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -84921,6 +86042,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -85044,6 +86166,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -85055,6 +86178,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -85178,6 +86302,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -85189,6 +86314,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -85312,6 +86438,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -85323,6 +86450,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -85446,6 +86574,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -85457,6 +86586,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -85580,6 +86710,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -85591,6 +86722,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -85714,6 +86846,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -85725,6 +86858,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -85848,6 +86982,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -85859,6 +86994,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -85982,6 +87118,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -85993,6 +87130,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -86116,6 +87254,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -86127,6 +87266,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -86250,6 +87390,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -86261,6 +87402,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -86384,6 +87526,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -86395,6 +87538,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -86518,6 +87662,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -86529,6 +87674,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -86652,6 +87798,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -86663,6 +87810,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -86786,6 +87934,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -86797,6 +87946,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -86920,6 +88070,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -86931,6 +88082,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -87054,6 +88206,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -87065,6 +88218,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -87188,6 +88342,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -87199,6 +88354,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -87322,6 +88478,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -87333,6 +88490,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -87456,6 +88614,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(243),
     [anon_sym_f32] = ACTIONS(243),
     [anon_sym_f64] = ACTIONS(243),
+    [anon_sym_f80] = ACTIONS(243),
     [anon_sym_f128] = ACTIONS(243),
     [anon_sym_void] = ACTIONS(243),
     [anon_sym_type] = ACTIONS(243),
@@ -87467,6 +88626,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(243),
     [anon_sym_comptime_int] = ACTIONS(243),
     [anon_sym_comptime_float] = ACTIONS(243),
+    [anon_sym_c_char] = ACTIONS(243),
     [anon_sym_c_short] = ACTIONS(243),
     [anon_sym_c_ushort] = ACTIONS(243),
     [anon_sym_c_int] = ACTIONS(243),
@@ -87590,6 +88750,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -87601,6 +88762,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -87724,6 +88886,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -87735,6 +88898,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -87858,6 +89022,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -87869,6 +89034,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -87992,6 +89158,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -88003,6 +89170,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -88126,6 +89294,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -88137,6 +89306,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -88260,6 +89430,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -88271,6 +89442,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -88394,6 +89566,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -88405,6 +89578,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -88528,6 +89702,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -88539,6 +89714,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -88662,6 +89838,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -88673,6 +89850,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -88796,6 +89974,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -88807,6 +89986,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -88930,6 +90110,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -88941,6 +90122,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -89064,6 +90246,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -89075,6 +90258,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -89198,6 +90382,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -89209,6 +90394,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -89332,6 +90518,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -89343,6 +90530,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -89466,6 +90654,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -89477,6 +90666,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -89600,6 +90790,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -89611,6 +90802,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -89734,6 +90926,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -89745,6 +90938,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -89868,6 +91062,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -89879,6 +91074,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -90002,6 +91198,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -90013,6 +91210,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -90136,6 +91334,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -90147,6 +91346,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -90270,6 +91470,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -90281,6 +91482,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -90404,6 +91606,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -90415,6 +91618,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -90538,6 +91742,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -90549,6 +91754,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -90672,6 +91878,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -90683,6 +91890,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -90806,6 +92014,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -90817,6 +92026,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -90940,6 +92150,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -90951,6 +92162,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -91074,6 +92286,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -91085,6 +92298,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -91208,6 +92422,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -91219,6 +92434,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -91342,6 +92558,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -91353,6 +92570,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -91476,6 +92694,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -91487,6 +92706,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -91610,6 +92830,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -91621,6 +92842,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -91744,6 +92966,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -91755,6 +92978,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -91878,6 +93102,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -91889,6 +93114,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -92012,6 +93238,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -92023,6 +93250,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -92146,6 +93374,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -92157,6 +93386,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -92280,6 +93510,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -92291,6 +93522,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -92414,6 +93646,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -92425,6 +93658,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -92548,6 +93782,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -92559,6 +93794,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -92682,6 +93918,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -92693,6 +93930,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -92816,6 +94054,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -92827,6 +94066,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -92950,6 +94190,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -92961,6 +94202,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -93084,6 +94326,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -93095,6 +94338,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -93218,6 +94462,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -93229,6 +94474,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -93352,6 +94598,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -93363,6 +94610,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -93486,6 +94734,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -93497,6 +94746,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -93620,6 +94870,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -93631,6 +94882,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -93754,6 +95006,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -93765,6 +95018,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -93888,6 +95142,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -93899,6 +95154,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -94022,6 +95278,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -94033,6 +95290,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -94156,6 +95414,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -94167,6 +95426,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -94290,6 +95550,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -94301,6 +95562,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -94424,6 +95686,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -94435,6 +95698,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -94558,6 +95822,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -94569,6 +95834,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -94692,6 +95958,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -94703,6 +95970,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -94826,6 +96094,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -94837,6 +96106,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -94960,6 +96230,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -94971,6 +96242,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -95094,6 +96366,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -95105,6 +96378,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -95228,6 +96502,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -95239,6 +96514,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -95362,6 +96638,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -95373,6 +96650,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -95496,6 +96774,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -95507,6 +96786,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -95630,6 +96910,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -95641,6 +96922,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -95764,6 +97046,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -95775,6 +97058,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -95898,6 +97182,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -95909,6 +97194,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -96032,6 +97318,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -96043,6 +97330,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -96166,6 +97454,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -96177,6 +97466,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -96300,6 +97590,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -96311,6 +97602,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -96434,6 +97726,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -96445,6 +97738,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -96568,6 +97862,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -96579,6 +97874,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -96702,6 +97998,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -96713,6 +98010,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -96836,6 +98134,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -96847,6 +98146,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -96970,6 +98270,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -96981,6 +98282,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -97104,6 +98406,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -97115,6 +98418,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -97238,6 +98542,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -97249,6 +98554,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -97372,6 +98678,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -97383,6 +98690,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -97506,6 +98814,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -97517,6 +98826,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -97640,6 +98950,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -97651,6 +98962,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -97774,6 +99086,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -97785,6 +99098,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -97908,6 +99222,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -97919,6 +99234,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -98042,6 +99358,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -98053,6 +99370,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -98176,6 +99494,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -98187,6 +99506,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -98310,6 +99630,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -98321,6 +99642,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -98444,6 +99766,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -98455,6 +99778,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -98578,6 +99902,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -98589,6 +99914,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -98712,6 +100038,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -98723,6 +100050,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -98846,6 +100174,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -98857,6 +100186,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -98980,6 +100310,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -98991,6 +100322,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -99114,6 +100446,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -99125,6 +100458,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -99248,6 +100582,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -99259,6 +100594,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -99382,6 +100718,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -99393,6 +100730,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -99516,6 +100854,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -99527,6 +100866,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -99650,6 +100990,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -99661,6 +101002,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -99784,6 +101126,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -99795,6 +101138,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -99918,6 +101262,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -99929,6 +101274,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -100052,6 +101398,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -100063,6 +101410,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -100186,6 +101534,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -100197,6 +101546,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -100320,6 +101670,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -100331,6 +101682,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -100454,6 +101806,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -100465,6 +101818,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -100588,6 +101942,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -100599,6 +101954,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -100722,6 +102078,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -100733,6 +102090,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -100856,6 +102214,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -100867,6 +102226,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -100990,6 +102350,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -101001,6 +102362,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -101124,6 +102486,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -101135,6 +102498,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -101258,6 +102622,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -101269,6 +102634,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -101392,6 +102758,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -101403,6 +102770,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -101526,6 +102894,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -101537,6 +102906,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -101660,6 +103030,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -101671,6 +103042,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -101794,6 +103166,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -101805,6 +103178,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -101928,6 +103302,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(103),
     [anon_sym_f32] = ACTIONS(103),
     [anon_sym_f64] = ACTIONS(103),
+    [anon_sym_f80] = ACTIONS(103),
     [anon_sym_f128] = ACTIONS(103),
     [anon_sym_void] = ACTIONS(103),
     [anon_sym_type] = ACTIONS(103),
@@ -101939,6 +103314,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(103),
     [anon_sym_comptime_int] = ACTIONS(103),
     [anon_sym_comptime_float] = ACTIONS(103),
+    [anon_sym_c_char] = ACTIONS(103),
     [anon_sym_c_short] = ACTIONS(103),
     [anon_sym_c_ushort] = ACTIONS(103),
     [anon_sym_c_int] = ACTIONS(103),
@@ -102061,6 +103437,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(984),
     [anon_sym_f32] = ACTIONS(984),
     [anon_sym_f64] = ACTIONS(984),
+    [anon_sym_f80] = ACTIONS(984),
     [anon_sym_f128] = ACTIONS(984),
     [anon_sym_void] = ACTIONS(984),
     [anon_sym_type] = ACTIONS(984),
@@ -102072,6 +103449,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(984),
     [anon_sym_comptime_int] = ACTIONS(984),
     [anon_sym_comptime_float] = ACTIONS(984),
+    [anon_sym_c_char] = ACTIONS(984),
     [anon_sym_c_short] = ACTIONS(984),
     [anon_sym_c_ushort] = ACTIONS(984),
     [anon_sym_c_int] = ACTIONS(984),
@@ -102194,6 +103572,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(988),
     [anon_sym_f32] = ACTIONS(988),
     [anon_sym_f64] = ACTIONS(988),
+    [anon_sym_f80] = ACTIONS(988),
     [anon_sym_f128] = ACTIONS(988),
     [anon_sym_void] = ACTIONS(988),
     [anon_sym_type] = ACTIONS(988),
@@ -102205,6 +103584,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(988),
     [anon_sym_comptime_int] = ACTIONS(988),
     [anon_sym_comptime_float] = ACTIONS(988),
+    [anon_sym_c_char] = ACTIONS(988),
     [anon_sym_c_short] = ACTIONS(988),
     [anon_sym_c_ushort] = ACTIONS(988),
     [anon_sym_c_int] = ACTIONS(988),
@@ -102326,6 +103706,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(996),
     [anon_sym_f32] = ACTIONS(996),
     [anon_sym_f64] = ACTIONS(996),
+    [anon_sym_f80] = ACTIONS(996),
     [anon_sym_f128] = ACTIONS(996),
     [anon_sym_void] = ACTIONS(996),
     [anon_sym_type] = ACTIONS(996),
@@ -102337,6 +103718,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(996),
     [anon_sym_comptime_int] = ACTIONS(996),
     [anon_sym_comptime_float] = ACTIONS(996),
+    [anon_sym_c_char] = ACTIONS(996),
     [anon_sym_c_short] = ACTIONS(996),
     [anon_sym_c_ushort] = ACTIONS(996),
     [anon_sym_c_int] = ACTIONS(996),
@@ -102458,6 +103840,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1000),
     [anon_sym_f32] = ACTIONS(1000),
     [anon_sym_f64] = ACTIONS(1000),
+    [anon_sym_f80] = ACTIONS(1000),
     [anon_sym_f128] = ACTIONS(1000),
     [anon_sym_void] = ACTIONS(1000),
     [anon_sym_type] = ACTIONS(1000),
@@ -102469,6 +103852,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1000),
     [anon_sym_comptime_int] = ACTIONS(1000),
     [anon_sym_comptime_float] = ACTIONS(1000),
+    [anon_sym_c_char] = ACTIONS(1000),
     [anon_sym_c_short] = ACTIONS(1000),
     [anon_sym_c_ushort] = ACTIONS(1000),
     [anon_sym_c_int] = ACTIONS(1000),
@@ -102590,6 +103974,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1008),
     [anon_sym_f32] = ACTIONS(1008),
     [anon_sym_f64] = ACTIONS(1008),
+    [anon_sym_f80] = ACTIONS(1008),
     [anon_sym_f128] = ACTIONS(1008),
     [anon_sym_void] = ACTIONS(1008),
     [anon_sym_type] = ACTIONS(1008),
@@ -102601,6 +103986,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1008),
     [anon_sym_comptime_int] = ACTIONS(1008),
     [anon_sym_comptime_float] = ACTIONS(1008),
+    [anon_sym_c_char] = ACTIONS(1008),
     [anon_sym_c_short] = ACTIONS(1008),
     [anon_sym_c_ushort] = ACTIONS(1008),
     [anon_sym_c_int] = ACTIONS(1008),
@@ -102722,6 +104108,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1012),
     [anon_sym_f32] = ACTIONS(1012),
     [anon_sym_f64] = ACTIONS(1012),
+    [anon_sym_f80] = ACTIONS(1012),
     [anon_sym_f128] = ACTIONS(1012),
     [anon_sym_void] = ACTIONS(1012),
     [anon_sym_type] = ACTIONS(1012),
@@ -102733,6 +104120,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1012),
     [anon_sym_comptime_int] = ACTIONS(1012),
     [anon_sym_comptime_float] = ACTIONS(1012),
+    [anon_sym_c_char] = ACTIONS(1012),
     [anon_sym_c_short] = ACTIONS(1012),
     [anon_sym_c_ushort] = ACTIONS(1012),
     [anon_sym_c_int] = ACTIONS(1012),
@@ -102854,6 +104242,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1016),
     [anon_sym_f32] = ACTIONS(1016),
     [anon_sym_f64] = ACTIONS(1016),
+    [anon_sym_f80] = ACTIONS(1016),
     [anon_sym_f128] = ACTIONS(1016),
     [anon_sym_void] = ACTIONS(1016),
     [anon_sym_type] = ACTIONS(1016),
@@ -102865,6 +104254,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1016),
     [anon_sym_comptime_int] = ACTIONS(1016),
     [anon_sym_comptime_float] = ACTIONS(1016),
+    [anon_sym_c_char] = ACTIONS(1016),
     [anon_sym_c_short] = ACTIONS(1016),
     [anon_sym_c_ushort] = ACTIONS(1016),
     [anon_sym_c_int] = ACTIONS(1016),
@@ -102983,6 +104373,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(852),
     [anon_sym_f32] = ACTIONS(852),
     [anon_sym_f64] = ACTIONS(852),
+    [anon_sym_f80] = ACTIONS(852),
     [anon_sym_f128] = ACTIONS(852),
     [anon_sym_void] = ACTIONS(852),
     [anon_sym_type] = ACTIONS(852),
@@ -102994,6 +104385,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(852),
     [anon_sym_comptime_int] = ACTIONS(852),
     [anon_sym_comptime_float] = ACTIONS(852),
+    [anon_sym_c_char] = ACTIONS(852),
     [anon_sym_c_short] = ACTIONS(852),
     [anon_sym_c_ushort] = ACTIONS(852),
     [anon_sym_c_int] = ACTIONS(852),
@@ -103112,6 +104504,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(906),
     [anon_sym_f32] = ACTIONS(906),
     [anon_sym_f64] = ACTIONS(906),
+    [anon_sym_f80] = ACTIONS(906),
     [anon_sym_f128] = ACTIONS(906),
     [anon_sym_void] = ACTIONS(906),
     [anon_sym_type] = ACTIONS(906),
@@ -103123,6 +104516,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(906),
     [anon_sym_comptime_int] = ACTIONS(906),
     [anon_sym_comptime_float] = ACTIONS(906),
+    [anon_sym_c_char] = ACTIONS(906),
     [anon_sym_c_short] = ACTIONS(906),
     [anon_sym_c_ushort] = ACTIONS(906),
     [anon_sym_c_int] = ACTIONS(906),
@@ -103241,6 +104635,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(848),
     [anon_sym_f32] = ACTIONS(848),
     [anon_sym_f64] = ACTIONS(848),
+    [anon_sym_f80] = ACTIONS(848),
     [anon_sym_f128] = ACTIONS(848),
     [anon_sym_void] = ACTIONS(848),
     [anon_sym_type] = ACTIONS(848),
@@ -103252,6 +104647,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(848),
     [anon_sym_comptime_int] = ACTIONS(848),
     [anon_sym_comptime_float] = ACTIONS(848),
+    [anon_sym_c_char] = ACTIONS(848),
     [anon_sym_c_short] = ACTIONS(848),
     [anon_sym_c_ushort] = ACTIONS(848),
     [anon_sym_c_int] = ACTIONS(848),
@@ -103370,6 +104766,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(884),
     [anon_sym_f32] = ACTIONS(884),
     [anon_sym_f64] = ACTIONS(884),
+    [anon_sym_f80] = ACTIONS(884),
     [anon_sym_f128] = ACTIONS(884),
     [anon_sym_void] = ACTIONS(884),
     [anon_sym_type] = ACTIONS(884),
@@ -103381,6 +104778,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(884),
     [anon_sym_comptime_int] = ACTIONS(884),
     [anon_sym_comptime_float] = ACTIONS(884),
+    [anon_sym_c_char] = ACTIONS(884),
     [anon_sym_c_short] = ACTIONS(884),
     [anon_sym_c_ushort] = ACTIONS(884),
     [anon_sym_c_int] = ACTIONS(884),
@@ -103498,6 +104896,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(910),
     [anon_sym_f32] = ACTIONS(910),
     [anon_sym_f64] = ACTIONS(910),
+    [anon_sym_f80] = ACTIONS(910),
     [anon_sym_f128] = ACTIONS(910),
     [anon_sym_void] = ACTIONS(910),
     [anon_sym_type] = ACTIONS(910),
@@ -103509,6 +104908,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(910),
     [anon_sym_comptime_int] = ACTIONS(910),
     [anon_sym_comptime_float] = ACTIONS(910),
+    [anon_sym_c_char] = ACTIONS(910),
     [anon_sym_c_short] = ACTIONS(910),
     [anon_sym_c_ushort] = ACTIONS(910),
     [anon_sym_c_int] = ACTIONS(910),
@@ -103587,6 +104987,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1022),
     [anon_sym_f32] = ACTIONS(1022),
     [anon_sym_f64] = ACTIONS(1022),
+    [anon_sym_f80] = ACTIONS(1022),
     [anon_sym_f128] = ACTIONS(1022),
     [anon_sym_void] = ACTIONS(1022),
     [anon_sym_type] = ACTIONS(1022),
@@ -103598,6 +104999,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1022),
     [anon_sym_comptime_int] = ACTIONS(1022),
     [anon_sym_comptime_float] = ACTIONS(1022),
+    [anon_sym_c_char] = ACTIONS(1022),
     [anon_sym_c_short] = ACTIONS(1022),
     [anon_sym_c_ushort] = ACTIONS(1022),
     [anon_sym_c_int] = ACTIONS(1022),
@@ -103674,6 +105076,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1026),
     [anon_sym_f32] = ACTIONS(1026),
     [anon_sym_f64] = ACTIONS(1026),
+    [anon_sym_f80] = ACTIONS(1026),
     [anon_sym_f128] = ACTIONS(1026),
     [anon_sym_void] = ACTIONS(1026),
     [anon_sym_type] = ACTIONS(1026),
@@ -103685,6 +105088,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1026),
     [anon_sym_comptime_int] = ACTIONS(1026),
     [anon_sym_comptime_float] = ACTIONS(1026),
+    [anon_sym_c_char] = ACTIONS(1026),
     [anon_sym_c_short] = ACTIONS(1026),
     [anon_sym_c_ushort] = ACTIONS(1026),
     [anon_sym_c_int] = ACTIONS(1026),
@@ -103761,6 +105165,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1030),
     [anon_sym_f32] = ACTIONS(1030),
     [anon_sym_f64] = ACTIONS(1030),
+    [anon_sym_f80] = ACTIONS(1030),
     [anon_sym_f128] = ACTIONS(1030),
     [anon_sym_void] = ACTIONS(1030),
     [anon_sym_type] = ACTIONS(1030),
@@ -103772,6 +105177,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1030),
     [anon_sym_comptime_int] = ACTIONS(1030),
     [anon_sym_comptime_float] = ACTIONS(1030),
+    [anon_sym_c_char] = ACTIONS(1030),
     [anon_sym_c_short] = ACTIONS(1030),
     [anon_sym_c_ushort] = ACTIONS(1030),
     [anon_sym_c_int] = ACTIONS(1030),
@@ -103848,6 +105254,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1034),
     [anon_sym_f32] = ACTIONS(1034),
     [anon_sym_f64] = ACTIONS(1034),
+    [anon_sym_f80] = ACTIONS(1034),
     [anon_sym_f128] = ACTIONS(1034),
     [anon_sym_void] = ACTIONS(1034),
     [anon_sym_type] = ACTIONS(1034),
@@ -103859,6 +105266,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1034),
     [anon_sym_comptime_int] = ACTIONS(1034),
     [anon_sym_comptime_float] = ACTIONS(1034),
+    [anon_sym_c_char] = ACTIONS(1034),
     [anon_sym_c_short] = ACTIONS(1034),
     [anon_sym_c_ushort] = ACTIONS(1034),
     [anon_sym_c_int] = ACTIONS(1034),
@@ -103935,6 +105343,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1036),
     [anon_sym_f32] = ACTIONS(1036),
     [anon_sym_f64] = ACTIONS(1036),
+    [anon_sym_f80] = ACTIONS(1036),
     [anon_sym_f128] = ACTIONS(1036),
     [anon_sym_void] = ACTIONS(1036),
     [anon_sym_type] = ACTIONS(1036),
@@ -103946,6 +105355,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1036),
     [anon_sym_comptime_int] = ACTIONS(1036),
     [anon_sym_comptime_float] = ACTIONS(1036),
+    [anon_sym_c_char] = ACTIONS(1036),
     [anon_sym_c_short] = ACTIONS(1036),
     [anon_sym_c_ushort] = ACTIONS(1036),
     [anon_sym_c_int] = ACTIONS(1036),
@@ -104022,6 +105432,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1040),
     [anon_sym_f32] = ACTIONS(1040),
     [anon_sym_f64] = ACTIONS(1040),
+    [anon_sym_f80] = ACTIONS(1040),
     [anon_sym_f128] = ACTIONS(1040),
     [anon_sym_void] = ACTIONS(1040),
     [anon_sym_type] = ACTIONS(1040),
@@ -104033,6 +105444,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1040),
     [anon_sym_comptime_int] = ACTIONS(1040),
     [anon_sym_comptime_float] = ACTIONS(1040),
+    [anon_sym_c_char] = ACTIONS(1040),
     [anon_sym_c_short] = ACTIONS(1040),
     [anon_sym_c_ushort] = ACTIONS(1040),
     [anon_sym_c_int] = ACTIONS(1040),
@@ -104109,6 +105521,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1044),
     [anon_sym_f32] = ACTIONS(1044),
     [anon_sym_f64] = ACTIONS(1044),
+    [anon_sym_f80] = ACTIONS(1044),
     [anon_sym_f128] = ACTIONS(1044),
     [anon_sym_void] = ACTIONS(1044),
     [anon_sym_type] = ACTIONS(1044),
@@ -104120,6 +105533,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1044),
     [anon_sym_comptime_int] = ACTIONS(1044),
     [anon_sym_comptime_float] = ACTIONS(1044),
+    [anon_sym_c_char] = ACTIONS(1044),
     [anon_sym_c_short] = ACTIONS(1044),
     [anon_sym_c_ushort] = ACTIONS(1044),
     [anon_sym_c_int] = ACTIONS(1044),
@@ -104196,6 +105610,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1048),
     [anon_sym_f32] = ACTIONS(1048),
     [anon_sym_f64] = ACTIONS(1048),
+    [anon_sym_f80] = ACTIONS(1048),
     [anon_sym_f128] = ACTIONS(1048),
     [anon_sym_void] = ACTIONS(1048),
     [anon_sym_type] = ACTIONS(1048),
@@ -104207,6 +105622,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1048),
     [anon_sym_comptime_int] = ACTIONS(1048),
     [anon_sym_comptime_float] = ACTIONS(1048),
+    [anon_sym_c_char] = ACTIONS(1048),
     [anon_sym_c_short] = ACTIONS(1048),
     [anon_sym_c_ushort] = ACTIONS(1048),
     [anon_sym_c_int] = ACTIONS(1048),
@@ -104283,6 +105699,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1052),
     [anon_sym_f32] = ACTIONS(1052),
     [anon_sym_f64] = ACTIONS(1052),
+    [anon_sym_f80] = ACTIONS(1052),
     [anon_sym_f128] = ACTIONS(1052),
     [anon_sym_void] = ACTIONS(1052),
     [anon_sym_type] = ACTIONS(1052),
@@ -104294,6 +105711,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1052),
     [anon_sym_comptime_int] = ACTIONS(1052),
     [anon_sym_comptime_float] = ACTIONS(1052),
+    [anon_sym_c_char] = ACTIONS(1052),
     [anon_sym_c_short] = ACTIONS(1052),
     [anon_sym_c_ushort] = ACTIONS(1052),
     [anon_sym_c_int] = ACTIONS(1052),
@@ -104370,6 +105788,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1056),
     [anon_sym_f32] = ACTIONS(1056),
     [anon_sym_f64] = ACTIONS(1056),
+    [anon_sym_f80] = ACTIONS(1056),
     [anon_sym_f128] = ACTIONS(1056),
     [anon_sym_void] = ACTIONS(1056),
     [anon_sym_type] = ACTIONS(1056),
@@ -104381,6 +105800,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1056),
     [anon_sym_comptime_int] = ACTIONS(1056),
     [anon_sym_comptime_float] = ACTIONS(1056),
+    [anon_sym_c_char] = ACTIONS(1056),
     [anon_sym_c_short] = ACTIONS(1056),
     [anon_sym_c_ushort] = ACTIONS(1056),
     [anon_sym_c_int] = ACTIONS(1056),
@@ -104457,6 +105877,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1060),
     [anon_sym_f32] = ACTIONS(1060),
     [anon_sym_f64] = ACTIONS(1060),
+    [anon_sym_f80] = ACTIONS(1060),
     [anon_sym_f128] = ACTIONS(1060),
     [anon_sym_void] = ACTIONS(1060),
     [anon_sym_type] = ACTIONS(1060),
@@ -104468,6 +105889,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1060),
     [anon_sym_comptime_int] = ACTIONS(1060),
     [anon_sym_comptime_float] = ACTIONS(1060),
+    [anon_sym_c_char] = ACTIONS(1060),
     [anon_sym_c_short] = ACTIONS(1060),
     [anon_sym_c_ushort] = ACTIONS(1060),
     [anon_sym_c_int] = ACTIONS(1060),
@@ -104544,6 +105966,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1064),
     [anon_sym_f32] = ACTIONS(1064),
     [anon_sym_f64] = ACTIONS(1064),
+    [anon_sym_f80] = ACTIONS(1064),
     [anon_sym_f128] = ACTIONS(1064),
     [anon_sym_void] = ACTIONS(1064),
     [anon_sym_type] = ACTIONS(1064),
@@ -104555,6 +105978,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1064),
     [anon_sym_comptime_int] = ACTIONS(1064),
     [anon_sym_comptime_float] = ACTIONS(1064),
+    [anon_sym_c_char] = ACTIONS(1064),
     [anon_sym_c_short] = ACTIONS(1064),
     [anon_sym_c_ushort] = ACTIONS(1064),
     [anon_sym_c_int] = ACTIONS(1064),
@@ -104631,6 +106055,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1068),
     [anon_sym_f32] = ACTIONS(1068),
     [anon_sym_f64] = ACTIONS(1068),
+    [anon_sym_f80] = ACTIONS(1068),
     [anon_sym_f128] = ACTIONS(1068),
     [anon_sym_void] = ACTIONS(1068),
     [anon_sym_type] = ACTIONS(1068),
@@ -104642,6 +106067,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1068),
     [anon_sym_comptime_int] = ACTIONS(1068),
     [anon_sym_comptime_float] = ACTIONS(1068),
+    [anon_sym_c_char] = ACTIONS(1068),
     [anon_sym_c_short] = ACTIONS(1068),
     [anon_sym_c_ushort] = ACTIONS(1068),
     [anon_sym_c_int] = ACTIONS(1068),
@@ -104718,6 +106144,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1072),
     [anon_sym_f32] = ACTIONS(1072),
     [anon_sym_f64] = ACTIONS(1072),
+    [anon_sym_f80] = ACTIONS(1072),
     [anon_sym_f128] = ACTIONS(1072),
     [anon_sym_void] = ACTIONS(1072),
     [anon_sym_type] = ACTIONS(1072),
@@ -104729,6 +106156,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1072),
     [anon_sym_comptime_int] = ACTIONS(1072),
     [anon_sym_comptime_float] = ACTIONS(1072),
+    [anon_sym_c_char] = ACTIONS(1072),
     [anon_sym_c_short] = ACTIONS(1072),
     [anon_sym_c_ushort] = ACTIONS(1072),
     [anon_sym_c_int] = ACTIONS(1072),
@@ -104805,6 +106233,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1076),
     [anon_sym_f32] = ACTIONS(1076),
     [anon_sym_f64] = ACTIONS(1076),
+    [anon_sym_f80] = ACTIONS(1076),
     [anon_sym_f128] = ACTIONS(1076),
     [anon_sym_void] = ACTIONS(1076),
     [anon_sym_type] = ACTIONS(1076),
@@ -104816,6 +106245,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1076),
     [anon_sym_comptime_int] = ACTIONS(1076),
     [anon_sym_comptime_float] = ACTIONS(1076),
+    [anon_sym_c_char] = ACTIONS(1076),
     [anon_sym_c_short] = ACTIONS(1076),
     [anon_sym_c_ushort] = ACTIONS(1076),
     [anon_sym_c_int] = ACTIONS(1076),
@@ -104892,6 +106322,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1080),
     [anon_sym_f32] = ACTIONS(1080),
     [anon_sym_f64] = ACTIONS(1080),
+    [anon_sym_f80] = ACTIONS(1080),
     [anon_sym_f128] = ACTIONS(1080),
     [anon_sym_void] = ACTIONS(1080),
     [anon_sym_type] = ACTIONS(1080),
@@ -104903,6 +106334,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1080),
     [anon_sym_comptime_int] = ACTIONS(1080),
     [anon_sym_comptime_float] = ACTIONS(1080),
+    [anon_sym_c_char] = ACTIONS(1080),
     [anon_sym_c_short] = ACTIONS(1080),
     [anon_sym_c_ushort] = ACTIONS(1080),
     [anon_sym_c_int] = ACTIONS(1080),
@@ -104979,6 +106411,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1084),
     [anon_sym_f32] = ACTIONS(1084),
     [anon_sym_f64] = ACTIONS(1084),
+    [anon_sym_f80] = ACTIONS(1084),
     [anon_sym_f128] = ACTIONS(1084),
     [anon_sym_void] = ACTIONS(1084),
     [anon_sym_type] = ACTIONS(1084),
@@ -104990,6 +106423,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1084),
     [anon_sym_comptime_int] = ACTIONS(1084),
     [anon_sym_comptime_float] = ACTIONS(1084),
+    [anon_sym_c_char] = ACTIONS(1084),
     [anon_sym_c_short] = ACTIONS(1084),
     [anon_sym_c_ushort] = ACTIONS(1084),
     [anon_sym_c_int] = ACTIONS(1084),
@@ -105066,6 +106500,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1076),
     [anon_sym_f32] = ACTIONS(1076),
     [anon_sym_f64] = ACTIONS(1076),
+    [anon_sym_f80] = ACTIONS(1076),
     [anon_sym_f128] = ACTIONS(1076),
     [anon_sym_void] = ACTIONS(1076),
     [anon_sym_type] = ACTIONS(1076),
@@ -105077,6 +106512,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1076),
     [anon_sym_comptime_int] = ACTIONS(1076),
     [anon_sym_comptime_float] = ACTIONS(1076),
+    [anon_sym_c_char] = ACTIONS(1076),
     [anon_sym_c_short] = ACTIONS(1076),
     [anon_sym_c_ushort] = ACTIONS(1076),
     [anon_sym_c_int] = ACTIONS(1076),
@@ -105153,6 +106589,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1080),
     [anon_sym_f32] = ACTIONS(1080),
     [anon_sym_f64] = ACTIONS(1080),
+    [anon_sym_f80] = ACTIONS(1080),
     [anon_sym_f128] = ACTIONS(1080),
     [anon_sym_void] = ACTIONS(1080),
     [anon_sym_type] = ACTIONS(1080),
@@ -105164,6 +106601,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1080),
     [anon_sym_comptime_int] = ACTIONS(1080),
     [anon_sym_comptime_float] = ACTIONS(1080),
+    [anon_sym_c_char] = ACTIONS(1080),
     [anon_sym_c_short] = ACTIONS(1080),
     [anon_sym_c_ushort] = ACTIONS(1080),
     [anon_sym_c_int] = ACTIONS(1080),
@@ -105240,6 +106678,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1084),
     [anon_sym_f32] = ACTIONS(1084),
     [anon_sym_f64] = ACTIONS(1084),
+    [anon_sym_f80] = ACTIONS(1084),
     [anon_sym_f128] = ACTIONS(1084),
     [anon_sym_void] = ACTIONS(1084),
     [anon_sym_type] = ACTIONS(1084),
@@ -105251,6 +106690,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1084),
     [anon_sym_comptime_int] = ACTIONS(1084),
     [anon_sym_comptime_float] = ACTIONS(1084),
+    [anon_sym_c_char] = ACTIONS(1084),
     [anon_sym_c_short] = ACTIONS(1084),
     [anon_sym_c_ushort] = ACTIONS(1084),
     [anon_sym_c_int] = ACTIONS(1084),
@@ -105327,6 +106767,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1076),
     [anon_sym_f32] = ACTIONS(1076),
     [anon_sym_f64] = ACTIONS(1076),
+    [anon_sym_f80] = ACTIONS(1076),
     [anon_sym_f128] = ACTIONS(1076),
     [anon_sym_void] = ACTIONS(1076),
     [anon_sym_type] = ACTIONS(1076),
@@ -105338,6 +106779,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1076),
     [anon_sym_comptime_int] = ACTIONS(1076),
     [anon_sym_comptime_float] = ACTIONS(1076),
+    [anon_sym_c_char] = ACTIONS(1076),
     [anon_sym_c_short] = ACTIONS(1076),
     [anon_sym_c_ushort] = ACTIONS(1076),
     [anon_sym_c_int] = ACTIONS(1076),
@@ -105414,6 +106856,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1080),
     [anon_sym_f32] = ACTIONS(1080),
     [anon_sym_f64] = ACTIONS(1080),
+    [anon_sym_f80] = ACTIONS(1080),
     [anon_sym_f128] = ACTIONS(1080),
     [anon_sym_void] = ACTIONS(1080),
     [anon_sym_type] = ACTIONS(1080),
@@ -105425,6 +106868,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1080),
     [anon_sym_comptime_int] = ACTIONS(1080),
     [anon_sym_comptime_float] = ACTIONS(1080),
+    [anon_sym_c_char] = ACTIONS(1080),
     [anon_sym_c_short] = ACTIONS(1080),
     [anon_sym_c_ushort] = ACTIONS(1080),
     [anon_sym_c_int] = ACTIONS(1080),
@@ -105501,6 +106945,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1084),
     [anon_sym_f32] = ACTIONS(1084),
     [anon_sym_f64] = ACTIONS(1084),
+    [anon_sym_f80] = ACTIONS(1084),
     [anon_sym_f128] = ACTIONS(1084),
     [anon_sym_void] = ACTIONS(1084),
     [anon_sym_type] = ACTIONS(1084),
@@ -105512,6 +106957,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1084),
     [anon_sym_comptime_int] = ACTIONS(1084),
     [anon_sym_comptime_float] = ACTIONS(1084),
+    [anon_sym_c_char] = ACTIONS(1084),
     [anon_sym_c_short] = ACTIONS(1084),
     [anon_sym_c_ushort] = ACTIONS(1084),
     [anon_sym_c_int] = ACTIONS(1084),
@@ -105588,6 +107034,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1088),
     [anon_sym_f32] = ACTIONS(1088),
     [anon_sym_f64] = ACTIONS(1088),
+    [anon_sym_f80] = ACTIONS(1088),
     [anon_sym_f128] = ACTIONS(1088),
     [anon_sym_void] = ACTIONS(1088),
     [anon_sym_type] = ACTIONS(1088),
@@ -105599,6 +107046,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1088),
     [anon_sym_comptime_int] = ACTIONS(1088),
     [anon_sym_comptime_float] = ACTIONS(1088),
+    [anon_sym_c_char] = ACTIONS(1088),
     [anon_sym_c_short] = ACTIONS(1088),
     [anon_sym_c_ushort] = ACTIONS(1088),
     [anon_sym_c_int] = ACTIONS(1088),
@@ -105675,6 +107123,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1092),
     [anon_sym_f32] = ACTIONS(1092),
     [anon_sym_f64] = ACTIONS(1092),
+    [anon_sym_f80] = ACTIONS(1092),
     [anon_sym_f128] = ACTIONS(1092),
     [anon_sym_void] = ACTIONS(1092),
     [anon_sym_type] = ACTIONS(1092),
@@ -105686,6 +107135,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1092),
     [anon_sym_comptime_int] = ACTIONS(1092),
     [anon_sym_comptime_float] = ACTIONS(1092),
+    [anon_sym_c_char] = ACTIONS(1092),
     [anon_sym_c_short] = ACTIONS(1092),
     [anon_sym_c_ushort] = ACTIONS(1092),
     [anon_sym_c_int] = ACTIONS(1092),
@@ -105762,6 +107212,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1056),
     [anon_sym_f32] = ACTIONS(1056),
     [anon_sym_f64] = ACTIONS(1056),
+    [anon_sym_f80] = ACTIONS(1056),
     [anon_sym_f128] = ACTIONS(1056),
     [anon_sym_void] = ACTIONS(1056),
     [anon_sym_type] = ACTIONS(1056),
@@ -105773,6 +107224,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1056),
     [anon_sym_comptime_int] = ACTIONS(1056),
     [anon_sym_comptime_float] = ACTIONS(1056),
+    [anon_sym_c_char] = ACTIONS(1056),
     [anon_sym_c_short] = ACTIONS(1056),
     [anon_sym_c_ushort] = ACTIONS(1056),
     [anon_sym_c_int] = ACTIONS(1056),
@@ -105849,6 +107301,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1060),
     [anon_sym_f32] = ACTIONS(1060),
     [anon_sym_f64] = ACTIONS(1060),
+    [anon_sym_f80] = ACTIONS(1060),
     [anon_sym_f128] = ACTIONS(1060),
     [anon_sym_void] = ACTIONS(1060),
     [anon_sym_type] = ACTIONS(1060),
@@ -105860,6 +107313,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1060),
     [anon_sym_comptime_int] = ACTIONS(1060),
     [anon_sym_comptime_float] = ACTIONS(1060),
+    [anon_sym_c_char] = ACTIONS(1060),
     [anon_sym_c_short] = ACTIONS(1060),
     [anon_sym_c_ushort] = ACTIONS(1060),
     [anon_sym_c_int] = ACTIONS(1060),
@@ -105936,6 +107390,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1064),
     [anon_sym_f32] = ACTIONS(1064),
     [anon_sym_f64] = ACTIONS(1064),
+    [anon_sym_f80] = ACTIONS(1064),
     [anon_sym_f128] = ACTIONS(1064),
     [anon_sym_void] = ACTIONS(1064),
     [anon_sym_type] = ACTIONS(1064),
@@ -105947,6 +107402,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1064),
     [anon_sym_comptime_int] = ACTIONS(1064),
     [anon_sym_comptime_float] = ACTIONS(1064),
+    [anon_sym_c_char] = ACTIONS(1064),
     [anon_sym_c_short] = ACTIONS(1064),
     [anon_sym_c_ushort] = ACTIONS(1064),
     [anon_sym_c_int] = ACTIONS(1064),
@@ -106023,6 +107479,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1094),
     [anon_sym_f32] = ACTIONS(1094),
     [anon_sym_f64] = ACTIONS(1094),
+    [anon_sym_f80] = ACTIONS(1094),
     [anon_sym_f128] = ACTIONS(1094),
     [anon_sym_void] = ACTIONS(1094),
     [anon_sym_type] = ACTIONS(1094),
@@ -106034,6 +107491,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1094),
     [anon_sym_comptime_int] = ACTIONS(1094),
     [anon_sym_comptime_float] = ACTIONS(1094),
+    [anon_sym_c_char] = ACTIONS(1094),
     [anon_sym_c_short] = ACTIONS(1094),
     [anon_sym_c_ushort] = ACTIONS(1094),
     [anon_sym_c_int] = ACTIONS(1094),
@@ -106110,6 +107568,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1100),
     [anon_sym_f32] = ACTIONS(1100),
     [anon_sym_f64] = ACTIONS(1100),
+    [anon_sym_f80] = ACTIONS(1100),
     [anon_sym_f128] = ACTIONS(1100),
     [anon_sym_void] = ACTIONS(1100),
     [anon_sym_type] = ACTIONS(1100),
@@ -106121,6 +107580,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1100),
     [anon_sym_comptime_int] = ACTIONS(1100),
     [anon_sym_comptime_float] = ACTIONS(1100),
+    [anon_sym_c_char] = ACTIONS(1100),
     [anon_sym_c_short] = ACTIONS(1100),
     [anon_sym_c_ushort] = ACTIONS(1100),
     [anon_sym_c_int] = ACTIONS(1100),
@@ -106197,6 +107657,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1056),
     [anon_sym_f32] = ACTIONS(1056),
     [anon_sym_f64] = ACTIONS(1056),
+    [anon_sym_f80] = ACTIONS(1056),
     [anon_sym_f128] = ACTIONS(1056),
     [anon_sym_void] = ACTIONS(1056),
     [anon_sym_type] = ACTIONS(1056),
@@ -106208,6 +107669,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1056),
     [anon_sym_comptime_int] = ACTIONS(1056),
     [anon_sym_comptime_float] = ACTIONS(1056),
+    [anon_sym_c_char] = ACTIONS(1056),
     [anon_sym_c_short] = ACTIONS(1056),
     [anon_sym_c_ushort] = ACTIONS(1056),
     [anon_sym_c_int] = ACTIONS(1056),
@@ -106284,6 +107746,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1048),
     [anon_sym_f32] = ACTIONS(1048),
     [anon_sym_f64] = ACTIONS(1048),
+    [anon_sym_f80] = ACTIONS(1048),
     [anon_sym_f128] = ACTIONS(1048),
     [anon_sym_void] = ACTIONS(1048),
     [anon_sym_type] = ACTIONS(1048),
@@ -106295,6 +107758,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1048),
     [anon_sym_comptime_int] = ACTIONS(1048),
     [anon_sym_comptime_float] = ACTIONS(1048),
+    [anon_sym_c_char] = ACTIONS(1048),
     [anon_sym_c_short] = ACTIONS(1048),
     [anon_sym_c_ushort] = ACTIONS(1048),
     [anon_sym_c_int] = ACTIONS(1048),
@@ -106371,6 +107835,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1048),
     [anon_sym_f32] = ACTIONS(1048),
     [anon_sym_f64] = ACTIONS(1048),
+    [anon_sym_f80] = ACTIONS(1048),
     [anon_sym_f128] = ACTIONS(1048),
     [anon_sym_void] = ACTIONS(1048),
     [anon_sym_type] = ACTIONS(1048),
@@ -106382,6 +107847,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1048),
     [anon_sym_comptime_int] = ACTIONS(1048),
     [anon_sym_comptime_float] = ACTIONS(1048),
+    [anon_sym_c_char] = ACTIONS(1048),
     [anon_sym_c_short] = ACTIONS(1048),
     [anon_sym_c_ushort] = ACTIONS(1048),
     [anon_sym_c_int] = ACTIONS(1048),
@@ -106458,6 +107924,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1060),
     [anon_sym_f32] = ACTIONS(1060),
     [anon_sym_f64] = ACTIONS(1060),
+    [anon_sym_f80] = ACTIONS(1060),
     [anon_sym_f128] = ACTIONS(1060),
     [anon_sym_void] = ACTIONS(1060),
     [anon_sym_type] = ACTIONS(1060),
@@ -106469,6 +107936,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1060),
     [anon_sym_comptime_int] = ACTIONS(1060),
     [anon_sym_comptime_float] = ACTIONS(1060),
+    [anon_sym_c_char] = ACTIONS(1060),
     [anon_sym_c_short] = ACTIONS(1060),
     [anon_sym_c_ushort] = ACTIONS(1060),
     [anon_sym_c_int] = ACTIONS(1060),
@@ -106545,6 +108013,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1104),
     [anon_sym_f32] = ACTIONS(1104),
     [anon_sym_f64] = ACTIONS(1104),
+    [anon_sym_f80] = ACTIONS(1104),
     [anon_sym_f128] = ACTIONS(1104),
     [anon_sym_void] = ACTIONS(1104),
     [anon_sym_type] = ACTIONS(1104),
@@ -106556,6 +108025,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1104),
     [anon_sym_comptime_int] = ACTIONS(1104),
     [anon_sym_comptime_float] = ACTIONS(1104),
+    [anon_sym_c_char] = ACTIONS(1104),
     [anon_sym_c_short] = ACTIONS(1104),
     [anon_sym_c_ushort] = ACTIONS(1104),
     [anon_sym_c_int] = ACTIONS(1104),
@@ -106632,6 +108102,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(720),
     [anon_sym_f32] = ACTIONS(720),
     [anon_sym_f64] = ACTIONS(720),
+    [anon_sym_f80] = ACTIONS(720),
     [anon_sym_f128] = ACTIONS(720),
     [anon_sym_void] = ACTIONS(720),
     [anon_sym_type] = ACTIONS(720),
@@ -106643,6 +108114,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(720),
     [anon_sym_comptime_int] = ACTIONS(720),
     [anon_sym_comptime_float] = ACTIONS(720),
+    [anon_sym_c_char] = ACTIONS(720),
     [anon_sym_c_short] = ACTIONS(720),
     [anon_sym_c_ushort] = ACTIONS(720),
     [anon_sym_c_int] = ACTIONS(720),
@@ -106719,6 +108191,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1064),
     [anon_sym_f32] = ACTIONS(1064),
     [anon_sym_f64] = ACTIONS(1064),
+    [anon_sym_f80] = ACTIONS(1064),
     [anon_sym_f128] = ACTIONS(1064),
     [anon_sym_void] = ACTIONS(1064),
     [anon_sym_type] = ACTIONS(1064),
@@ -106730,6 +108203,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1064),
     [anon_sym_comptime_int] = ACTIONS(1064),
     [anon_sym_comptime_float] = ACTIONS(1064),
+    [anon_sym_c_char] = ACTIONS(1064),
     [anon_sym_c_short] = ACTIONS(1064),
     [anon_sym_c_ushort] = ACTIONS(1064),
     [anon_sym_c_int] = ACTIONS(1064),
@@ -106806,6 +108280,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1056),
     [anon_sym_f32] = ACTIONS(1056),
     [anon_sym_f64] = ACTIONS(1056),
+    [anon_sym_f80] = ACTIONS(1056),
     [anon_sym_f128] = ACTIONS(1056),
     [anon_sym_void] = ACTIONS(1056),
     [anon_sym_type] = ACTIONS(1056),
@@ -106817,6 +108292,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1056),
     [anon_sym_comptime_int] = ACTIONS(1056),
     [anon_sym_comptime_float] = ACTIONS(1056),
+    [anon_sym_c_char] = ACTIONS(1056),
     [anon_sym_c_short] = ACTIONS(1056),
     [anon_sym_c_ushort] = ACTIONS(1056),
     [anon_sym_c_int] = ACTIONS(1056),
@@ -106893,6 +108369,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1108),
     [anon_sym_f32] = ACTIONS(1108),
     [anon_sym_f64] = ACTIONS(1108),
+    [anon_sym_f80] = ACTIONS(1108),
     [anon_sym_f128] = ACTIONS(1108),
     [anon_sym_void] = ACTIONS(1108),
     [anon_sym_type] = ACTIONS(1108),
@@ -106904,6 +108381,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1108),
     [anon_sym_comptime_int] = ACTIONS(1108),
     [anon_sym_comptime_float] = ACTIONS(1108),
+    [anon_sym_c_char] = ACTIONS(1108),
     [anon_sym_c_short] = ACTIONS(1108),
     [anon_sym_c_ushort] = ACTIONS(1108),
     [anon_sym_c_int] = ACTIONS(1108),
@@ -106980,6 +108458,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1108),
     [anon_sym_f32] = ACTIONS(1108),
     [anon_sym_f64] = ACTIONS(1108),
+    [anon_sym_f80] = ACTIONS(1108),
     [anon_sym_f128] = ACTIONS(1108),
     [anon_sym_void] = ACTIONS(1108),
     [anon_sym_type] = ACTIONS(1108),
@@ -106991,6 +108470,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1108),
     [anon_sym_comptime_int] = ACTIONS(1108),
     [anon_sym_comptime_float] = ACTIONS(1108),
+    [anon_sym_c_char] = ACTIONS(1108),
     [anon_sym_c_short] = ACTIONS(1108),
     [anon_sym_c_ushort] = ACTIONS(1108),
     [anon_sym_c_int] = ACTIONS(1108),
@@ -107067,6 +108547,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1112),
     [anon_sym_f32] = ACTIONS(1112),
     [anon_sym_f64] = ACTIONS(1112),
+    [anon_sym_f80] = ACTIONS(1112),
     [anon_sym_f128] = ACTIONS(1112),
     [anon_sym_void] = ACTIONS(1112),
     [anon_sym_type] = ACTIONS(1112),
@@ -107078,6 +108559,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1112),
     [anon_sym_comptime_int] = ACTIONS(1112),
     [anon_sym_comptime_float] = ACTIONS(1112),
+    [anon_sym_c_char] = ACTIONS(1112),
     [anon_sym_c_short] = ACTIONS(1112),
     [anon_sym_c_ushort] = ACTIONS(1112),
     [anon_sym_c_int] = ACTIONS(1112),
@@ -107154,6 +108636,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1108),
     [anon_sym_f32] = ACTIONS(1108),
     [anon_sym_f64] = ACTIONS(1108),
+    [anon_sym_f80] = ACTIONS(1108),
     [anon_sym_f128] = ACTIONS(1108),
     [anon_sym_void] = ACTIONS(1108),
     [anon_sym_type] = ACTIONS(1108),
@@ -107165,6 +108648,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1108),
     [anon_sym_comptime_int] = ACTIONS(1108),
     [anon_sym_comptime_float] = ACTIONS(1108),
+    [anon_sym_c_char] = ACTIONS(1108),
     [anon_sym_c_short] = ACTIONS(1108),
     [anon_sym_c_ushort] = ACTIONS(1108),
     [anon_sym_c_int] = ACTIONS(1108),
@@ -107241,6 +108725,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1060),
     [anon_sym_f32] = ACTIONS(1060),
     [anon_sym_f64] = ACTIONS(1060),
+    [anon_sym_f80] = ACTIONS(1060),
     [anon_sym_f128] = ACTIONS(1060),
     [anon_sym_void] = ACTIONS(1060),
     [anon_sym_type] = ACTIONS(1060),
@@ -107252,6 +108737,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1060),
     [anon_sym_comptime_int] = ACTIONS(1060),
     [anon_sym_comptime_float] = ACTIONS(1060),
+    [anon_sym_c_char] = ACTIONS(1060),
     [anon_sym_c_short] = ACTIONS(1060),
     [anon_sym_c_ushort] = ACTIONS(1060),
     [anon_sym_c_int] = ACTIONS(1060),
@@ -107328,6 +108814,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1116),
     [anon_sym_f32] = ACTIONS(1116),
     [anon_sym_f64] = ACTIONS(1116),
+    [anon_sym_f80] = ACTIONS(1116),
     [anon_sym_f128] = ACTIONS(1116),
     [anon_sym_void] = ACTIONS(1116),
     [anon_sym_type] = ACTIONS(1116),
@@ -107339,6 +108826,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1116),
     [anon_sym_comptime_int] = ACTIONS(1116),
     [anon_sym_comptime_float] = ACTIONS(1116),
+    [anon_sym_c_char] = ACTIONS(1116),
     [anon_sym_c_short] = ACTIONS(1116),
     [anon_sym_c_ushort] = ACTIONS(1116),
     [anon_sym_c_int] = ACTIONS(1116),
@@ -107415,6 +108903,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1048),
     [anon_sym_f32] = ACTIONS(1048),
     [anon_sym_f64] = ACTIONS(1048),
+    [anon_sym_f80] = ACTIONS(1048),
     [anon_sym_f128] = ACTIONS(1048),
     [anon_sym_void] = ACTIONS(1048),
     [anon_sym_type] = ACTIONS(1048),
@@ -107426,6 +108915,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1048),
     [anon_sym_comptime_int] = ACTIONS(1048),
     [anon_sym_comptime_float] = ACTIONS(1048),
+    [anon_sym_c_char] = ACTIONS(1048),
     [anon_sym_c_short] = ACTIONS(1048),
     [anon_sym_c_ushort] = ACTIONS(1048),
     [anon_sym_c_int] = ACTIONS(1048),
@@ -107502,6 +108992,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1064),
     [anon_sym_f32] = ACTIONS(1064),
     [anon_sym_f64] = ACTIONS(1064),
+    [anon_sym_f80] = ACTIONS(1064),
     [anon_sym_f128] = ACTIONS(1064),
     [anon_sym_void] = ACTIONS(1064),
     [anon_sym_type] = ACTIONS(1064),
@@ -107513,6 +109004,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1064),
     [anon_sym_comptime_int] = ACTIONS(1064),
     [anon_sym_comptime_float] = ACTIONS(1064),
+    [anon_sym_c_char] = ACTIONS(1064),
     [anon_sym_c_short] = ACTIONS(1064),
     [anon_sym_c_ushort] = ACTIONS(1064),
     [anon_sym_c_int] = ACTIONS(1064),
@@ -107589,6 +109081,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1060),
     [anon_sym_f32] = ACTIONS(1060),
     [anon_sym_f64] = ACTIONS(1060),
+    [anon_sym_f80] = ACTIONS(1060),
     [anon_sym_f128] = ACTIONS(1060),
     [anon_sym_void] = ACTIONS(1060),
     [anon_sym_type] = ACTIONS(1060),
@@ -107600,6 +109093,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1060),
     [anon_sym_comptime_int] = ACTIONS(1060),
     [anon_sym_comptime_float] = ACTIONS(1060),
+    [anon_sym_c_char] = ACTIONS(1060),
     [anon_sym_c_short] = ACTIONS(1060),
     [anon_sym_c_ushort] = ACTIONS(1060),
     [anon_sym_c_int] = ACTIONS(1060),
@@ -107676,6 +109170,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1064),
     [anon_sym_f32] = ACTIONS(1064),
     [anon_sym_f64] = ACTIONS(1064),
+    [anon_sym_f80] = ACTIONS(1064),
     [anon_sym_f128] = ACTIONS(1064),
     [anon_sym_void] = ACTIONS(1064),
     [anon_sym_type] = ACTIONS(1064),
@@ -107687,6 +109182,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1064),
     [anon_sym_comptime_int] = ACTIONS(1064),
     [anon_sym_comptime_float] = ACTIONS(1064),
+    [anon_sym_c_char] = ACTIONS(1064),
     [anon_sym_c_short] = ACTIONS(1064),
     [anon_sym_c_ushort] = ACTIONS(1064),
     [anon_sym_c_int] = ACTIONS(1064),
@@ -107763,6 +109259,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(724),
     [anon_sym_f32] = ACTIONS(724),
     [anon_sym_f64] = ACTIONS(724),
+    [anon_sym_f80] = ACTIONS(724),
     [anon_sym_f128] = ACTIONS(724),
     [anon_sym_void] = ACTIONS(724),
     [anon_sym_type] = ACTIONS(724),
@@ -107774,6 +109271,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(724),
     [anon_sym_comptime_int] = ACTIONS(724),
     [anon_sym_comptime_float] = ACTIONS(724),
+    [anon_sym_c_char] = ACTIONS(724),
     [anon_sym_c_short] = ACTIONS(724),
     [anon_sym_c_ushort] = ACTIONS(724),
     [anon_sym_c_int] = ACTIONS(724),
@@ -107850,6 +109348,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1026),
     [anon_sym_f32] = ACTIONS(1026),
     [anon_sym_f64] = ACTIONS(1026),
+    [anon_sym_f80] = ACTIONS(1026),
     [anon_sym_f128] = ACTIONS(1026),
     [anon_sym_void] = ACTIONS(1026),
     [anon_sym_type] = ACTIONS(1026),
@@ -107861,6 +109360,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1026),
     [anon_sym_comptime_int] = ACTIONS(1026),
     [anon_sym_comptime_float] = ACTIONS(1026),
+    [anon_sym_c_char] = ACTIONS(1026),
     [anon_sym_c_short] = ACTIONS(1026),
     [anon_sym_c_ushort] = ACTIONS(1026),
     [anon_sym_c_int] = ACTIONS(1026),
@@ -107937,6 +109437,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1120),
     [anon_sym_f32] = ACTIONS(1120),
     [anon_sym_f64] = ACTIONS(1120),
+    [anon_sym_f80] = ACTIONS(1120),
     [anon_sym_f128] = ACTIONS(1120),
     [anon_sym_void] = ACTIONS(1120),
     [anon_sym_type] = ACTIONS(1120),
@@ -107948,6 +109449,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1120),
     [anon_sym_comptime_int] = ACTIONS(1120),
     [anon_sym_comptime_float] = ACTIONS(1120),
+    [anon_sym_c_char] = ACTIONS(1120),
     [anon_sym_c_short] = ACTIONS(1120),
     [anon_sym_c_ushort] = ACTIONS(1120),
     [anon_sym_c_int] = ACTIONS(1120),
@@ -108024,6 +109526,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1124),
     [anon_sym_f32] = ACTIONS(1124),
     [anon_sym_f64] = ACTIONS(1124),
+    [anon_sym_f80] = ACTIONS(1124),
     [anon_sym_f128] = ACTIONS(1124),
     [anon_sym_void] = ACTIONS(1124),
     [anon_sym_type] = ACTIONS(1124),
@@ -108035,6 +109538,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1124),
     [anon_sym_comptime_int] = ACTIONS(1124),
     [anon_sym_comptime_float] = ACTIONS(1124),
+    [anon_sym_c_char] = ACTIONS(1124),
     [anon_sym_c_short] = ACTIONS(1124),
     [anon_sym_c_ushort] = ACTIONS(1124),
     [anon_sym_c_int] = ACTIONS(1124),
@@ -108111,6 +109615,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1030),
     [anon_sym_f32] = ACTIONS(1030),
     [anon_sym_f64] = ACTIONS(1030),
+    [anon_sym_f80] = ACTIONS(1030),
     [anon_sym_f128] = ACTIONS(1030),
     [anon_sym_void] = ACTIONS(1030),
     [anon_sym_type] = ACTIONS(1030),
@@ -108122,6 +109627,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1030),
     [anon_sym_comptime_int] = ACTIONS(1030),
     [anon_sym_comptime_float] = ACTIONS(1030),
+    [anon_sym_c_char] = ACTIONS(1030),
     [anon_sym_c_short] = ACTIONS(1030),
     [anon_sym_c_ushort] = ACTIONS(1030),
     [anon_sym_c_int] = ACTIONS(1030),
@@ -108196,6 +109702,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1126),
     [anon_sym_f32] = ACTIONS(1126),
     [anon_sym_f64] = ACTIONS(1126),
+    [anon_sym_f80] = ACTIONS(1126),
     [anon_sym_f128] = ACTIONS(1126),
     [anon_sym_void] = ACTIONS(1126),
     [anon_sym_type] = ACTIONS(1126),
@@ -108207,6 +109714,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1126),
     [anon_sym_comptime_int] = ACTIONS(1126),
     [anon_sym_comptime_float] = ACTIONS(1126),
+    [anon_sym_c_char] = ACTIONS(1126),
     [anon_sym_c_short] = ACTIONS(1126),
     [anon_sym_c_ushort] = ACTIONS(1126),
     [anon_sym_c_int] = ACTIONS(1126),
@@ -108281,6 +109789,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1139),
     [anon_sym_f32] = ACTIONS(1139),
     [anon_sym_f64] = ACTIONS(1139),
+    [anon_sym_f80] = ACTIONS(1139),
     [anon_sym_f128] = ACTIONS(1139),
     [anon_sym_void] = ACTIONS(1139),
     [anon_sym_type] = ACTIONS(1139),
@@ -108292,6 +109801,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1139),
     [anon_sym_comptime_int] = ACTIONS(1139),
     [anon_sym_comptime_float] = ACTIONS(1139),
+    [anon_sym_c_char] = ACTIONS(1139),
     [anon_sym_c_short] = ACTIONS(1139),
     [anon_sym_c_ushort] = ACTIONS(1139),
     [anon_sym_c_int] = ACTIONS(1139),
@@ -108365,6 +109875,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1145),
     [anon_sym_f32] = ACTIONS(1145),
     [anon_sym_f64] = ACTIONS(1145),
+    [anon_sym_f80] = ACTIONS(1145),
     [anon_sym_f128] = ACTIONS(1145),
     [anon_sym_void] = ACTIONS(1145),
     [anon_sym_type] = ACTIONS(1145),
@@ -108376,6 +109887,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1145),
     [anon_sym_comptime_int] = ACTIONS(1145),
     [anon_sym_comptime_float] = ACTIONS(1145),
+    [anon_sym_c_char] = ACTIONS(1145),
     [anon_sym_c_short] = ACTIONS(1145),
     [anon_sym_c_ushort] = ACTIONS(1145),
     [anon_sym_c_int] = ACTIONS(1145),
@@ -108448,6 +109960,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1158),
     [anon_sym_f32] = ACTIONS(1158),
     [anon_sym_f64] = ACTIONS(1158),
+    [anon_sym_f80] = ACTIONS(1158),
     [anon_sym_f128] = ACTIONS(1158),
     [anon_sym_void] = ACTIONS(1158),
     [anon_sym_type] = ACTIONS(1158),
@@ -108459,6 +109972,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1158),
     [anon_sym_comptime_int] = ACTIONS(1158),
     [anon_sym_comptime_float] = ACTIONS(1158),
+    [anon_sym_c_char] = ACTIONS(1158),
     [anon_sym_c_short] = ACTIONS(1158),
     [anon_sym_c_ushort] = ACTIONS(1158),
     [anon_sym_c_int] = ACTIONS(1158),
@@ -108531,6 +110045,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1162),
     [anon_sym_f32] = ACTIONS(1162),
     [anon_sym_f64] = ACTIONS(1162),
+    [anon_sym_f80] = ACTIONS(1162),
     [anon_sym_f128] = ACTIONS(1162),
     [anon_sym_void] = ACTIONS(1162),
     [anon_sym_type] = ACTIONS(1162),
@@ -108542,6 +110057,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1162),
     [anon_sym_comptime_int] = ACTIONS(1162),
     [anon_sym_comptime_float] = ACTIONS(1162),
+    [anon_sym_c_char] = ACTIONS(1162),
     [anon_sym_c_short] = ACTIONS(1162),
     [anon_sym_c_ushort] = ACTIONS(1162),
     [anon_sym_c_int] = ACTIONS(1162),
@@ -108614,6 +110130,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1000),
     [anon_sym_f32] = ACTIONS(1000),
     [anon_sym_f64] = ACTIONS(1000),
+    [anon_sym_f80] = ACTIONS(1000),
     [anon_sym_f128] = ACTIONS(1000),
     [anon_sym_void] = ACTIONS(1000),
     [anon_sym_type] = ACTIONS(1000),
@@ -108625,6 +110142,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1000),
     [anon_sym_comptime_int] = ACTIONS(1000),
     [anon_sym_comptime_float] = ACTIONS(1000),
+    [anon_sym_c_char] = ACTIONS(1000),
     [anon_sym_c_short] = ACTIONS(1000),
     [anon_sym_c_ushort] = ACTIONS(1000),
     [anon_sym_c_int] = ACTIONS(1000),
@@ -108697,6 +110215,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1166),
     [anon_sym_f32] = ACTIONS(1166),
     [anon_sym_f64] = ACTIONS(1166),
+    [anon_sym_f80] = ACTIONS(1166),
     [anon_sym_f128] = ACTIONS(1166),
     [anon_sym_void] = ACTIONS(1166),
     [anon_sym_type] = ACTIONS(1166),
@@ -108708,6 +110227,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1166),
     [anon_sym_comptime_int] = ACTIONS(1166),
     [anon_sym_comptime_float] = ACTIONS(1166),
+    [anon_sym_c_char] = ACTIONS(1166),
     [anon_sym_c_short] = ACTIONS(1166),
     [anon_sym_c_ushort] = ACTIONS(1166),
     [anon_sym_c_int] = ACTIONS(1166),
@@ -108780,6 +110300,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1170),
     [anon_sym_f32] = ACTIONS(1170),
     [anon_sym_f64] = ACTIONS(1170),
+    [anon_sym_f80] = ACTIONS(1170),
     [anon_sym_f128] = ACTIONS(1170),
     [anon_sym_void] = ACTIONS(1170),
     [anon_sym_type] = ACTIONS(1170),
@@ -108791,6 +110312,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1170),
     [anon_sym_comptime_int] = ACTIONS(1170),
     [anon_sym_comptime_float] = ACTIONS(1170),
+    [anon_sym_c_char] = ACTIONS(1170),
     [anon_sym_c_short] = ACTIONS(1170),
     [anon_sym_c_ushort] = ACTIONS(1170),
     [anon_sym_c_int] = ACTIONS(1170),
@@ -108863,6 +110385,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1174),
     [anon_sym_f32] = ACTIONS(1174),
     [anon_sym_f64] = ACTIONS(1174),
+    [anon_sym_f80] = ACTIONS(1174),
     [anon_sym_f128] = ACTIONS(1174),
     [anon_sym_void] = ACTIONS(1174),
     [anon_sym_type] = ACTIONS(1174),
@@ -108874,6 +110397,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1174),
     [anon_sym_comptime_int] = ACTIONS(1174),
     [anon_sym_comptime_float] = ACTIONS(1174),
+    [anon_sym_c_char] = ACTIONS(1174),
     [anon_sym_c_short] = ACTIONS(1174),
     [anon_sym_c_ushort] = ACTIONS(1174),
     [anon_sym_c_int] = ACTIONS(1174),
@@ -108946,6 +110470,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1178),
     [anon_sym_f32] = ACTIONS(1178),
     [anon_sym_f64] = ACTIONS(1178),
+    [anon_sym_f80] = ACTIONS(1178),
     [anon_sym_f128] = ACTIONS(1178),
     [anon_sym_void] = ACTIONS(1178),
     [anon_sym_type] = ACTIONS(1178),
@@ -108957,6 +110482,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1178),
     [anon_sym_comptime_int] = ACTIONS(1178),
     [anon_sym_comptime_float] = ACTIONS(1178),
+    [anon_sym_c_char] = ACTIONS(1178),
     [anon_sym_c_short] = ACTIONS(1178),
     [anon_sym_c_ushort] = ACTIONS(1178),
     [anon_sym_c_int] = ACTIONS(1178),
@@ -109029,6 +110555,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1182),
     [anon_sym_f32] = ACTIONS(1182),
     [anon_sym_f64] = ACTIONS(1182),
+    [anon_sym_f80] = ACTIONS(1182),
     [anon_sym_f128] = ACTIONS(1182),
     [anon_sym_void] = ACTIONS(1182),
     [anon_sym_type] = ACTIONS(1182),
@@ -109040,6 +110567,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1182),
     [anon_sym_comptime_int] = ACTIONS(1182),
     [anon_sym_comptime_float] = ACTIONS(1182),
+    [anon_sym_c_char] = ACTIONS(1182),
     [anon_sym_c_short] = ACTIONS(1182),
     [anon_sym_c_ushort] = ACTIONS(1182),
     [anon_sym_c_int] = ACTIONS(1182),
@@ -109112,6 +110640,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1186),
     [anon_sym_f32] = ACTIONS(1186),
     [anon_sym_f64] = ACTIONS(1186),
+    [anon_sym_f80] = ACTIONS(1186),
     [anon_sym_f128] = ACTIONS(1186),
     [anon_sym_void] = ACTIONS(1186),
     [anon_sym_type] = ACTIONS(1186),
@@ -109123,6 +110652,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1186),
     [anon_sym_comptime_int] = ACTIONS(1186),
     [anon_sym_comptime_float] = ACTIONS(1186),
+    [anon_sym_c_char] = ACTIONS(1186),
     [anon_sym_c_short] = ACTIONS(1186),
     [anon_sym_c_ushort] = ACTIONS(1186),
     [anon_sym_c_int] = ACTIONS(1186),
@@ -109195,6 +110725,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1190),
     [anon_sym_f32] = ACTIONS(1190),
     [anon_sym_f64] = ACTIONS(1190),
+    [anon_sym_f80] = ACTIONS(1190),
     [anon_sym_f128] = ACTIONS(1190),
     [anon_sym_void] = ACTIONS(1190),
     [anon_sym_type] = ACTIONS(1190),
@@ -109206,6 +110737,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1190),
     [anon_sym_comptime_int] = ACTIONS(1190),
     [anon_sym_comptime_float] = ACTIONS(1190),
+    [anon_sym_c_char] = ACTIONS(1190),
     [anon_sym_c_short] = ACTIONS(1190),
     [anon_sym_c_ushort] = ACTIONS(1190),
     [anon_sym_c_int] = ACTIONS(1190),
@@ -109278,6 +110810,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1194),
     [anon_sym_f32] = ACTIONS(1194),
     [anon_sym_f64] = ACTIONS(1194),
+    [anon_sym_f80] = ACTIONS(1194),
     [anon_sym_f128] = ACTIONS(1194),
     [anon_sym_void] = ACTIONS(1194),
     [anon_sym_type] = ACTIONS(1194),
@@ -109289,6 +110822,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1194),
     [anon_sym_comptime_int] = ACTIONS(1194),
     [anon_sym_comptime_float] = ACTIONS(1194),
+    [anon_sym_c_char] = ACTIONS(1194),
     [anon_sym_c_short] = ACTIONS(1194),
     [anon_sym_c_ushort] = ACTIONS(1194),
     [anon_sym_c_int] = ACTIONS(1194),
@@ -109361,6 +110895,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1198),
     [anon_sym_f32] = ACTIONS(1198),
     [anon_sym_f64] = ACTIONS(1198),
+    [anon_sym_f80] = ACTIONS(1198),
     [anon_sym_f128] = ACTIONS(1198),
     [anon_sym_void] = ACTIONS(1198),
     [anon_sym_type] = ACTIONS(1198),
@@ -109372,6 +110907,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1198),
     [anon_sym_comptime_int] = ACTIONS(1198),
     [anon_sym_comptime_float] = ACTIONS(1198),
+    [anon_sym_c_char] = ACTIONS(1198),
     [anon_sym_c_short] = ACTIONS(1198),
     [anon_sym_c_ushort] = ACTIONS(1198),
     [anon_sym_c_int] = ACTIONS(1198),
@@ -109444,6 +110980,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1202),
     [anon_sym_f32] = ACTIONS(1202),
     [anon_sym_f64] = ACTIONS(1202),
+    [anon_sym_f80] = ACTIONS(1202),
     [anon_sym_f128] = ACTIONS(1202),
     [anon_sym_void] = ACTIONS(1202),
     [anon_sym_type] = ACTIONS(1202),
@@ -109455,6 +110992,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1202),
     [anon_sym_comptime_int] = ACTIONS(1202),
     [anon_sym_comptime_float] = ACTIONS(1202),
+    [anon_sym_c_char] = ACTIONS(1202),
     [anon_sym_c_short] = ACTIONS(1202),
     [anon_sym_c_ushort] = ACTIONS(1202),
     [anon_sym_c_int] = ACTIONS(1202),
@@ -109527,6 +111065,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1206),
     [anon_sym_f32] = ACTIONS(1206),
     [anon_sym_f64] = ACTIONS(1206),
+    [anon_sym_f80] = ACTIONS(1206),
     [anon_sym_f128] = ACTIONS(1206),
     [anon_sym_void] = ACTIONS(1206),
     [anon_sym_type] = ACTIONS(1206),
@@ -109538,6 +111077,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1206),
     [anon_sym_comptime_int] = ACTIONS(1206),
     [anon_sym_comptime_float] = ACTIONS(1206),
+    [anon_sym_c_char] = ACTIONS(1206),
     [anon_sym_c_short] = ACTIONS(1206),
     [anon_sym_c_ushort] = ACTIONS(1206),
     [anon_sym_c_int] = ACTIONS(1206),
@@ -109610,6 +111150,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1210),
     [anon_sym_f32] = ACTIONS(1210),
     [anon_sym_f64] = ACTIONS(1210),
+    [anon_sym_f80] = ACTIONS(1210),
     [anon_sym_f128] = ACTIONS(1210),
     [anon_sym_void] = ACTIONS(1210),
     [anon_sym_type] = ACTIONS(1210),
@@ -109621,6 +111162,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1210),
     [anon_sym_comptime_int] = ACTIONS(1210),
     [anon_sym_comptime_float] = ACTIONS(1210),
+    [anon_sym_c_char] = ACTIONS(1210),
     [anon_sym_c_short] = ACTIONS(1210),
     [anon_sym_c_ushort] = ACTIONS(1210),
     [anon_sym_c_int] = ACTIONS(1210),
@@ -109693,6 +111235,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1214),
     [anon_sym_f32] = ACTIONS(1214),
     [anon_sym_f64] = ACTIONS(1214),
+    [anon_sym_f80] = ACTIONS(1214),
     [anon_sym_f128] = ACTIONS(1214),
     [anon_sym_void] = ACTIONS(1214),
     [anon_sym_type] = ACTIONS(1214),
@@ -109704,6 +111247,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1214),
     [anon_sym_comptime_int] = ACTIONS(1214),
     [anon_sym_comptime_float] = ACTIONS(1214),
+    [anon_sym_c_char] = ACTIONS(1214),
     [anon_sym_c_short] = ACTIONS(1214),
     [anon_sym_c_ushort] = ACTIONS(1214),
     [anon_sym_c_int] = ACTIONS(1214),
@@ -109776,6 +111320,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1218),
     [anon_sym_f32] = ACTIONS(1218),
     [anon_sym_f64] = ACTIONS(1218),
+    [anon_sym_f80] = ACTIONS(1218),
     [anon_sym_f128] = ACTIONS(1218),
     [anon_sym_void] = ACTIONS(1218),
     [anon_sym_type] = ACTIONS(1218),
@@ -109787,6 +111332,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1218),
     [anon_sym_comptime_int] = ACTIONS(1218),
     [anon_sym_comptime_float] = ACTIONS(1218),
+    [anon_sym_c_char] = ACTIONS(1218),
     [anon_sym_c_short] = ACTIONS(1218),
     [anon_sym_c_ushort] = ACTIONS(1218),
     [anon_sym_c_int] = ACTIONS(1218),
@@ -109859,6 +111405,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1222),
     [anon_sym_f32] = ACTIONS(1222),
     [anon_sym_f64] = ACTIONS(1222),
+    [anon_sym_f80] = ACTIONS(1222),
     [anon_sym_f128] = ACTIONS(1222),
     [anon_sym_void] = ACTIONS(1222),
     [anon_sym_type] = ACTIONS(1222),
@@ -109870,6 +111417,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1222),
     [anon_sym_comptime_int] = ACTIONS(1222),
     [anon_sym_comptime_float] = ACTIONS(1222),
+    [anon_sym_c_char] = ACTIONS(1222),
     [anon_sym_c_short] = ACTIONS(1222),
     [anon_sym_c_ushort] = ACTIONS(1222),
     [anon_sym_c_int] = ACTIONS(1222),
@@ -109942,6 +111490,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1226),
     [anon_sym_f32] = ACTIONS(1226),
     [anon_sym_f64] = ACTIONS(1226),
+    [anon_sym_f80] = ACTIONS(1226),
     [anon_sym_f128] = ACTIONS(1226),
     [anon_sym_void] = ACTIONS(1226),
     [anon_sym_type] = ACTIONS(1226),
@@ -109953,6 +111502,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1226),
     [anon_sym_comptime_int] = ACTIONS(1226),
     [anon_sym_comptime_float] = ACTIONS(1226),
+    [anon_sym_c_char] = ACTIONS(1226),
     [anon_sym_c_short] = ACTIONS(1226),
     [anon_sym_c_ushort] = ACTIONS(1226),
     [anon_sym_c_int] = ACTIONS(1226),
@@ -110025,6 +111575,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1012),
     [anon_sym_f32] = ACTIONS(1012),
     [anon_sym_f64] = ACTIONS(1012),
+    [anon_sym_f80] = ACTIONS(1012),
     [anon_sym_f128] = ACTIONS(1012),
     [anon_sym_void] = ACTIONS(1012),
     [anon_sym_type] = ACTIONS(1012),
@@ -110036,6 +111587,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1012),
     [anon_sym_comptime_int] = ACTIONS(1012),
     [anon_sym_comptime_float] = ACTIONS(1012),
+    [anon_sym_c_char] = ACTIONS(1012),
     [anon_sym_c_short] = ACTIONS(1012),
     [anon_sym_c_ushort] = ACTIONS(1012),
     [anon_sym_c_int] = ACTIONS(1012),
@@ -110108,6 +111660,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1230),
     [anon_sym_f32] = ACTIONS(1230),
     [anon_sym_f64] = ACTIONS(1230),
+    [anon_sym_f80] = ACTIONS(1230),
     [anon_sym_f128] = ACTIONS(1230),
     [anon_sym_void] = ACTIONS(1230),
     [anon_sym_type] = ACTIONS(1230),
@@ -110119,6 +111672,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1230),
     [anon_sym_comptime_int] = ACTIONS(1230),
     [anon_sym_comptime_float] = ACTIONS(1230),
+    [anon_sym_c_char] = ACTIONS(1230),
     [anon_sym_c_short] = ACTIONS(1230),
     [anon_sym_c_ushort] = ACTIONS(1230),
     [anon_sym_c_int] = ACTIONS(1230),
@@ -110191,6 +111745,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1234),
     [anon_sym_f32] = ACTIONS(1234),
     [anon_sym_f64] = ACTIONS(1234),
+    [anon_sym_f80] = ACTIONS(1234),
     [anon_sym_f128] = ACTIONS(1234),
     [anon_sym_void] = ACTIONS(1234),
     [anon_sym_type] = ACTIONS(1234),
@@ -110202,6 +111757,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1234),
     [anon_sym_comptime_int] = ACTIONS(1234),
     [anon_sym_comptime_float] = ACTIONS(1234),
+    [anon_sym_c_char] = ACTIONS(1234),
     [anon_sym_c_short] = ACTIONS(1234),
     [anon_sym_c_ushort] = ACTIONS(1234),
     [anon_sym_c_int] = ACTIONS(1234),
@@ -110274,6 +111830,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1238),
     [anon_sym_f32] = ACTIONS(1238),
     [anon_sym_f64] = ACTIONS(1238),
+    [anon_sym_f80] = ACTIONS(1238),
     [anon_sym_f128] = ACTIONS(1238),
     [anon_sym_void] = ACTIONS(1238),
     [anon_sym_type] = ACTIONS(1238),
@@ -110285,6 +111842,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1238),
     [anon_sym_comptime_int] = ACTIONS(1238),
     [anon_sym_comptime_float] = ACTIONS(1238),
+    [anon_sym_c_char] = ACTIONS(1238),
     [anon_sym_c_short] = ACTIONS(1238),
     [anon_sym_c_ushort] = ACTIONS(1238),
     [anon_sym_c_int] = ACTIONS(1238),
@@ -110357,6 +111915,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(996),
     [anon_sym_f32] = ACTIONS(996),
     [anon_sym_f64] = ACTIONS(996),
+    [anon_sym_f80] = ACTIONS(996),
     [anon_sym_f128] = ACTIONS(996),
     [anon_sym_void] = ACTIONS(996),
     [anon_sym_type] = ACTIONS(996),
@@ -110368,6 +111927,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(996),
     [anon_sym_comptime_int] = ACTIONS(996),
     [anon_sym_comptime_float] = ACTIONS(996),
+    [anon_sym_c_char] = ACTIONS(996),
     [anon_sym_c_short] = ACTIONS(996),
     [anon_sym_c_ushort] = ACTIONS(996),
     [anon_sym_c_int] = ACTIONS(996),
@@ -110440,6 +112000,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1242),
     [anon_sym_f32] = ACTIONS(1242),
     [anon_sym_f64] = ACTIONS(1242),
+    [anon_sym_f80] = ACTIONS(1242),
     [anon_sym_f128] = ACTIONS(1242),
     [anon_sym_void] = ACTIONS(1242),
     [anon_sym_type] = ACTIONS(1242),
@@ -110451,6 +112012,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1242),
     [anon_sym_comptime_int] = ACTIONS(1242),
     [anon_sym_comptime_float] = ACTIONS(1242),
+    [anon_sym_c_char] = ACTIONS(1242),
     [anon_sym_c_short] = ACTIONS(1242),
     [anon_sym_c_ushort] = ACTIONS(1242),
     [anon_sym_c_int] = ACTIONS(1242),
@@ -110523,6 +112085,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1246),
     [anon_sym_f32] = ACTIONS(1246),
     [anon_sym_f64] = ACTIONS(1246),
+    [anon_sym_f80] = ACTIONS(1246),
     [anon_sym_f128] = ACTIONS(1246),
     [anon_sym_void] = ACTIONS(1246),
     [anon_sym_type] = ACTIONS(1246),
@@ -110534,6 +112097,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1246),
     [anon_sym_comptime_int] = ACTIONS(1246),
     [anon_sym_comptime_float] = ACTIONS(1246),
+    [anon_sym_c_char] = ACTIONS(1246),
     [anon_sym_c_short] = ACTIONS(1246),
     [anon_sym_c_ushort] = ACTIONS(1246),
     [anon_sym_c_int] = ACTIONS(1246),
@@ -110606,6 +112170,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1250),
     [anon_sym_f32] = ACTIONS(1250),
     [anon_sym_f64] = ACTIONS(1250),
+    [anon_sym_f80] = ACTIONS(1250),
     [anon_sym_f128] = ACTIONS(1250),
     [anon_sym_void] = ACTIONS(1250),
     [anon_sym_type] = ACTIONS(1250),
@@ -110617,6 +112182,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1250),
     [anon_sym_comptime_int] = ACTIONS(1250),
     [anon_sym_comptime_float] = ACTIONS(1250),
+    [anon_sym_c_char] = ACTIONS(1250),
     [anon_sym_c_short] = ACTIONS(1250),
     [anon_sym_c_ushort] = ACTIONS(1250),
     [anon_sym_c_int] = ACTIONS(1250),
@@ -110689,6 +112255,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1254),
     [anon_sym_f32] = ACTIONS(1254),
     [anon_sym_f64] = ACTIONS(1254),
+    [anon_sym_f80] = ACTIONS(1254),
     [anon_sym_f128] = ACTIONS(1254),
     [anon_sym_void] = ACTIONS(1254),
     [anon_sym_type] = ACTIONS(1254),
@@ -110700,6 +112267,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1254),
     [anon_sym_comptime_int] = ACTIONS(1254),
     [anon_sym_comptime_float] = ACTIONS(1254),
+    [anon_sym_c_char] = ACTIONS(1254),
     [anon_sym_c_short] = ACTIONS(1254),
     [anon_sym_c_ushort] = ACTIONS(1254),
     [anon_sym_c_int] = ACTIONS(1254),
@@ -110771,6 +112339,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1258),
     [anon_sym_f32] = ACTIONS(1258),
     [anon_sym_f64] = ACTIONS(1258),
+    [anon_sym_f80] = ACTIONS(1258),
     [anon_sym_f128] = ACTIONS(1258),
     [anon_sym_void] = ACTIONS(1258),
     [anon_sym_type] = ACTIONS(1258),
@@ -110782,6 +112351,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1258),
     [anon_sym_comptime_int] = ACTIONS(1258),
     [anon_sym_comptime_float] = ACTIONS(1258),
+    [anon_sym_c_char] = ACTIONS(1258),
     [anon_sym_c_short] = ACTIONS(1258),
     [anon_sym_c_ushort] = ACTIONS(1258),
     [anon_sym_c_int] = ACTIONS(1258),
@@ -110853,6 +112423,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1262),
     [anon_sym_f32] = ACTIONS(1262),
     [anon_sym_f64] = ACTIONS(1262),
+    [anon_sym_f80] = ACTIONS(1262),
     [anon_sym_f128] = ACTIONS(1262),
     [anon_sym_void] = ACTIONS(1262),
     [anon_sym_type] = ACTIONS(1262),
@@ -110864,6 +112435,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1262),
     [anon_sym_comptime_int] = ACTIONS(1262),
     [anon_sym_comptime_float] = ACTIONS(1262),
+    [anon_sym_c_char] = ACTIONS(1262),
     [anon_sym_c_short] = ACTIONS(1262),
     [anon_sym_c_ushort] = ACTIONS(1262),
     [anon_sym_c_int] = ACTIONS(1262),
@@ -110934,6 +112506,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1266),
     [anon_sym_f32] = ACTIONS(1266),
     [anon_sym_f64] = ACTIONS(1266),
+    [anon_sym_f80] = ACTIONS(1266),
     [anon_sym_f128] = ACTIONS(1266),
     [anon_sym_void] = ACTIONS(1266),
     [anon_sym_type] = ACTIONS(1266),
@@ -110945,6 +112518,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1266),
     [anon_sym_comptime_int] = ACTIONS(1266),
     [anon_sym_comptime_float] = ACTIONS(1266),
+    [anon_sym_c_char] = ACTIONS(1266),
     [anon_sym_c_short] = ACTIONS(1266),
     [anon_sym_c_ushort] = ACTIONS(1266),
     [anon_sym_c_int] = ACTIONS(1266),
@@ -111015,6 +112589,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1270),
     [anon_sym_f32] = ACTIONS(1270),
     [anon_sym_f64] = ACTIONS(1270),
+    [anon_sym_f80] = ACTIONS(1270),
     [anon_sym_f128] = ACTIONS(1270),
     [anon_sym_void] = ACTIONS(1270),
     [anon_sym_type] = ACTIONS(1270),
@@ -111026,6 +112601,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1270),
     [anon_sym_comptime_int] = ACTIONS(1270),
     [anon_sym_comptime_float] = ACTIONS(1270),
+    [anon_sym_c_char] = ACTIONS(1270),
     [anon_sym_c_short] = ACTIONS(1270),
     [anon_sym_c_ushort] = ACTIONS(1270),
     [anon_sym_c_int] = ACTIONS(1270),
@@ -111096,6 +112672,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1274),
     [anon_sym_f32] = ACTIONS(1274),
     [anon_sym_f64] = ACTIONS(1274),
+    [anon_sym_f80] = ACTIONS(1274),
     [anon_sym_f128] = ACTIONS(1274),
     [anon_sym_void] = ACTIONS(1274),
     [anon_sym_type] = ACTIONS(1274),
@@ -111107,6 +112684,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1274),
     [anon_sym_comptime_int] = ACTIONS(1274),
     [anon_sym_comptime_float] = ACTIONS(1274),
+    [anon_sym_c_char] = ACTIONS(1274),
     [anon_sym_c_short] = ACTIONS(1274),
     [anon_sym_c_ushort] = ACTIONS(1274),
     [anon_sym_c_int] = ACTIONS(1274),
@@ -111177,6 +112755,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1278),
     [anon_sym_f32] = ACTIONS(1278),
     [anon_sym_f64] = ACTIONS(1278),
+    [anon_sym_f80] = ACTIONS(1278),
     [anon_sym_f128] = ACTIONS(1278),
     [anon_sym_void] = ACTIONS(1278),
     [anon_sym_type] = ACTIONS(1278),
@@ -111188,6 +112767,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1278),
     [anon_sym_comptime_int] = ACTIONS(1278),
     [anon_sym_comptime_float] = ACTIONS(1278),
+    [anon_sym_c_char] = ACTIONS(1278),
     [anon_sym_c_short] = ACTIONS(1278),
     [anon_sym_c_ushort] = ACTIONS(1278),
     [anon_sym_c_int] = ACTIONS(1278),
@@ -111258,6 +112838,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1282),
     [anon_sym_f32] = ACTIONS(1282),
     [anon_sym_f64] = ACTIONS(1282),
+    [anon_sym_f80] = ACTIONS(1282),
     [anon_sym_f128] = ACTIONS(1282),
     [anon_sym_void] = ACTIONS(1282),
     [anon_sym_type] = ACTIONS(1282),
@@ -111269,6 +112850,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1282),
     [anon_sym_comptime_int] = ACTIONS(1282),
     [anon_sym_comptime_float] = ACTIONS(1282),
+    [anon_sym_c_char] = ACTIONS(1282),
     [anon_sym_c_short] = ACTIONS(1282),
     [anon_sym_c_ushort] = ACTIONS(1282),
     [anon_sym_c_int] = ACTIONS(1282),
@@ -111338,6 +112920,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1286),
     [anon_sym_f32] = ACTIONS(1286),
     [anon_sym_f64] = ACTIONS(1286),
+    [anon_sym_f80] = ACTIONS(1286),
     [anon_sym_f128] = ACTIONS(1286),
     [anon_sym_void] = ACTIONS(1286),
     [anon_sym_type] = ACTIONS(1286),
@@ -111349,6 +112932,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1286),
     [anon_sym_comptime_int] = ACTIONS(1286),
     [anon_sym_comptime_float] = ACTIONS(1286),
+    [anon_sym_c_char] = ACTIONS(1286),
     [anon_sym_c_short] = ACTIONS(1286),
     [anon_sym_c_ushort] = ACTIONS(1286),
     [anon_sym_c_int] = ACTIONS(1286),
@@ -111417,6 +113001,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1292),
     [anon_sym_f32] = ACTIONS(1292),
     [anon_sym_f64] = ACTIONS(1292),
+    [anon_sym_f80] = ACTIONS(1292),
     [anon_sym_f128] = ACTIONS(1292),
     [anon_sym_void] = ACTIONS(1292),
     [anon_sym_type] = ACTIONS(1292),
@@ -111428,6 +113013,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1292),
     [anon_sym_comptime_int] = ACTIONS(1292),
     [anon_sym_comptime_float] = ACTIONS(1292),
+    [anon_sym_c_char] = ACTIONS(1292),
     [anon_sym_c_short] = ACTIONS(1292),
     [anon_sym_c_ushort] = ACTIONS(1292),
     [anon_sym_c_int] = ACTIONS(1292),
@@ -111495,6 +113081,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1296),
     [anon_sym_f32] = ACTIONS(1296),
     [anon_sym_f64] = ACTIONS(1296),
+    [anon_sym_f80] = ACTIONS(1296),
     [anon_sym_f128] = ACTIONS(1296),
     [anon_sym_void] = ACTIONS(1296),
     [anon_sym_type] = ACTIONS(1296),
@@ -111506,6 +113093,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1296),
     [anon_sym_comptime_int] = ACTIONS(1296),
     [anon_sym_comptime_float] = ACTIONS(1296),
+    [anon_sym_c_char] = ACTIONS(1296),
     [anon_sym_c_short] = ACTIONS(1296),
     [anon_sym_c_ushort] = ACTIONS(1296),
     [anon_sym_c_int] = ACTIONS(1296),
@@ -111572,6 +113160,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1302),
     [anon_sym_f32] = ACTIONS(1302),
     [anon_sym_f64] = ACTIONS(1302),
+    [anon_sym_f80] = ACTIONS(1302),
     [anon_sym_f128] = ACTIONS(1302),
     [anon_sym_void] = ACTIONS(1302),
     [anon_sym_type] = ACTIONS(1302),
@@ -111583,6 +113172,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1302),
     [anon_sym_comptime_int] = ACTIONS(1302),
     [anon_sym_comptime_float] = ACTIONS(1302),
+    [anon_sym_c_char] = ACTIONS(1302),
     [anon_sym_c_short] = ACTIONS(1302),
     [anon_sym_c_ushort] = ACTIONS(1302),
     [anon_sym_c_int] = ACTIONS(1302),
@@ -111649,6 +113239,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1306),
     [anon_sym_f32] = ACTIONS(1306),
     [anon_sym_f64] = ACTIONS(1306),
+    [anon_sym_f80] = ACTIONS(1306),
     [anon_sym_f128] = ACTIONS(1306),
     [anon_sym_void] = ACTIONS(1306),
     [anon_sym_type] = ACTIONS(1306),
@@ -111660,6 +113251,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1306),
     [anon_sym_comptime_int] = ACTIONS(1306),
     [anon_sym_comptime_float] = ACTIONS(1306),
+    [anon_sym_c_char] = ACTIONS(1306),
     [anon_sym_c_short] = ACTIONS(1306),
     [anon_sym_c_ushort] = ACTIONS(1306),
     [anon_sym_c_int] = ACTIONS(1306),
@@ -111726,6 +113318,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1310),
     [anon_sym_f32] = ACTIONS(1310),
     [anon_sym_f64] = ACTIONS(1310),
+    [anon_sym_f80] = ACTIONS(1310),
     [anon_sym_f128] = ACTIONS(1310),
     [anon_sym_void] = ACTIONS(1310),
     [anon_sym_type] = ACTIONS(1310),
@@ -111737,6 +113330,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1310),
     [anon_sym_comptime_int] = ACTIONS(1310),
     [anon_sym_comptime_float] = ACTIONS(1310),
+    [anon_sym_c_char] = ACTIONS(1310),
     [anon_sym_c_short] = ACTIONS(1310),
     [anon_sym_c_ushort] = ACTIONS(1310),
     [anon_sym_c_int] = ACTIONS(1310),
@@ -111803,6 +113397,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1314),
     [anon_sym_f32] = ACTIONS(1314),
     [anon_sym_f64] = ACTIONS(1314),
+    [anon_sym_f80] = ACTIONS(1314),
     [anon_sym_f128] = ACTIONS(1314),
     [anon_sym_void] = ACTIONS(1314),
     [anon_sym_type] = ACTIONS(1314),
@@ -111814,6 +113409,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1314),
     [anon_sym_comptime_int] = ACTIONS(1314),
     [anon_sym_comptime_float] = ACTIONS(1314),
+    [anon_sym_c_char] = ACTIONS(1314),
     [anon_sym_c_short] = ACTIONS(1314),
     [anon_sym_c_ushort] = ACTIONS(1314),
     [anon_sym_c_int] = ACTIONS(1314),
@@ -111880,6 +113476,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1318),
     [anon_sym_f32] = ACTIONS(1318),
     [anon_sym_f64] = ACTIONS(1318),
+    [anon_sym_f80] = ACTIONS(1318),
     [anon_sym_f128] = ACTIONS(1318),
     [anon_sym_void] = ACTIONS(1318),
     [anon_sym_type] = ACTIONS(1318),
@@ -111891,6 +113488,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1318),
     [anon_sym_comptime_int] = ACTIONS(1318),
     [anon_sym_comptime_float] = ACTIONS(1318),
+    [anon_sym_c_char] = ACTIONS(1318),
     [anon_sym_c_short] = ACTIONS(1318),
     [anon_sym_c_ushort] = ACTIONS(1318),
     [anon_sym_c_int] = ACTIONS(1318),
@@ -111957,6 +113555,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1322),
     [anon_sym_f32] = ACTIONS(1322),
     [anon_sym_f64] = ACTIONS(1322),
+    [anon_sym_f80] = ACTIONS(1322),
     [anon_sym_f128] = ACTIONS(1322),
     [anon_sym_void] = ACTIONS(1322),
     [anon_sym_type] = ACTIONS(1322),
@@ -111968,6 +113567,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1322),
     [anon_sym_comptime_int] = ACTIONS(1322),
     [anon_sym_comptime_float] = ACTIONS(1322),
+    [anon_sym_c_char] = ACTIONS(1322),
     [anon_sym_c_short] = ACTIONS(1322),
     [anon_sym_c_ushort] = ACTIONS(1322),
     [anon_sym_c_int] = ACTIONS(1322),
@@ -112034,6 +113634,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1326),
     [anon_sym_f32] = ACTIONS(1326),
     [anon_sym_f64] = ACTIONS(1326),
+    [anon_sym_f80] = ACTIONS(1326),
     [anon_sym_f128] = ACTIONS(1326),
     [anon_sym_void] = ACTIONS(1326),
     [anon_sym_type] = ACTIONS(1326),
@@ -112045,6 +113646,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1326),
     [anon_sym_comptime_int] = ACTIONS(1326),
     [anon_sym_comptime_float] = ACTIONS(1326),
+    [anon_sym_c_char] = ACTIONS(1326),
     [anon_sym_c_short] = ACTIONS(1326),
     [anon_sym_c_ushort] = ACTIONS(1326),
     [anon_sym_c_int] = ACTIONS(1326),
@@ -112111,6 +113713,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1330),
     [anon_sym_f32] = ACTIONS(1330),
     [anon_sym_f64] = ACTIONS(1330),
+    [anon_sym_f80] = ACTIONS(1330),
     [anon_sym_f128] = ACTIONS(1330),
     [anon_sym_void] = ACTIONS(1330),
     [anon_sym_type] = ACTIONS(1330),
@@ -112122,6 +113725,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1330),
     [anon_sym_comptime_int] = ACTIONS(1330),
     [anon_sym_comptime_float] = ACTIONS(1330),
+    [anon_sym_c_char] = ACTIONS(1330),
     [anon_sym_c_short] = ACTIONS(1330),
     [anon_sym_c_ushort] = ACTIONS(1330),
     [anon_sym_c_int] = ACTIONS(1330),
@@ -112188,6 +113792,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1334),
     [anon_sym_f32] = ACTIONS(1334),
     [anon_sym_f64] = ACTIONS(1334),
+    [anon_sym_f80] = ACTIONS(1334),
     [anon_sym_f128] = ACTIONS(1334),
     [anon_sym_void] = ACTIONS(1334),
     [anon_sym_type] = ACTIONS(1334),
@@ -112199,6 +113804,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1334),
     [anon_sym_comptime_int] = ACTIONS(1334),
     [anon_sym_comptime_float] = ACTIONS(1334),
+    [anon_sym_c_char] = ACTIONS(1334),
     [anon_sym_c_short] = ACTIONS(1334),
     [anon_sym_c_ushort] = ACTIONS(1334),
     [anon_sym_c_int] = ACTIONS(1334),
@@ -112265,6 +113871,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_f16] = ACTIONS(1338),
     [anon_sym_f32] = ACTIONS(1338),
     [anon_sym_f64] = ACTIONS(1338),
+    [anon_sym_f80] = ACTIONS(1338),
     [anon_sym_f128] = ACTIONS(1338),
     [anon_sym_void] = ACTIONS(1338),
     [anon_sym_type] = ACTIONS(1338),
@@ -112276,6 +113883,7 @@ static const uint16_t ts_parse_table[LARGE_STATE_COUNT][SYMBOL_COUNT] = {
     [anon_sym_usize] = ACTIONS(1338),
     [anon_sym_comptime_int] = ACTIONS(1338),
     [anon_sym_comptime_float] = ACTIONS(1338),
+    [anon_sym_c_char] = ACTIONS(1338),
     [anon_sym_c_short] = ACTIONS(1338),
     [anon_sym_c_ushort] = ACTIONS(1338),
     [anon_sym_c_int] = ACTIONS(1338),
