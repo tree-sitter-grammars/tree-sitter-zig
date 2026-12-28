@@ -55,19 +55,7 @@ jobs:
       - name: Parse examples
         uses: tree-sitter/parse-action@v5
         with:
-          files: |
-            examples/**/*.zig
-            !examples/zig/lib/std/Build/Configuration.zig
-            !examples/zig/lib/std/Io.zig
-            !examples/zig/lib/std/Io/Dispatch.zig
-            !examples/zig/lib/std/Io/Kqueue.zig
-            !examples/zig/lib/std/Io/Threaded.zig
-            !examples/zig/lib/std/Io/Uring.zig
-            !examples/zig/lib/std/Progress.zig
-            !examples/zig/lib/std/lang.zig
-            !examples/zig/lib/std/zig/llvm/Builder.zig
-            !examples/zig/lib/std/zon/Serializer.zig
-            !examples/zig/lib/std/zon/parse.zig
+          files: examples/**/*.zig
 
   query:
     name: Validate queries

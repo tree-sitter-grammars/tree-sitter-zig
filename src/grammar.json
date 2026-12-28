@@ -6322,6 +6322,23 @@
           "value": "bitpack"
         },
         {
+          "type": "PREC",
+          "value": 9,
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "STRING",
+                "value": "async"
+              },
+              {
+                "type": "STRING",
+                "value": "await"
+              }
+            ]
+          }
+        },
+        {
           "type": "SEQ",
           "members": [
             {
