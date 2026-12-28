@@ -146,7 +146,8 @@ const B = struct { u8, *const c.T };
     (enum_declaration
       (container_field
         (identifier))
-      (container_field)
+      (container_field
+        (identifier))
       (container_field
         (builtin_type))))
   (variable_declaration

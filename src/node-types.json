@@ -4,6 +4,22 @@
     "named": true,
     "subtypes": [
       {
+        "type": "anonymous_struct_initializer",
+        "named": true
+      },
+      {
+        "type": "anyframe",
+        "named": false
+      },
+      {
+        "type": "anyframe_type",
+        "named": true
+      },
+      {
+        "type": "array_type",
+        "named": true
+      },
+      {
         "type": "asm_expression",
         "named": true
       },
@@ -24,77 +40,11 @@
         "named": true
       },
       {
-        "type": "break_expression",
-        "named": true
-      },
-      {
-        "type": "catch_expression",
-        "named": true
-      },
-      {
-        "type": "comptime_expression",
-        "named": true
-      },
-      {
-        "type": "continue_expression",
-        "named": true
-      },
-      {
-        "type": "for_expression",
-        "named": true
-      },
-      {
-        "type": "if_expression",
-        "named": true
-      },
-      {
-        "type": "nosuspend_expression",
-        "named": true
-      },
-      {
-        "type": "resume_expression",
-        "named": true
-      },
-      {
-        "type": "return_expression",
-        "named": true
-      },
-      {
-        "type": "struct_initializer",
-        "named": true
-      },
-      {
-        "type": "try_expression",
-        "named": true
-      },
-      {
-        "type": "type_expression",
-        "named": true
-      },
-      {
-        "type": "unary_expression",
-        "named": true
-      },
-      {
-        "type": "while_expression",
-        "named": true
-      }
-    ]
-  },
-  {
-    "type": "primary_type_expression",
-    "named": true,
-    "subtypes": [
-      {
-        "type": "anonymous_struct_initializer",
-        "named": true
-      },
-      {
-        "type": "anyframe",
-        "named": false
-      },
-      {
         "type": "boolean",
+        "named": true
+      },
+      {
+        "type": "break_expression",
         "named": true
       },
       {
@@ -110,7 +60,19 @@
         "named": true
       },
       {
+        "type": "catch_expression",
+        "named": true
+      },
+      {
         "type": "character",
+        "named": true
+      },
+      {
+        "type": "comptime_expression",
+        "named": true
+      },
+      {
+        "type": "continue_expression",
         "named": true
       },
       {
@@ -130,6 +92,10 @@
         "named": true
       },
       {
+        "type": "error_union_type",
+        "named": true
+      },
+      {
         "type": "field_expression",
         "named": true
       },
@@ -138,7 +104,19 @@
         "named": true
       },
       {
+        "type": "for_expression",
+        "named": true
+      },
+      {
+        "type": "function_signature",
+        "named": true
+      },
+      {
         "type": "identifier",
+        "named": true
+      },
+      {
+        "type": "if_expression",
         "named": true
       },
       {
@@ -158,11 +136,19 @@
         "named": true
       },
       {
+        "type": "nosuspend_expression",
+        "named": true
+      },
+      {
         "type": "null",
         "named": false
       },
       {
         "type": "null_coercion_expression",
+        "named": true
+      },
+      {
+        "type": "nullable_type",
         "named": true
       },
       {
@@ -174,6 +160,22 @@
         "named": true
       },
       {
+        "type": "pointer_type",
+        "named": true
+      },
+      {
+        "type": "resume_expression",
+        "named": true
+      },
+      {
+        "type": "return_expression",
+        "named": true
+      },
+      {
+        "type": "slice_type",
+        "named": true
+      },
+      {
         "type": "string",
         "named": true
       },
@@ -182,7 +184,19 @@
         "named": true
       },
       {
+        "type": "struct_initializer",
+        "named": true
+      },
+      {
         "type": "switch_expression",
+        "named": true
+      },
+      {
+        "type": "try_expression",
+        "named": true
+      },
+      {
+        "type": "unary_expression",
         "named": true
       },
       {
@@ -196,6 +210,10 @@
       {
         "type": "unreachable",
         "named": false
+      },
+      {
+        "type": "while_expression",
+        "named": true
       }
     ]
   },
@@ -262,6 +280,14 @@
     "named": true,
     "subtypes": [
       {
+        "type": "anonymous_struct_initializer",
+        "named": true
+      },
+      {
+        "type": "anyframe",
+        "named": false
+      },
+      {
         "type": "anyframe_type",
         "named": true
       },
@@ -270,7 +296,51 @@
         "named": true
       },
       {
+        "type": "boolean",
+        "named": true
+      },
+      {
+        "type": "builtin_function",
+        "named": true
+      },
+      {
+        "type": "builtin_type",
+        "named": true
+      },
+      {
+        "type": "call_expression",
+        "named": true
+      },
+      {
+        "type": "character",
+        "named": true
+      },
+      {
+        "type": "dereference_expression",
+        "named": true
+      },
+      {
+        "type": "enum_declaration",
+        "named": true
+      },
+      {
+        "type": "error_set_declaration",
+        "named": true
+      },
+      {
+        "type": "error_type",
+        "named": true
+      },
+      {
         "type": "error_union_type",
+        "named": true
+      },
+      {
+        "type": "field_expression",
+        "named": true
+      },
+      {
+        "type": "float",
         "named": true
       },
       {
@@ -278,7 +348,43 @@
         "named": true
       },
       {
+        "type": "identifier",
+        "named": true
+      },
+      {
+        "type": "index_expression",
+        "named": true
+      },
+      {
+        "type": "integer",
+        "named": true
+      },
+      {
+        "type": "labeled_type_expression",
+        "named": true
+      },
+      {
+        "type": "multiline_string",
+        "named": true
+      },
+      {
+        "type": "null",
+        "named": false
+      },
+      {
+        "type": "null_coercion_expression",
+        "named": true
+      },
+      {
         "type": "nullable_type",
+        "named": true
+      },
+      {
+        "type": "opaque_declaration",
+        "named": true
+      },
+      {
+        "type": "parenthesized_expression",
         "named": true
       },
       {
@@ -286,12 +392,32 @@
         "named": true
       },
       {
-        "type": "primary_type_expression",
+        "type": "slice_type",
         "named": true
       },
       {
-        "type": "slice_type",
+        "type": "string",
         "named": true
+      },
+      {
+        "type": "struct_declaration",
+        "named": true
+      },
+      {
+        "type": "switch_expression",
+        "named": true
+      },
+      {
+        "type": "undefined",
+        "named": false
+      },
+      {
+        "type": "union_declaration",
+        "named": true
+      },
+      {
+        "type": "unreachable",
+        "named": false
       }
     ]
   },
@@ -382,6 +508,10 @@
         {
           "type": "if_type_expression",
           "named": true
+        },
+        {
+          "type": "type_expression",
+          "named": true
         }
       ]
     }
@@ -450,18 +580,6 @@
         {
           "type": "expression",
           "named": true
-        },
-        {
-          "type": "identifier",
-          "named": true
-        },
-        {
-          "type": "multiline_string",
-          "named": true
-        },
-        {
-          "type": "string",
-          "named": true
         }
       ]
     }
@@ -498,19 +616,7 @@
           "named": true
         },
         {
-          "type": "identifier",
-          "named": true
-        },
-        {
           "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "multiline_string",
-          "named": true
-        },
-        {
-          "type": "string",
           "named": true
         },
         {
@@ -533,8 +639,116 @@
             "named": false
           },
           {
-            "type": "primary_type_expression",
+            "type": "anonymous_struct_initializer",
             "named": true
+          },
+          {
+            "type": "anyframe",
+            "named": false
+          },
+          {
+            "type": "boolean",
+            "named": true
+          },
+          {
+            "type": "builtin_function",
+            "named": true
+          },
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "character",
+            "named": true
+          },
+          {
+            "type": "dereference_expression",
+            "named": true
+          },
+          {
+            "type": "enum_declaration",
+            "named": true
+          },
+          {
+            "type": "error_set_declaration",
+            "named": true
+          },
+          {
+            "type": "error_type",
+            "named": true
+          },
+          {
+            "type": "field_expression",
+            "named": true
+          },
+          {
+            "type": "float",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "index_expression",
+            "named": true
+          },
+          {
+            "type": "integer",
+            "named": true
+          },
+          {
+            "type": "labeled_type_expression",
+            "named": true
+          },
+          {
+            "type": "multiline_string",
+            "named": true
+          },
+          {
+            "type": "null",
+            "named": false
+          },
+          {
+            "type": "null_coercion_expression",
+            "named": true
+          },
+          {
+            "type": "opaque_declaration",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "string",
+            "named": true
+          },
+          {
+            "type": "struct_declaration",
+            "named": true
+          },
+          {
+            "type": "switch_expression",
+            "named": true
+          },
+          {
+            "type": "undefined",
+            "named": false
+          },
+          {
+            "type": "union_declaration",
+            "named": true
+          },
+          {
+            "type": "unreachable",
+            "named": false
           }
         ]
       },
@@ -827,7 +1041,7 @@
     "fields": {},
     "children": {
       "multiple": false,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "identifier",
@@ -895,11 +1109,6 @@
     }
   },
   {
-    "type": "builtin_type",
-    "named": true,
-    "fields": {}
-  },
-  {
     "type": "byte_alignment",
     "named": true,
     "fields": {},
@@ -933,8 +1142,116 @@
         "required": true,
         "types": [
           {
-            "type": "primary_type_expression",
+            "type": "anonymous_struct_initializer",
             "named": true
+          },
+          {
+            "type": "anyframe",
+            "named": false
+          },
+          {
+            "type": "boolean",
+            "named": true
+          },
+          {
+            "type": "builtin_function",
+            "named": true
+          },
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "character",
+            "named": true
+          },
+          {
+            "type": "dereference_expression",
+            "named": true
+          },
+          {
+            "type": "enum_declaration",
+            "named": true
+          },
+          {
+            "type": "error_set_declaration",
+            "named": true
+          },
+          {
+            "type": "error_type",
+            "named": true
+          },
+          {
+            "type": "field_expression",
+            "named": true
+          },
+          {
+            "type": "float",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "index_expression",
+            "named": true
+          },
+          {
+            "type": "integer",
+            "named": true
+          },
+          {
+            "type": "labeled_type_expression",
+            "named": true
+          },
+          {
+            "type": "multiline_string",
+            "named": true
+          },
+          {
+            "type": "null",
+            "named": false
+          },
+          {
+            "type": "null_coercion_expression",
+            "named": true
+          },
+          {
+            "type": "opaque_declaration",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "string",
+            "named": true
+          },
+          {
+            "type": "struct_declaration",
+            "named": true
+          },
+          {
+            "type": "switch_expression",
+            "named": true
+          },
+          {
+            "type": "undefined",
+            "named": false
+          },
+          {
+            "type": "union_declaration",
+            "named": true
+          },
+          {
+            "type": "unreachable",
+            "named": false
           }
         ]
       }
@@ -1086,24 +1403,8 @@
             "named": true
           },
           {
-            "type": "false",
-            "named": false
-          },
-          {
             "type": "identifier",
             "named": true
-          },
-          {
-            "type": "null",
-            "named": false
-          },
-          {
-            "type": "true",
-            "named": false
-          },
-          {
-            "type": "undefined",
-            "named": false
           }
         ]
       },
@@ -1189,10 +1490,102 @@
     "fields": {},
     "children": {
       "multiple": false,
-      "required": true,
+      "required": false,
       "types": [
         {
-          "type": "primary_type_expression",
+          "type": "anonymous_struct_initializer",
+          "named": true
+        },
+        {
+          "type": "boolean",
+          "named": true
+        },
+        {
+          "type": "builtin_function",
+          "named": true
+        },
+        {
+          "type": "builtin_type",
+          "named": true
+        },
+        {
+          "type": "call_expression",
+          "named": true
+        },
+        {
+          "type": "character",
+          "named": true
+        },
+        {
+          "type": "dereference_expression",
+          "named": true
+        },
+        {
+          "type": "enum_declaration",
+          "named": true
+        },
+        {
+          "type": "error_set_declaration",
+          "named": true
+        },
+        {
+          "type": "error_type",
+          "named": true
+        },
+        {
+          "type": "field_expression",
+          "named": true
+        },
+        {
+          "type": "float",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "index_expression",
+          "named": true
+        },
+        {
+          "type": "integer",
+          "named": true
+        },
+        {
+          "type": "labeled_type_expression",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "null_coercion_expression",
+          "named": true
+        },
+        {
+          "type": "opaque_declaration",
+          "named": true
+        },
+        {
+          "type": "parenthesized_expression",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "struct_declaration",
+          "named": true
+        },
+        {
+          "type": "switch_expression",
+          "named": true
+        },
+        {
+          "type": "union_declaration",
           "named": true
         }
       ]
@@ -1329,8 +1722,116 @@
         "required": false,
         "types": [
           {
-            "type": "primary_type_expression",
+            "type": "anonymous_struct_initializer",
             "named": true
+          },
+          {
+            "type": "anyframe",
+            "named": false
+          },
+          {
+            "type": "boolean",
+            "named": true
+          },
+          {
+            "type": "builtin_function",
+            "named": true
+          },
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "character",
+            "named": true
+          },
+          {
+            "type": "dereference_expression",
+            "named": true
+          },
+          {
+            "type": "enum_declaration",
+            "named": true
+          },
+          {
+            "type": "error_set_declaration",
+            "named": true
+          },
+          {
+            "type": "error_type",
+            "named": true
+          },
+          {
+            "type": "field_expression",
+            "named": true
+          },
+          {
+            "type": "float",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "index_expression",
+            "named": true
+          },
+          {
+            "type": "integer",
+            "named": true
+          },
+          {
+            "type": "labeled_type_expression",
+            "named": true
+          },
+          {
+            "type": "multiline_string",
+            "named": true
+          },
+          {
+            "type": "null",
+            "named": false
+          },
+          {
+            "type": "null_coercion_expression",
+            "named": true
+          },
+          {
+            "type": "opaque_declaration",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "string",
+            "named": true
+          },
+          {
+            "type": "struct_declaration",
+            "named": true
+          },
+          {
+            "type": "switch_expression",
+            "named": true
+          },
+          {
+            "type": "undefined",
+            "named": false
+          },
+          {
+            "type": "union_declaration",
+            "named": true
+          },
+          {
+            "type": "unreachable",
+            "named": false
           }
         ]
       },
@@ -1392,8 +1893,116 @@
         "required": false,
         "types": [
           {
-            "type": "primary_type_expression",
+            "type": "anonymous_struct_initializer",
             "named": true
+          },
+          {
+            "type": "anyframe",
+            "named": false
+          },
+          {
+            "type": "boolean",
+            "named": true
+          },
+          {
+            "type": "builtin_function",
+            "named": true
+          },
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "character",
+            "named": true
+          },
+          {
+            "type": "dereference_expression",
+            "named": true
+          },
+          {
+            "type": "enum_declaration",
+            "named": true
+          },
+          {
+            "type": "error_set_declaration",
+            "named": true
+          },
+          {
+            "type": "error_type",
+            "named": true
+          },
+          {
+            "type": "field_expression",
+            "named": true
+          },
+          {
+            "type": "float",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "index_expression",
+            "named": true
+          },
+          {
+            "type": "integer",
+            "named": true
+          },
+          {
+            "type": "labeled_type_expression",
+            "named": true
+          },
+          {
+            "type": "multiline_string",
+            "named": true
+          },
+          {
+            "type": "null",
+            "named": false
+          },
+          {
+            "type": "null_coercion_expression",
+            "named": true
+          },
+          {
+            "type": "opaque_declaration",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "string",
+            "named": true
+          },
+          {
+            "type": "struct_declaration",
+            "named": true
+          },
+          {
+            "type": "switch_expression",
+            "named": true
+          },
+          {
+            "type": "undefined",
+            "named": false
+          },
+          {
+            "type": "union_declaration",
+            "named": true
+          },
+          {
+            "type": "unreachable",
+            "named": false
           }
         ]
       }
@@ -1409,10 +2018,6 @@
       "types": [
         {
           "type": "expression",
-          "named": true
-        },
-        {
-          "type": "identifier",
           "named": true
         }
       ]
@@ -1799,8 +2404,116 @@
         "required": true,
         "types": [
           {
-            "type": "primary_type_expression",
+            "type": "anonymous_struct_initializer",
             "named": true
+          },
+          {
+            "type": "anyframe",
+            "named": false
+          },
+          {
+            "type": "boolean",
+            "named": true
+          },
+          {
+            "type": "builtin_function",
+            "named": true
+          },
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "character",
+            "named": true
+          },
+          {
+            "type": "dereference_expression",
+            "named": true
+          },
+          {
+            "type": "enum_declaration",
+            "named": true
+          },
+          {
+            "type": "error_set_declaration",
+            "named": true
+          },
+          {
+            "type": "error_type",
+            "named": true
+          },
+          {
+            "type": "field_expression",
+            "named": true
+          },
+          {
+            "type": "float",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "index_expression",
+            "named": true
+          },
+          {
+            "type": "integer",
+            "named": true
+          },
+          {
+            "type": "labeled_type_expression",
+            "named": true
+          },
+          {
+            "type": "multiline_string",
+            "named": true
+          },
+          {
+            "type": "null",
+            "named": false
+          },
+          {
+            "type": "null_coercion_expression",
+            "named": true
+          },
+          {
+            "type": "opaque_declaration",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "string",
+            "named": true
+          },
+          {
+            "type": "struct_declaration",
+            "named": true
+          },
+          {
+            "type": "switch_expression",
+            "named": true
+          },
+          {
+            "type": "undefined",
+            "named": false
+          },
+          {
+            "type": "union_declaration",
+            "named": true
+          },
+          {
+            "type": "unreachable",
+            "named": false
           }
         ]
       },
@@ -1945,10 +2658,102 @@
     "fields": {},
     "children": {
       "multiple": false,
-      "required": true,
+      "required": false,
       "types": [
         {
-          "type": "primary_type_expression",
+          "type": "anonymous_struct_initializer",
+          "named": true
+        },
+        {
+          "type": "boolean",
+          "named": true
+        },
+        {
+          "type": "builtin_function",
+          "named": true
+        },
+        {
+          "type": "builtin_type",
+          "named": true
+        },
+        {
+          "type": "call_expression",
+          "named": true
+        },
+        {
+          "type": "character",
+          "named": true
+        },
+        {
+          "type": "dereference_expression",
+          "named": true
+        },
+        {
+          "type": "enum_declaration",
+          "named": true
+        },
+        {
+          "type": "error_set_declaration",
+          "named": true
+        },
+        {
+          "type": "error_type",
+          "named": true
+        },
+        {
+          "type": "field_expression",
+          "named": true
+        },
+        {
+          "type": "float",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "index_expression",
+          "named": true
+        },
+        {
+          "type": "integer",
+          "named": true
+        },
+        {
+          "type": "labeled_type_expression",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "null_coercion_expression",
+          "named": true
+        },
+        {
+          "type": "opaque_declaration",
+          "named": true
+        },
+        {
+          "type": "parenthesized_expression",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "struct_declaration",
+          "named": true
+        },
+        {
+          "type": "switch_expression",
+          "named": true
+        },
+        {
+          "type": "union_declaration",
           "named": true
         }
       ]
@@ -2113,6 +2918,10 @@
         },
         {
           "type": "if_type_expression",
+          "named": true
+        },
+        {
+          "type": "type_expression",
           "named": true
         }
       ]
@@ -2545,8 +3354,116 @@
             "named": false
           },
           {
-            "type": "primary_type_expression",
+            "type": "anonymous_struct_initializer",
             "named": true
+          },
+          {
+            "type": "anyframe",
+            "named": false
+          },
+          {
+            "type": "boolean",
+            "named": true
+          },
+          {
+            "type": "builtin_function",
+            "named": true
+          },
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "character",
+            "named": true
+          },
+          {
+            "type": "dereference_expression",
+            "named": true
+          },
+          {
+            "type": "enum_declaration",
+            "named": true
+          },
+          {
+            "type": "error_set_declaration",
+            "named": true
+          },
+          {
+            "type": "error_type",
+            "named": true
+          },
+          {
+            "type": "field_expression",
+            "named": true
+          },
+          {
+            "type": "float",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "index_expression",
+            "named": true
+          },
+          {
+            "type": "integer",
+            "named": true
+          },
+          {
+            "type": "labeled_type_expression",
+            "named": true
+          },
+          {
+            "type": "multiline_string",
+            "named": true
+          },
+          {
+            "type": "null",
+            "named": false
+          },
+          {
+            "type": "null_coercion_expression",
+            "named": true
+          },
+          {
+            "type": "opaque_declaration",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "string",
+            "named": true
+          },
+          {
+            "type": "struct_declaration",
+            "named": true
+          },
+          {
+            "type": "switch_expression",
+            "named": true
+          },
+          {
+            "type": "undefined",
+            "named": false
+          },
+          {
+            "type": "union_declaration",
+            "named": true
+          },
+          {
+            "type": "unreachable",
+            "named": false
           }
         ]
       },
@@ -2597,10 +3514,6 @@
         },
         {
           "type": "link_section",
-          "named": true
-        },
-        {
-          "type": "primary_type_expression",
           "named": true
         }
       ]
@@ -2957,19 +3870,7 @@
     "named": false
   },
   {
-    "type": "anyerror",
-    "named": false
-  },
-  {
     "type": "anyframe",
-    "named": false
-  },
-  {
-    "type": "anyopaque",
-    "named": false
-  },
-  {
-    "type": "anytype",
     "named": false
   },
   {
@@ -2989,10 +3890,6 @@
     "named": false
   },
   {
-    "type": "bool",
-    "named": false
-  },
-  {
     "type": "break",
     "named": false
   },
@@ -3001,47 +3898,11 @@
     "named": true
   },
   {
+    "type": "builtin_type",
+    "named": true
+  },
+  {
     "type": "c",
-    "named": false
-  },
-  {
-    "type": "c_char",
-    "named": false
-  },
-  {
-    "type": "c_int",
-    "named": false
-  },
-  {
-    "type": "c_long",
-    "named": false
-  },
-  {
-    "type": "c_longdouble",
-    "named": false
-  },
-  {
-    "type": "c_longlong",
-    "named": false
-  },
-  {
-    "type": "c_short",
-    "named": false
-  },
-  {
-    "type": "c_uint",
-    "named": false
-  },
-  {
-    "type": "c_ulong",
-    "named": false
-  },
-  {
-    "type": "c_ulonglong",
-    "named": false
-  },
-  {
-    "type": "c_ushort",
     "named": false
   },
   {
@@ -3063,14 +3924,6 @@
   },
   {
     "type": "comptime",
-    "named": false
-  },
-  {
-    "type": "comptime_float",
-    "named": false
-  },
-  {
-    "type": "comptime_int",
     "named": false
   },
   {
@@ -3114,26 +3967,6 @@
     "named": false
   },
   {
-    "type": "f128",
-    "named": false
-  },
-  {
-    "type": "f16",
-    "named": false
-  },
-  {
-    "type": "f32",
-    "named": false
-  },
-  {
-    "type": "f64",
-    "named": false
-  },
-  {
-    "type": "f80",
-    "named": false
-  },
-  {
     "type": "false",
     "named": false
   },
@@ -3162,10 +3995,6 @@
     "named": true
   },
   {
-    "type": "isize",
-    "named": false
-  },
-  {
     "type": "linksection",
     "named": false
   },
@@ -3175,10 +4004,6 @@
   },
   {
     "type": "noinline",
-    "named": false
-  },
-  {
-    "type": "noreturn",
     "named": false
   },
   {
@@ -3250,10 +4075,6 @@
     "named": false
   },
   {
-    "type": "type",
-    "named": false
-  },
-  {
     "type": "undefined",
     "named": false
   },
@@ -3270,15 +4091,7 @@
     "named": false
   },
   {
-    "type": "usize",
-    "named": false
-  },
-  {
     "type": "var",
-    "named": false
-  },
-  {
-    "type": "void",
     "named": false
   },
   {

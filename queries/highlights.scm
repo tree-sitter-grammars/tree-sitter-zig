@@ -121,17 +121,12 @@
 ] @keyword.type
 
 [
+  "async"
+  "await"
   "suspend"
   "nosuspend"
   "resume"
 ] @keyword.coroutine
-
-; can also be identifiers
-(async_expression
-  "async" @keyword.coroutine)
-
-(await_expression
-  "await" @keyword.coroutine)
 
 "fn" @keyword.function
 
@@ -180,20 +175,9 @@
   "extern"
   "comptime"
   "packed"
+  "bitpack"
   "threadlocal"
 ] @keyword.modifier
-
-; can also be an identifier
-[
-  (struct_declaration
-    "bitpack" @keyword.modifier)
-  (opaque_declaration
-    "bitpack" @keyword.modifier)
-  (enum_declaration
-    "bitpack" @keyword.modifier)
-  (union_declaration
-    "bitpack" @keyword.modifier)
-]
 
 ; Operator
 [

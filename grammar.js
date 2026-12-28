@@ -48,6 +48,25 @@ const builtinTypes = [
   /[iu][0-9]+/,
 ];
 
+/**
+ * Types are listed in both `expression` and `type_expression`, since using one in the other makes trees larger and
+ * parsing slower.
+ *
+ * @param {GrammarSymbols<string>} $
+ *
+ * @returns {RuleOrLiteral[]}
+ */
+const types = $ => [
+  $.nullable_type,
+  $.anyframe_type,
+  $.slice_type,
+  $.pointer_type,
+  $.array_type,
+  $.error_union_type,
+  alias($._function_prototype, $.function_signature),
+  $._primary_expression,
+];
+
 export default grammar({
   name: 'zig',
 
@@ -63,7 +82,8 @@ export default grammar({
   ],
 
   inline: $ => [
-    $._reserved_identifier,
+    $._field_name,
+    $._special_name,
     $._expression_or_assignment,
     $._statement_expression,
   ],
@@ -72,10 +92,9 @@ export default grammar({
     $.statement,
     $.expression,
     $.type_expression,
-    $.primary_type_expression,
   ],
 
-  word: $ => $._identifier,
+  word: $ => $.identifier,
 
   rules: {
     source_file: $ => optional($._container_members),
@@ -98,7 +117,7 @@ export default grammar({
     test_declaration: $ => seq(
       optional('pub'),
       'test',
-      optional(choice($.string, $.identifier)),
+      optional(choice($.string, $._name)),
       $.block,
     ),
 
@@ -112,7 +131,7 @@ export default grammar({
       optional('comptime'),
       choice(
         seq(
-          field('name', choice($.identifier, $._reserved_identifier, alias($.builtin_type, $.identifier))),
+          field('name', $._field_name),
           ':',
           field('type', $._type),
         ),
@@ -120,15 +139,17 @@ export default grammar({
         field('type', choice($.type_expression, $.if_type_expression)),
       ),
       optional($.byte_alignment),
-      optional(seq('=', $.expression)),
+      optional($._initializer),
     ),
 
     // the name of an enum or union field, or the type of a tuple field
     _bare_field: $ => prec(1, choice(
-      $.identifier,
-      $._reserved_identifier,
+      $._name,
       $.builtin_type,
+      $._special_name,
     )),
+
+    _initializer: $ => seq('=', $.expression),
 
     variable_declaration: $ => seq(
       optional('pub'),
@@ -138,33 +159,31 @@ export default grammar({
       )),
       optional('threadlocal'),
       $._variable_declaration_header,
-      optional(seq('=', $.expression)),
+      optional($._initializer),
       ';',
     ),
 
     _local_variable_declaration: $ => seq(
       choice(
         $._variable_declaration_header,
-        seq(choice($.primary_type_expression, $._destructuring), ',', $._variable_declaration_header),
+        seq(choice($._primary_expression, $._destructuring), ',', $._variable_declaration_header),
       ),
-      repeat(seq(',', choice($._variable_declaration_header, $.primary_type_expression))),
-      optional(seq('=', $.expression)),
+      repeat(seq(',', choice($._variable_declaration_header, $._primary_expression))),
+      optional($._initializer),
       ';',
     ),
 
     _destructuring: $ => seq(
-      field('left', choice($.primary_type_expression, $._destructuring)),
+      field('left', choice($._primary_expression, $._destructuring)),
       ',',
-      field('left', $.primary_type_expression),
+      field('left', $._primary_expression),
     ),
 
     _variable_declaration_header: $ => seq(
       choice('const', 'var'),
-      field('name', $.identifier),
+      field('name', $._name),
       optional(seq(':', field('type', $._type))),
-      optional($.byte_alignment),
-      optional($.address_space),
-      optional($.link_section),
+      repeat($._attribute),
     ),
 
     function_declaration: $ => seq(
@@ -184,11 +203,13 @@ export default grammar({
 
     _function_prototype: $ => seq(
       'fn',
-      optional(field('name', $.identifier)),
+      optional(field('name', $._name)),
+      $._signature,
+    ),
+
+    _signature: $ => seq(
       field('parameters', $.parameters),
-      optional($.byte_alignment),
-      optional($.address_space),
-      optional($.link_section),
+      repeat($._attribute),
       optional($.calling_convention),
       field('type', choice(
         $._type,
@@ -203,7 +224,7 @@ export default grammar({
         optional(choice('noalias', 'comptime')),
         choice(
           seq(
-            field('name', choice($.identifier, alias($.builtin_type, $.identifier))),
+            field('name', $._field_name),
             ':',
             field('type', $._type),
           ),
@@ -226,30 +247,26 @@ export default grammar({
       '}',
     ),
 
+    _container_body: $ => seq('{', optional($._container_members), '}'),
+
     struct_declaration: $ => seq(
       optional(choice('extern', 'packed', 'bitpack')),
       'struct',
-      optional(seq('(', $.expression, ')')),
-      '{',
-      optional($._container_members),
-      '}',
+      optional($._parenthesized),
+      $._container_body,
     ),
 
     opaque_declaration: $ => seq(
       optional(choice('extern', 'packed', 'bitpack')),
       'opaque',
-      '{',
-      optional($._container_members),
-      '}',
+      $._container_body,
     ),
 
     enum_declaration: $ => seq(
       optional(choice('extern', 'packed', 'bitpack')),
       'enum',
-      optional(seq('(', $.expression, ')')),
-      '{',
-      optional($._container_members),
-      '}',
+      optional($._parenthesized),
+      $._container_body,
     ),
 
     union_declaration: $ => seq(
@@ -258,20 +275,18 @@ export default grammar({
       optional(seq(
         '(',
         choice(
-          seq('enum', optional(seq('(', $.expression, ')'))),
+          seq('enum', optional($._parenthesized)),
           $.expression,
         ),
         ')',
       )),
-      '{',
-      optional($._container_members),
-      '}',
+      $._container_body,
     ),
 
     error_set_declaration: $ => seq(
       'error',
       '{',
-      optionalCommaSep($.identifier),
+      optionalCommaSep($._name),
       '}',
     ),
 
@@ -391,15 +406,19 @@ export default grammar({
       ),
     ),
 
-    payload: $ => seq('|', optionalCommaSep1(seq(optional('*'), $.identifier)), '|'),
+    payload: $ => seq('|', optionalCommaSep1(seq(optional('*'), $._name)), '|'),
 
-    byte_alignment: $ => seq('align', '(', $.expression, ')'),
+    _parenthesized: $ => seq('(', $.expression, ')'),
 
-    address_space: $ => seq('addrspace', '(', $.expression, ')'),
+    _attribute: $ => choice($.byte_alignment, $.address_space, $.link_section),
 
-    link_section: $ => seq('linksection', '(', $.expression, ')'),
+    byte_alignment: $ => seq('align', $._parenthesized),
 
-    calling_convention: $ => seq('callconv', '(', $.expression, ')'),
+    address_space: $ => seq('addrspace', $._parenthesized),
+
+    link_section: $ => seq('linksection', $._parenthesized),
+
+    calling_convention: $ => seq('callconv', $._parenthesized),
 
     expression: $ => choice(
       $.asm_expression,
@@ -419,7 +438,7 @@ export default grammar({
       $.try_expression,
       $.catch_expression,
       $.struct_initializer,
-      $.type_expression,
+      ...types($),
       $.block,
     ),
 
@@ -434,17 +453,17 @@ export default grammar({
     asm_output: $ => seq(':', optionalCommaSep($.asm_output_item), optional($.asm_input)),
     asm_output_item: $ => seq(
       '[',
-      $.identifier,
+      $._name,
       ']',
       choice($.string, $.multiline_string),
       '(',
-      choice(seq('->', $._type), $.identifier),
+      choice(seq('->', $._type), $._name),
       ')',
     ),
     asm_input: $ => seq(':', optionalCommaSep($.asm_input_item), optional($.asm_clobbers)),
     asm_input_item: $ => seq(
       '[',
-      $.identifier,
+      $._name,
       ']',
       choice($.string, $.multiline_string),
       '(',
@@ -456,27 +475,31 @@ export default grammar({
     if_expression: $ => prec.right(seq(
       $._if_prefix,
       $._expression_or_assignment,
-      optional(seq('else', optional($.payload), $._expression_or_assignment)),
+      optional($._else_expression),
     )),
 
-    for_expression: $ => prec.right(seq(
-      optional($.block_label),
-      optional('inline'),
+    _else_expression: $ => prec.right(seq('else', optional($.payload), $._expression_or_assignment)),
+
+    // The parts after an optional label and `inline` are separate rules, since the parser would need states for every
+    // combination otherwise.
+    for_expression: $ => seq(optional($.block_label), optional('inline'), $._for_loop),
+
+    _for_loop: $ => prec.right(seq(
       $._for_prefix,
       $._expression_or_assignment,
       optional(seq('else', $._expression_or_assignment)),
     )),
 
-    while_expression: $ => prec.right(seq(
-      optional($.block_label),
-      optional('inline'),
+    while_expression: $ => seq(optional($.block_label), optional('inline'), $._while_loop),
+
+    _while_loop: $ => prec.right(seq(
       $._while_prefix,
       $._expression_or_assignment,
-      optional(seq('else', optional($.payload), $._expression_or_assignment)),
+      optional($._else_expression),
     )),
 
     assignment_expression: $ => seq(
-      field('left', $.primary_type_expression),
+      field('left', $._primary_expression),
       field('operator', choice(
         '=', '*=', '*%=', '*|=', '/=', '%=',
         '+=', '+%=', '+|=', '-=', '-%=', '-|=',
@@ -496,48 +519,19 @@ export default grammar({
       field('argument', $.expression),
     )),
 
-    binary_expression: $ => {
-      const table = [
-        ['or', PREC.LOGICAL_OR],
-        ['and', PREC.LOGICAL_AND],
-        ['==', PREC.EQUAL],
-        ['!=', PREC.EQUAL],
-        ['>', PREC.EQUAL],
-        ['>=', PREC.EQUAL],
-        ['<=', PREC.EQUAL],
-        ['<', PREC.EQUAL],
-        ['&', PREC.BITWISE],
-        ['^', PREC.BITWISE],
-        ['|', PREC.BITWISE],
-        ['orelse', PREC.BITWISE],
-        ['<<', PREC.SHIFT],
-        ['>>', PREC.SHIFT],
-        ['<<|', PREC.SHIFT],
-        ['+', PREC.ADD],
-        ['-', PREC.ADD],
-        ['++', PREC.ADD],
-        ['+%', PREC.ADD],
-        ['-%', PREC.ADD],
-        ['+|', PREC.ADD],
-        ['-|', PREC.ADD],
-        ['*', PREC.MULTIPLY],
-        ['/', PREC.MULTIPLY],
-        ['%', PREC.MULTIPLY],
-        ['**', PREC.MULTIPLY],
-        ['*%', PREC.MULTIPLY],
-        ['*|', PREC.MULTIPLY],
-        ['||', PREC.MULTIPLY],
-      ];
-
-      return choice(...table.map(([operator, precedence]) => {
-        return prec.left(precedence, seq(
-          field('left', $.expression),
-          // @ts-ignore
-          field('operator', operator),
-          field('right', $.expression),
-        ));
-      }));
-    },
+    binary_expression: $ => choice(...[
+      [PREC.LOGICAL_OR, 'or'],
+      [PREC.LOGICAL_AND, 'and'],
+      [PREC.EQUAL, '==', '!=', '>', '>=', '<=', '<'],
+      [PREC.BITWISE, '&', '^', '|', 'orelse'],
+      [PREC.SHIFT, '<<', '>>', '<<|'],
+      [PREC.ADD, '+', '-', '++', '+%', '-%', '+|', '-|'],
+      [PREC.MULTIPLY, '*', '/', '%', '**', '*%', '*|', '||'],
+    ].map(([precedence, ...operators]) => prec.left(precedence, seq(
+      field('left', $.expression),
+      field('operator', operators.length > 1 ? choice(...operators) : operators[0]),
+      field('right', $.expression),
+    )))),
 
     comptime_expression: $ => prec.right(seq('comptime', $.expression)),
 
@@ -601,18 +595,9 @@ export default grammar({
       $.comptime_type_expression,
     ),
 
-    type_expression: $ => choice(
-      $.nullable_type,
-      $.anyframe_type,
-      $.slice_type,
-      $.pointer_type,
-      $.array_type,
-      $.error_union_type,
-      alias($._function_prototype, $.function_signature),
-      $.primary_type_expression,
-    ),
+    type_expression: $ => choice(...types($)),
 
-    primary_type_expression: $ => choice(
+    _primary_expression: $ => choice(
       $.field_expression,
       $.index_expression,
       $.dereference_expression,
@@ -624,7 +609,7 @@ export default grammar({
       $.error_set_declaration,
       $.parenthesized_expression,
       $.character,
-      $.identifier,
+      $._name,
       $.float,
       $.integer,
       $.boolean,
@@ -701,19 +686,19 @@ export default grammar({
     inferred_error_union_type: $ => seq('!', field('ok', $._type)),
 
     error_union_type: $ => seq(
-      field('error', $.primary_type_expression),
+      field('error', $._primary_expression),
       '!',
       field('ok', $._type),
     ),
 
     field_expression: $ => seq(
-      optional(field('object', $.primary_type_expression)),
+      optional(field('object', $._primary_expression)),
       '.',
-      field('member', $.identifier),
+      field('member', $._name),
     ),
 
     index_expression: $ => seq(
-      field('object', $.primary_type_expression),
+      field('object', $._primary_expression),
       '[',
       choice(
         field('index', $.expression),
@@ -725,9 +710,9 @@ export default grammar({
       ']',
     ),
 
-    dereference_expression: $ => seq($.primary_type_expression, '.*'),
+    dereference_expression: $ => seq($._primary_expression, '.*'),
 
-    null_coercion_expression: $ => seq($.primary_type_expression, '.?'),
+    null_coercion_expression: $ => seq($._primary_expression, '.?'),
 
     range_expression: $ => seq(
       field('left', $.expression),
@@ -736,7 +721,7 @@ export default grammar({
     ),
 
     call_expression: $ => seq(
-      field('function', $.primary_type_expression),
+      field('function', $._primary_expression),
       field('arguments', $.arguments),
     ),
 
@@ -755,7 +740,7 @@ export default grammar({
 
     field_initializer: $ => seq(
       '.',
-      $.identifier,
+      $._name,
       '=',
       $.expression,
     ),
@@ -770,13 +755,13 @@ export default grammar({
       optional(seq('else', optional($.payload), $._type)),
     )),
 
-    parenthesized_expression: $ => seq('(', $.expression, ')'),
+    parenthesized_expression: $ => $._parenthesized,
 
     block_label: $ => prec(-1, seq(
-      choice($.identifier, $._reserved_identifier, alias($.builtin_type, $.identifier)),
+      $._field_name,
       ':',
     )),
-    break_label: $ => seq(':', $.identifier),
+    break_label: $ => seq(':', $._name),
 
     arguments: $ => seq('(', optionalCommaSep($.expression), ')'),
 
@@ -851,25 +836,39 @@ export default grammar({
 
     boolean: _ => choice('true', 'false'),
 
-    builtin_type: _ => choice(...builtinTypes),
+    builtin_type: _ => token(choice(...builtinTypes)),
 
-    error_type: $ => seq('error', '.', $.identifier),
+    error_type: $ => seq('error', '.', $._name),
 
     builtin_identifier: _ => /@[A-Za-z_][A-Za-z0-9_]*/,
 
-    identifier: $ => choice(
-      $._identifier,
-      'bitpack', // only a keyword since Zig 0.18
-      prec(PREC.UNARY + 1, choice('async', 'await')), // no longer keywords since Zig 0.15
-      seq('@', $.string),
+    identifier: _ => /[A-Za-z_][A-Za-z0-9_]*/,
+
+    _name: $ => choice(
+      $.identifier,
+      alias('bitpack', $.identifier), // only a keyword since Zig 0.18
+      prec(PREC.UNARY + 1, choice( // no longer keywords since Zig 0.15
+        alias('async', $.identifier),
+        alias('await', $.identifier),
+      )),
+      alias($._quoted_identifier, $.identifier),
     ),
-    _identifier: _ => /[A-Za-z_][A-Za-z0-9_]*/,
-    _reserved_identifier: _ => choice(
-      'undefined',
-      'null',
-      'true',
-      'false',
+
+    // these have a special meaning in expressions
+    _special_name: $ => choice(
+      alias('undefined', $.identifier),
+      alias('null', $.identifier),
+      alias('true', $.identifier),
+      alias('false', $.identifier),
     ),
+
+    _field_name: $ => choice(
+      $._name,
+      alias($.builtin_type, $.identifier),
+      $._special_name,
+    ),
+
+    _quoted_identifier: $ => seq('@', $.string),
 
     comment: _ => token(seq('//', /.*/)),
   },
