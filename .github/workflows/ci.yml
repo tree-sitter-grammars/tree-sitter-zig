@@ -20,25 +20,25 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v5
+      - name: Set up repository
+        uses: actions/checkout@v7
+
       - name: Set up tree-sitter
-        uses: tree-sitter/setup-action@v2
-        with:
-          install-lib: false
+        uses: tree-sitter/setup-action/cli@v2
+
       - name: Run tests
-        uses: tree-sitter/parser-test-action@v2
+        uses: tree-sitter/parser-test-action@v3
+
+      - name: Set up examples (zig)
+        uses: actions/checkout@v7
         with:
-          test-rust: true
-          test-node: false
-          test-python: false
-          test-go: false
-          test-swift: false
-      - name: Set up examples
-        run: |-
-          git clone https://github.com/ziglang/zig examples/zig --branch 0.15.1 --single-branch --depth=1 --filter=blob:none
+          repository: ziglang/zig
+          ref: 3db960767d12b6214bcf43f1966a037c7a586a12
+          path: examples/zig
+          filter: blob:none
+
       - name: Parse examples
-        uses: tree-sitter/parse-action@v4
+        uses: tree-sitter/parse-action@v5
         with:
           files: |
             examples/**/*.zig
@@ -141,12 +141,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Set up repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Set up tree-sitter
-        uses: tree-sitter/setup-action@v2
-        with:
-          install-lib: false
+        uses: tree-sitter/setup-action/cli@v2
 
       - name: Build parser
         run: tree-sitter build
