@@ -16,6 +16,11 @@
         "has_scanner": "<!(node -p \"fs.existsSync('src/scanner.c')\")"
       },
       "conditions": [
+        ["OS=='linux'", {
+          "ldflags": [
+            "-Wl,-z,relro,-z,now",
+          ],
+        }],
         ["has_scanner=='true'", {
           "sources+": ["src/scanner.c"],
         }],
