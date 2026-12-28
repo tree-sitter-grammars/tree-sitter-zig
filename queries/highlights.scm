@@ -67,12 +67,6 @@
 (container_field
   name: (identifier) @variable.member)
 
-(initializer_list
-  (assignment_expression
-    left: (field_expression
-      .
-      member: (identifier) @variable.member)))
-
 ; Functions
 (builtin_identifier) @function.builtin
 
@@ -87,6 +81,9 @@
   name: (identifier) @function)
 
 ; Modules
+((builtin_identifier) @keyword.import
+  (#any-of? @keyword.import "@import" "@cImport"))
+
 (variable_declaration
   (identifier) @module
   (builtin_function

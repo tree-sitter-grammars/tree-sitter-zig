@@ -130,3 +130,32 @@ fn f(bitpack: T) void {
           (arguments
             (field_expression
               (identifier))))))))
+
+================================================================================
+Bare fields
+================================================================================
+
+const A = enum { a, null, void };
+const B = struct { u8, *const c.T };
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (enum_declaration
+      (container_field
+        (identifier))
+      (container_field)
+      (container_field
+        (builtin_type))))
+  (variable_declaration
+    (identifier)
+    (struct_declaration
+      (container_field
+        (builtin_type))
+      (container_field
+        (pointer_type
+          (field_expression
+            (identifier)
+            (identifier)))))))

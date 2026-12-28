@@ -131,13 +131,11 @@ const b = asm ("" ::: .{ .memory = true });
           (asm_clobbers
             (anonymous_struct_initializer
               (initializer_list
-                (assignment_expression
-                  (field_expression
-                    (identifier))
+                (field_initializer
+                  (identifier)
                   (boolean))
-                (assignment_expression
-                  (field_expression
-                    (identifier))
+                (field_initializer
+                  (identifier)
                   (boolean)))))))))
   (variable_declaration
     (identifier)
@@ -148,7 +146,234 @@ const b = asm ("" ::: .{ .memory = true });
           (asm_clobbers
             (anonymous_struct_initializer
               (initializer_list
-                (assignment_expression
-                  (field_expression
-                    (identifier))
+                (field_initializer
+                  (identifier)
                   (boolean))))))))))
+
+================================================================================
+Pointers to qualified types
+================================================================================
+
+fn f(a: *std.T, b: ?[]const std.E!std.T) *std.ArrayList(u8) {}
+
+const a = @as(*std.T, b);
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (function_declaration
+    (identifier)
+    (parameters
+      (parameter
+        (identifier)
+        (pointer_type
+          (field_expression
+            (identifier)
+            (identifier))))
+      (parameter
+        (identifier)
+        (nullable_type
+          (slice_type
+            (error_union_type
+              (field_expression
+                (identifier)
+                (identifier))
+              (field_expression
+                (identifier)
+                (identifier)))))))
+    (pointer_type
+      (call_expression
+        (field_expression
+          (identifier)
+          (identifier))
+        (arguments
+          (builtin_type))))
+    (block))
+  (variable_declaration
+    (identifier)
+    (builtin_function
+      (builtin_identifier)
+      (arguments
+        (pointer_type
+          (field_expression
+            (identifier)
+            (identifier)))
+        (identifier)))))
+
+================================================================================
+Struct initializers
+================================================================================
+
+const a = T{ .a = 1, .b = .c };
+const b = [_]std.T{ 1, 2 };
+const c = &[_:0]u8{};
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (struct_initializer
+      (identifier)
+      (initializer_list
+        (field_initializer
+          (identifier)
+          (integer))
+        (field_initializer
+          (identifier)
+          (field_expression
+            (identifier))))))
+  (variable_declaration
+    (identifier)
+    (struct_initializer
+      (array_type
+        (identifier)
+        (field_expression
+          (identifier)
+          (identifier)))
+      (initializer_list
+        (integer)
+        (integer))))
+  (variable_declaration
+    (identifier)
+    (unary_expression
+      (struct_initializer
+        (array_type
+          (identifier)
+          (integer)
+          (builtin_type))
+        (initializer_list)))))
+
+================================================================================
+Ranges
+================================================================================
+
+const a = b[c + 1 .. d + 2];
+const e = b[0..n :0];
+
+test {
+    for (0..n + 1, a, 1..) |i, x, y| {}
+}
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (index_expression
+      (identifier)
+      (range_expression
+        (binary_expression
+          (identifier)
+          (integer))
+        (binary_expression
+          (identifier)
+          (integer)))))
+  (variable_declaration
+    (identifier)
+    (index_expression
+      (identifier)
+      (range_expression
+        (integer)
+        (identifier))
+      (integer)))
+  (test_declaration
+    (block
+      (for_statement
+        (range_expression
+          (integer)
+          (binary_expression
+            (identifier)
+            (integer)))
+        (identifier)
+        (range_expression
+          (integer))
+        (payload
+          (identifier)
+          (identifier)
+          (identifier))
+        (block)))))
+
+================================================================================
+Precedence
+================================================================================
+
+const a = try b + c;
+const d = try e() orelse f;
+const g = try h() catch i catch j;
+const k = !l == m and n or o;
+const p = -q.r + s * t;
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (binary_expression
+      (try_expression
+        (identifier))
+      (identifier)))
+  (variable_declaration
+    (identifier)
+    (binary_expression
+      (try_expression
+        (call_expression
+          (identifier)
+          (arguments)))
+      (identifier)))
+  (variable_declaration
+    (identifier)
+    (catch_expression
+      (catch_expression
+        (try_expression
+          (call_expression
+            (identifier)
+            (arguments)))
+        (identifier))
+      (identifier)))
+  (variable_declaration
+    (identifier)
+    (binary_expression
+      (binary_expression
+        (binary_expression
+          (unary_expression
+            (identifier))
+          (identifier))
+        (identifier))
+      (identifier)))
+  (variable_declaration
+    (identifier)
+    (binary_expression
+      (unary_expression
+        (field_expression
+          (identifier)
+          (identifier)))
+      (binary_expression
+        (identifier)
+        (identifier)))))
+
+================================================================================
+Conditional expressions
+================================================================================
+
+const a = if (b) c + 1 else d;
+const e: if (b) T else U = f;
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (if_expression
+      (identifier)
+      (binary_expression
+        (identifier)
+        (integer))
+      (identifier)))
+  (variable_declaration
+    (identifier)
+    (if_type_expression
+      (identifier)
+      (identifier)
+      (identifier))
+    (identifier)))
