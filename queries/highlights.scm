@@ -242,6 +242,9 @@
 ] @string
   (#set! "priority" 95))
 
+(multiline_string
+  "\\\\" @punctuation.special)
+
 (integer) @number
 
 (float) @number.float

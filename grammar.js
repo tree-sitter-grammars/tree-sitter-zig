@@ -796,7 +796,12 @@ export default grammar({
       '"',
     ),
 
-    multiline_string: _ => prec.right(repeat1(token(seq('\\\\', /[^\n]*/)))),
+    multiline_string: $ => prec.right(repeat1($._multiline_string_line)),
+
+    _multiline_string_line: $ => seq(
+      '\\\\',
+      optional(alias(token.immediate(prec(1, /[^\n]+/)), $.string_content)),
+    ),
 
     escape_sequence: _ => token(prec(1, seq(
       '\\',
