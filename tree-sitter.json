@@ -30,6 +30,7 @@
   "bindings": {
     "c": false,
     "go": false,
+    "java": false,
     "node": true,
     "python": false,
     "rust": true,

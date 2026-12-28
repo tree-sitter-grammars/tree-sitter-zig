@@ -51,7 +51,7 @@ const builtinTypes = [
   /(i|u)[1-9][0-9]*/,
 ];
 
-module.exports = grammar({
+export default grammar({
   name: 'zig',
 
   conflicts: $ => [
