@@ -1,0 +1,29 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [ "setuptools>=62.4.0", "wheel" ]
+
+[project]
+authors = [ { email = "amaanq12@gmail.com", name = "Amaan Qureshi" } ]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Compilers",
+  "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
+]
+description = "Zig grammar for tree-sitter"
+keywords = [ "incremental", "parsing", "tree-sitter", "zig" ]
+license.text = "MIT"
+name = "tree-sitter-zig"
+readme = "README.md"
+requires-python = ">=3.11"
+version = "1.1.2"
+
+[project.urls]
+Homepage = "https://github.com/tree-sitter-grammars/tree-sitter-zig"
+
+[project.optional-dependencies]
+core = [ "tree-sitter~=0.25" ]
+
+[tool.cibuildwheel]
+build = [ "cp311-*", "cp315t-*" ]
+build-frontend = "build"
