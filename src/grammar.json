@@ -6344,6 +6344,10 @@
         },
         {
           "type": "STRING",
+          "value": "f80"
+        },
+        {
+          "type": "STRING",
           "value": "f128"
         },
         {
@@ -6388,6 +6392,10 @@
         },
         {
           "type": "STRING",
+          "value": "c_char"
+        },
+        {
+          "type": "STRING",
           "value": "c_short"
         },
         {
@@ -6424,7 +6432,7 @@
         },
         {
           "type": "PATTERN",
-          "value": "(i|u)[1-9][0-9]*"
+          "value": "[iu][0-9]+"
         }
       ]
     },

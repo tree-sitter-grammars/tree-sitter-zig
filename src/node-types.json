@@ -2884,6 +2884,10 @@
     "named": false
   },
   {
+    "type": "c_char",
+    "named": false
+  },
+  {
     "type": "c_int",
     "named": false
   },
@@ -3002,6 +3006,10 @@
   },
   {
     "type": "f64",
+    "named": false
+  },
+  {
+    "type": "f80",
     "named": false
   },
   {
