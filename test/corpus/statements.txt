@@ -1,0 +1,225 @@
+================================================================================
+Assignments
+================================================================================
+
+fn f() void {
+    a = b;
+    a.b += 1;
+    a, b[0] = c;
+    _ = c;
+}
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (function_declaration
+    (identifier)
+    (parameters)
+    (builtin_type)
+    (block
+      (expression_statement
+        (assignment_expression
+          (identifier)
+          (identifier)))
+      (expression_statement
+        (assignment_expression
+          (field_expression
+            (identifier)
+            (identifier))
+          (integer)))
+      (expression_statement
+        (assignment_expression
+          (identifier)
+          (index_expression
+            (identifier)
+            (integer))
+          (identifier)))
+      (expression_statement
+        (assignment_expression
+          (identifier)
+          (identifier))))))
+
+================================================================================
+Local variables
+================================================================================
+
+fn f() void {
+    const a = 1;
+    var b: T = undefined;
+    a, const c = d;
+    const e, f.* = d;
+    comptime var g = 1;
+}
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (function_declaration
+    (identifier)
+    (parameters)
+    (builtin_type)
+    (block
+      (variable_declaration
+        (identifier)
+        (integer))
+      (variable_declaration
+        (identifier)
+        (identifier))
+      (variable_declaration
+        (identifier)
+        (identifier)
+        (identifier))
+      (variable_declaration
+        (identifier)
+        (dereference_expression
+          (identifier))
+        (identifier))
+      (comptime_statement
+        (variable_declaration
+          (identifier)
+          (integer))))))
+
+================================================================================
+Blocks
+================================================================================
+
+fn f() void {
+    {}
+    a: {}
+    defer {}
+    if (b) {} else {}
+    const c = d: {};
+}
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (function_declaration
+    (identifier)
+    (parameters)
+    (builtin_type)
+    (block
+      (block)
+      (labeled_statement
+        (block_label
+          (identifier))
+        (block))
+      (defer_statement
+        (block))
+      (if_statement
+        (identifier)
+        (block)
+        (else_clause
+          (block)))
+      (variable_declaration
+        (identifier)
+        (labeled_type_expression
+          (block_label
+            (identifier))
+          (block))))))
+
+================================================================================
+Loops
+================================================================================
+
+fn f() void {
+    for (a) |b| c();
+    inline for (a) |b| {} else d = e;
+    while (a) : (i += 1) {}
+    x: while (a) |b| {}
+    const y = while (a) {} else b;
+}
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (function_declaration
+    (identifier)
+    (parameters)
+    (builtin_type)
+    (block
+      (for_statement
+        (identifier)
+        (payload
+          (identifier))
+        (call_expression
+          (identifier)
+          (arguments)))
+      (for_statement
+        (identifier)
+        (payload
+          (identifier))
+        (block)
+        (else_clause
+          (expression_statement
+            (assignment_expression
+              (identifier)
+              (identifier)))))
+      (while_statement
+        (identifier)
+        (assignment_expression
+          (identifier)
+          (integer))
+        (block))
+      (labeled_statement
+        (block_label
+          (identifier))
+        (while_statement
+          (identifier)
+          (payload
+            (identifier))
+          (block)))
+      (variable_declaration
+        (identifier)
+        (while_expression
+          (identifier)
+          (block)
+          (identifier))))))
+
+================================================================================
+Assignments in conditions
+================================================================================
+
+fn f() void {
+    if (a) b = c else d = e;
+    switch (a) {
+        .b => c = d,
+        inline 1...2 => |x| {},
+        else => {},
+    }
+}
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (function_declaration
+    (identifier)
+    (parameters)
+    (builtin_type)
+    (block
+      (if_statement
+        (identifier)
+        (assignment_expression
+          (identifier)
+          (identifier))
+        (else_clause
+          (expression_statement
+            (assignment_expression
+              (identifier)
+              (identifier)))))
+      (switch_expression
+        (identifier)
+        (switch_case
+          (field_expression
+            (identifier))
+          (assignment_expression
+            (identifier)
+            (identifier)))
+        (switch_case
+          (integer)
+          (integer)
+          (payload
+            (identifier))
+          (block))
+        (switch_case
+          (block))))))
