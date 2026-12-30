@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.18)
 
 project(tree-sitter-zig
-        VERSION "1.1.2"
+        VERSION "2.0.0"
         DESCRIPTION "Zig grammar for tree-sitter"
         HOMEPAGE_URL "https://github.com/tree-sitter-grammars/tree-sitter-zig"
         LANGUAGES C)

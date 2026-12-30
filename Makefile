@@ -1,6 +1,6 @@
 LANGUAGE_NAME := tree-sitter-zig
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-zig
-VERSION := 1.1.2
+VERSION := 2.0.0
 DESCRIPTION := Zig grammar for tree-sitter
 
 # repository
